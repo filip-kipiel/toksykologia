@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wykład 6: Podstawy toksykometrii — Toksykologia po ludzku</title>
+<meta name="description" content="Jak zmierzyć, że coś jest trujące: LD50, NOAEL, LOAEL, ADI, MOS, HED i MRSD. Wykład pokazuje, skąd biorą się te liczby, jak wygląda kaskada badań na zwierzętach i jak przelicza się wyniki ze szczura na człowieka.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧪</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+<a class="brand" href="index.html">🧪 Toksykologia <span>po ludzku</span></a><div class="spacer"></div>
+<button class="btn" id="review" aria-pressed="false" title="Pokaż tylko rzeczy podkreślane na wykładzie">⭐ Tryb powtórki</button><button class="btn" id="theme" title="Jasny / ciemny motyw">◐<span class="hide-sm"> Motyw</span></button>
+</div><div class="progress"></div></header>
+<div class="layout">
+<nav class="toc" aria-label="Spis treści"><h4>Wykład 6</h4><ol>
+<li><a class="special" href="#w-30-sekund">W 30 sekund</a></li>
+<li><a class="special" href="#najwazniejsze">⭐ Najważniejsze</a></li>
+<li><a href="#po-co-toksykometria">Po co w ogóle toksykometria</a></li>
+<li><a href="#jak-przygotowuje-sie-badanie">Jak przygotowuje się badanie - substancja, zwierzęta, pasza</a></li>
+<li><a href="#klasyfikacje-toksycznosci">Klasyfikacje toksyczności - trzy tabele do nauczenia</a></li>
+<li><a href="#ld50-przyklady">LD50 - konkretne liczby dla szczura</a></li>
+<li><a href="#etapy-badan">Etapy badań w toksykometrii</a></li>
+<li><a href="#toksycznosc-ostra">Toksyczność ostra - procedury badawcze</a></li>
+<li><a href="#toksycznosc-kumulatywna">Toksyczność kumulatywna (K-LD)</a></li>
+<li><a href="#toksycznosc-podostra">Toksyczność podostra - tu pojawiają się NOAEL i LOAEL</a></li>
+<li><a href="#toksycznosc-podprzewlekla-i-przewlekla">Toksyczność podprzewlekła i przewlekła</a></li>
+<li><a href="#co-sie-bada-u-zwierzat">Co konkretnie bada się u zwierząt</a></li>
+<li><a href="#kosmetyki-sed-mos-adi">Wartości bezpieczeństwa: SED, MOS i ADI</a></li>
+<li><a href="#ekstrapolacja-zwierzeta-czlowiek">Ekstrapolacja: ze zwierzęcia na człowieka (HED i MRSD)</a></li>
+<li><a class="special" href="#sprawdz-sie">🧠 Sprawdź się</a></li>
+</ol></nav>
+<article>
+<div class="lecture-head"><div class="kicker">Wykład 6</div><h1>Podstawy toksykometrii</h1><div class="who">Prof. dr hab. Maria Walczak</div></div>
+<section class="tldr" id="w-30-sekund">
+  <h2>W 30 sekund</h2>
+  <ul>
+    <li>Toksykometria to „mierzenie trucizny” — bada zależność <strong>dawka → efekt toksyczny</strong> i podaje liczby, którymi opisujemy siłę działania substancji.</li>
+    <li>Wszystko kręci się wokół kilku skrótów: <strong>LD<sub>50</sub></strong> (dawka zabijająca połowę zwierząt), <strong>NOAEL</strong> (najwyższa dawka bez szkody), <strong>LOAEL</strong> (najniższa dawka ze szkodą), <strong>MTD</strong>, <strong>ADI</strong>, <strong>MOS</strong>, <strong>HED</strong>, <strong>MRSD</strong>.</li>
+    <li>Badania idą etapami: ostra → kumulatywna → podostra → podprzewlekła → przewlekła → efekty odległe i neurotoksyczność. Wynik jednego etapu decyduje, czy w ogóle wchodzimy na następny.</li>
+    <li>Z LD<sub>50</sub> robi się klasyfikacje: Hodge'a i Sternera (6 klas), GHS (kategorie 1–5 + różne drogi narażenia) i polskie Rozporządzenie Ministra Zdrowia z 2009 (T+, T, Xn).</li>
+    <li>Klasycznego testu 401 już się nie robi (za dużo zwierząt, za dużo zgonów). Dziś są procedury alternatywne: <mark>OECD 420, 423, 425</mark>.</li>
+    <li>Na końcu wyniki ze zwierząt przelicza się na człowieka: NOAEL → HED (przez powierzchnię ciała) → MRSD = HED/10, i z tym idzie się do pierwszej fazy badań klinicznych.</li>
+  </ul>
+</section>
+
+<section class="must" id="najwazniejsze">
+  <h2>⭐ Najważniejsze — podkreślane na wykładzie</h2>
+  <ol>
+    <li><strong>Tabela GHS — „to zapamiętać”.</strong> Przy slajdzie z Ujednoliconym Systemem Klasyfikacji (GHS) jest dopisek „to zapamiętać” i „mg/kg jednostka”. Trzeba znać kategorie I–V i odpowiadające im wartości LD<sub>50</sub> oraz dawki różnicujące.</li>
+    <li><strong>Klasyfikacja GHS toksyczności ostrej — „to znać”, a zwłaszcza droga pokarmowa.</strong> Dopisek mówi wprost: „znać drogę pokarmową”. Czyli progi 5 / 50 / 300 / 2000 mg/kg m.c. dla kategorii 1–4.</li>
+    <li><strong>Tabela z Rozporządzenia MZ z 5 marca 2009 — „zapamiętać”.</strong> Symbole T+ (bardzo toksyczna), T (toksyczna), Xn (szkodliwa) plus przedziały LD<sub>50</sub> i dawki różnicujące 5 / 50 / 300 / 2000.</li>
+    <li><strong>LD<sub>50</sub> u szczura — umieć uszeregować.</strong> Dopisek: „Uszereguj dawki od najmniejszej do największej”, „może być uszereguj albo u którego zwierzęcia a najwyższy”. Czyli egzaminator może kazać ustawić wodę, etanol, glifosat, teobrominę, kofeinę, witaminę D3, nikotynę, aflatoksyny i botulinę w kolejności.</li>
+    <li><strong>Botulina — najgorsza.</strong> Dopisek: „najgorsze u szczura botulina bo ona juz w 0.001 mg zabije połowę populacji”.</li>
+    <li><strong>Etapy badań są kaskadą.</strong> Dopisek nad schematem: „wynik pierwszego etapu decyduje czy wejdziemy do drugiego etapu a wynik drugiego czy do trzeciego itp”.</li>
+    <li><strong>Tabela porównawcza rodzajów toksyczności — „tabelka”.</strong> Prowadząca oznaczyła ją jako materiał do nauczenia: podanie, długość, efekt i wynik badania dla toksyczności ostrej, podostrej, podprzewlekłej i przewlekłej.</li>
+    <li><strong>NOAEL i LOAEL — definicje dopisane ręcznie.</strong> NOAEL = „najwyższa dawka która nie powoduje efektów niepożądanych”, LOAEL = „najniższa dawka która wywołuje efekt niepożądany”. Liczba dawek w badaniu: <mark>≥ 3</mark>.</li>
+    <li><strong>Narządy krytyczne.</strong> Dopisek: „jako pierwsze uzyskują efekty toksyczne na poziomie molekularnym/biochemicznym”.</li>
+    <li><strong>Współczynnik kumulacji.</strong> Dopisany wzór: K<sub>k</sub> = suma dawek / LD<sub>50</sub>.</li>
+    <li><strong>Toksyczność podostra — substancja musi być rozpuszczalna.</strong> Dopisek: „Gdy substancja nierozpuszczalna — to badania nie mają sensu; nie podajemy zawiesin itp.”, a także „min. przez 2 tygodnie podawana z paszą lub wodą”.</li>
+    <li><strong>OECD 420 — tylko samice, po jednym zwierzęciu.</strong> Dopiski: „4 dawki: jedno zwierzę — samica — wykonuje się tylko na samicach!”, podanie „do żołądkowo”, „co pół godziny przez 24 h opisujemy objawy — i opisujemy je przez 14 dni”, „jeśli umiera, to substancja jest odrzucana”, a w badaniu zasadniczym „dawkę weryfikujemy na 5 świeżych samicach”.</li>
+    <li><strong>MOS — „ważne”.</strong> MOS = NOAEL/SED (kosmetyki), MOS = LD<sub>1</sub>/ED<sub>99</sub> (farmacja), <mark>MOS ≥ 100, im wyżej tym lepiej</mark>.</li>
+    <li><strong>Najmniejsza liczba zwierząt.</strong> Na slajdzie o toksyczności ostrej podkreślone i oznaczone wykrzyknikami: przy kilku równoważnych metodach wybiera się tę, która wymaga <mark>najmniejszej liczby zwierząt</mark>.</li>
+    <li><strong>Chiny i MAD.</strong> Dopisek: „Chiny nie należą do MAD — jedna substancja jedno badanie i nie poprawia się badań — nie uznajemy ich wyników, a oni naszych”. Plus „trudno zarejestrować nowe leki”.</li>
+  </ol>
+</section>
+
+<section id="po-co-toksykometria">
+  <h2>Po co w ogóle toksykometria</h2>
+  <p><dfn>Toksykometria</dfn> to dział toksykologii, który <strong>mierzy</strong> toksyczność. Dwie definicje z wykładu:</p>
+  <ul>
+    <li>ocena zależności między <mark>dawką substancji a jej działaniem toksycznym</mark>,</li>
+    <li>ocena siły i stopnia działania toksycznego substancji — czyli miara działania toksycznego.</li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> toksykologia odpowiada na pytanie „czy to szkodzi”. Toksykometria odpowiada „od ilu miligramów i jak bardzo”. To jak różnica między „ten nóż jest ostry” a „ten nóż przecina kartkę przy nacisku 0,3 N”.</p>
+  </div>
+
+  <h3>Cele badań toksykometrycznych</h3>
+  <ol>
+    <li>Poznanie <strong>przyczyny</strong> toksycznego działania związku.</li>
+    <li>Wyjaśnienie <strong>mechanizmu</strong> tego działania.</li>
+    <li>Ustalenie <strong>bezpiecznych poziomów narażenia</strong> ludzi i środowiska.</li>
+    <li>Odpowiednie zabezpieczenie substancji w czasie produkcji, transportu, przechowywania i codziennego stosowania.</li>
+  </ol>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> cała lista celów jest na slajdzie wyróżniona w całości — to klasyczne pytanie „podaj cele badań toksykometrycznych”. Warto umieć wymienić wszystkie cztery.</p>
+  </div>
+
+  <h3>Kto ustala zasady</h3>
+  <ul>
+    <li>Badania toksykometryczne wykonuje się zgodnie z <mark>wytycznymi OECD</mark> (OECD Guidelines for Testing of Chemicals).</li>
+    <li>Opis metod toksykometrycznych jest dostępny na stronie <strong>Biura do Spraw Substancji Chemicznych</strong> (chemikalia.gov.pl).</li>
+  </ul>
+</section>
+
+<section id="jak-przygotowuje-sie-badanie">
+  <h2>Jak przygotowuje się badanie — substancja, zwierzęta, pasza</h2>
+  <p>Zanim ktokolwiek poda cokolwiek zwierzęciu, trzeba ustandaryzować trzy rzeczy: <strong>co</strong> podajemy, <strong>komu</strong> podajemy i <strong>w jakich warunkach</strong>. Inaczej wyniki z dwóch laboratoriów nie dadzą się porównać.</p>
+
+  <h3>Czego wymagamy od badanej substancji</h3>
+  <ol>
+    <li>Związki chemiczne o <mark>wysokim stopniu czystości</mark>.</li>
+    <li>Mieszaniny związków o <mark>jednoznacznie określonym składzie</mark>.</li>
+    <li>W przypadku związków ze źródeł naturalnych — ta sama <strong>procedura pozyskiwania</strong>, z kilku szarż produkcyjnych.</li>
+    <li>Trzeba określić <strong>rozpuszczalnik</strong> oraz <strong>stężenie</strong> preparatu.</li>
+  </ol>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> punkt 3 dotyczy np. wyciągów roślinnych. Zioło zebrane wiosną i jesienią to chemicznie dwie różne rzeczy — dlatego bierze się kilka szarż, żeby wynik nie był przypadkiem jednego zbioru.</p>
+  </div>
+
+  <h3>Zwierzęta doświadczalne</h3>
+  <ul>
+    <li>Różne gatunki: <strong>szczur, pies, małpa</strong>.</li>
+    <li>Zwierzęta <strong>zdrowe, młode, dojrzałe płciowo</strong>, o zbliżonej masie ciała (<mark>+/- 10%</mark>).</li>
+    <li><strong>Obie płcie</strong> — bo hormony i aktywność enzymów różnią się między samcami a samicami.</li>
+    <li><strong>Aklimatyzacja</strong> do warunków doświadczalnych — minimum 5 dni.</li>
+    <li>Swobodny dostęp do wody i pełnowartościowej paszy.</li>
+    <li>Grupa kontrolna i grupy badane trzymane w tych samych standardowych warunkach.</li>
+  </ul>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> standardowe warunki są wyróżnione w całości: temperatura <strong>23 °C</strong>, wilgotność <strong>30–70%</strong>, cykl oświetlenia <strong>12 h ciemnych / 12 h jasnych</strong>, odpowiednie dla gatunku zagęszczenie w klatkach. To konkretne liczby — dobry materiał na pytanie testowe.</p>
+  </div>
+
+  <h3>Znaczenie paszy</h3>
+  <table>
+    <thead>
+      <tr><th>Rodzaj diety</th><th>Co to znaczy</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Syntetyczna</strong></td><td>O stałym, w pełni znanym składzie.</td></tr>
+      <tr><td><strong>Półsyntetyczna</strong></td><td>Częściowo czyste związki chemiczne (węglowodany, aminokwasy, witaminy, składniki mineralne) + oczyszczone składniki naturalne (skrobia, cukier, kazeina).</td></tr>
+      <tr><td><strong>Specjalna</strong></td><td>Np. wysokotłuszczowa i wysokocukrowa — gdy badamy coś na modelu otyłości czy cukrzycy.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> pasza to nie detal. Jeśli jedna grupa dostanie więcej tłuszczu, zmieni się wchłanianie substancji lipofilnych i wyjdą inne wyniki. Dlatego skład paszy musi być kontrolowany jak odczynnik.</p>
+  </div>
+
+  <h3>Podawanie paszy i wody</h3>
+  <ul>
+    <li>Pasza i woda <em>ad libitum</em> (do woli), ale <mark>z jednoczesną kontrolą spożycia</mark> — trzeba wiedzieć, ile zwierzę naprawdę zjadło i wypiło.</li>
+    <li>Związki badane mogą być podawane: w paszy, w wodzie do picia, donaczyniowo oraz pozanaczyniowo.</li>
+    <li>Przy badaniu wpływu <strong>metali</strong> woda musi być <mark>dejonizowana</mark> — inaczej jony z wody wodociągowej zafałszują wynik.</li>
+  </ul>
+</section>
+
+<section id="klasyfikacje-toksycznosci">
+  <h2>Klasyfikacje toksyczności — trzy tabele do nauczenia</h2>
+  <p>Mając LD<sub>50</sub>, wrzucamy substancję do odpowiedniej „szufladki”. Są trzy systemy, które trzeba znać.</p>
+
+  <h3>1. Klasyfikacja Hodge'a i Sternera</h3>
+  <p>Sześć klas, osobne progi dla trzech dróg podania.</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Klasa</th><th>Określenie</th>
+        <th>LD<sub>50</sub> per os, szczur [mg/kg]</th>
+        <th>LD<sub>50</sub> inhalacja, szczur [mg/m<sup>3</sup>]</th>
+        <th>LD<sub>50</sub> dermalnie, królik [mg/kg]</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>Nadzwyczaj toksyczna</td><td>&lt; 1</td><td>&lt; 10</td><td>&lt; 5</td></tr>
+      <tr><td>2</td><td>Bardzo toksyczna</td><td>1 – 50</td><td>10 – 100</td><td>5 – 43</td></tr>
+      <tr><td>3</td><td>Toksyczna</td><td>50 – 500</td><td>100 – 1000</td><td>44 – 340</td></tr>
+      <tr><td>4</td><td>Średnio toksyczna</td><td>500 – 5000</td><td>1000 – 10 000</td><td>350 – 2810</td></tr>
+      <tr><td>5</td><td>Słabo toksyczna</td><td>5000 – 15 000</td><td>10 000 – 100 000</td><td>2820 – 22 590</td></tr>
+      <tr><td>6</td><td>Praktycznie nietoksyczna</td><td>&gt; 15 000</td><td>&gt; 100 000</td><td>&gt; 22 600</td></tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> wyróżnione są wszystkie nazwy klas (od „nadzwyczaj toksyczna” do „praktycznie nietoksyczna”) oraz cały pierwszy wiersz z liczbami. Minimum: umieć nazwać 6 klas po kolei.</p>
+  </div>
+
+  <h3>2. GHS — Ujednolicony System Klasyfikacji i Oznakowania Substancji Chemicznych</h3>
+  <p>Tu pojawiają się dwie metody wyznaczania: <strong>metoda klas toksyczności ostrej</strong> (podaje wartości graniczne LD<sub>50</sub>) i <strong>metoda stałej dawki</strong> (podaje tzw. <dfn>dawkę różnicującą</dfn> — konkretną dawkę testową, przy której obserwujemy, co się dzieje).</p>
+  <table>
+    <thead>
+      <tr><th>Określenie</th><th>Kategoria</th><th>Metoda klas toksyczności ostrej (LD<sub>50</sub>, mg/kg)</th><th>Metoda stałej dawki (dawka różnicująca)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Śmiertelny po połknięciu</td><td>I</td><td>LD<sub>50</sub> &lt; 25</td><td>5</td></tr>
+      <tr><td>Śmiertelny po połknięciu</td><td>II</td><td>25 &lt; LD<sub>50</sub> &lt; 50</td><td>50</td></tr>
+      <tr><td>Toksyczny po połknięciu</td><td>III</td><td>200 &lt; LD<sub>50</sub> &lt; 300</td><td>300</td></tr>
+      <tr><td>Szkodliwy po połknięciu</td><td>IV</td><td>500 &lt; LD<sub>50</sub> &lt; 2000</td><td>2000</td></tr>
+      <tr><td>Może być szkodliwy po połknięciu</td><td>V</td><td>2500 &lt; LD<sub>50</sub> &lt; 5000</td><td>&gt; 2000 – 5000</td></tr>
+      <tr><td>Nieklasyfikowana</td><td>S</td><td>LD<sub>50</sub> &gt; 5000</td><td>∞</td></tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> przy tej tabeli dopisek „to zapamiętać” oraz przypomnienie, że jednostką jest <strong>mg/kg</strong>. Wszystkie nazwy kategorii są wyróżnione.</p>
+  </div>
+
+  <h3>3. Klasyfikacja GHS toksyczności ostrej wg drogi narażenia</h3>
+  <p>Ta sama idea, ale rozbita na drogi podania — i dlatego progi są różne.</p>
+  <table>
+    <thead>
+      <tr><th>Droga narażenia</th><th>Kategoria 1</th><th>Kategoria 2</th><th>Kategoria 3</th><th>Kategoria 4</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Pokarmowa</strong> [mg/kg m.c.]</td><td>0 – 5</td><td>5 – 50</td><td>50 – 300</td><td>300 – 2000</td></tr>
+      <tr><td><strong>Na skórę</strong> [mg/kg m.c.]</td><td>0 – 50</td><td>50 – 200</td><td>200 – 1000</td><td>1000 – 2000</td></tr>
+      <tr><td><strong>Inhalacja / gazy</strong> [ppmv]</td><td>0 – 100</td><td>100 – 500</td><td>500 – 2500</td><td>2500 – 20 000</td></tr>
+      <tr><td><strong>Inhalacja / pary</strong> [mg/L]</td><td>0 – 0,5</td><td>0,5 – 2</td><td>2 – 10</td><td>10 – 20</td></tr>
+      <tr><td><strong>Inhalacja / pył, mgła</strong> [mg/L]</td><td>0 – 0,05</td><td>0,05 – 0,5</td><td>0,5 – 1</td><td>1 – 5</td></tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> obok tytułu dopisek „to znać”, a nad tabelą „znać drogę pokarmową”. Jeśli masz nauczyć się tylko jednego wiersza — to pokarmowy: <mark>5 / 50 / 300 / 2000</mark>. Nazwy wszystkich dróg narażenia też są wyróżnione.</p>
+  </div>
+
+  <h3>4. Rozporządzenie Ministra Zdrowia z 5 marca 2009</h3>
+  <p>Polska klasyfikacja z symbolami, które widuje się na opakowaniach i w kartach charakterystyki.</p>
+  <table>
+    <thead>
+      <tr><th>Klasa toksyczności</th><th>Symbol</th><th>Kategoria</th><th>LD<sub>50</sub></th><th>Dawka różnicująca</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Bardzo toksyczna</td><td><strong>T+</strong></td><td>I</td><td>LD<sub>50</sub> &lt; 25</td><td>5</td></tr>
+      <tr><td>Toksyczna</td><td><strong>T</strong></td><td>II</td><td>25 &lt; LD<sub>50</sub> &lt; 200</td><td>50</td></tr>
+      <tr><td>Szkodliwa</td><td><strong>Xn</strong></td><td>III</td><td>200 &lt; LD<sub>50</sub> &lt; 2000</td><td>300</td></tr>
+      <tr><td>Nieklasyfikowana</td><td>–</td><td>IV</td><td>LD<sub>50</sub> &gt; 2000</td><td>2000</td></tr>
+    </tbody>
+  </table>
+  <p>Symbol stosowany jest na opakowaniach i w kartach charakterystyki substancji. „Nieklasyfikowana” znaczy, że substancja <strong>nie stwarza ryzyka ostrego zatrucia</strong> — a nie, że jest całkiem nieszkodliwa.</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> cała tabela wyróżniona plus dopisek „zapamiętać”. Dawki różnicujące <mark>5 / 50 / 300 / 2000</mark> są zakreślone osobno — to ten sam ciąg liczb, który wraca w GHS i w procedurach OECD 420 i 423. Zapamiętaj go raz, a przyda się w trzech miejscach.</p>
+  </div>
+</section>
+
+<section id="ld50-przyklady">
+  <h2>LD<sub>50</sub> — konkretne liczby dla szczura</h2>
+  <p><dfn>LD<sub>50</sub></dfn> (dawka śmiertelna mediana) — dawka, po której ginie <strong>połowa</strong> zwierząt w badanej grupie. Im mniejsza liczba, tym substancja groźniejsza.</p>
+  <table>
+    <thead>
+      <tr><th>Substancja</th><th>LD<sub>50</sub> u szczura [mg/kg m.c.]</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Woda</td><td>9000</td></tr>
+      <tr><td>Etanol</td><td>7000</td></tr>
+      <tr><td>Glifosat</td><td>5600</td></tr>
+      <tr><td>Teobromina</td><td>950 (u psów tylko <strong>300</strong>)</td></tr>
+      <tr><td>Kofeina</td><td>190</td></tr>
+      <tr><td>Witamina D<sub>3</sub></td><td>37</td></tr>
+      <tr><td>Nikotyna</td><td>10</td></tr>
+      <tr><td>Aflatoksyny</td><td>5</td></tr>
+      <tr><td>Botulina</td><td><mark>0,001</mark></td></tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> dopiski mówią wprost: „Uszereguj dawki od najmniejszej do największej” oraz „może być uszereguj albo u którego zwierzęcia jest najwyższy”. Czyli na egzaminie może paść polecenie ustawienia tych substancji w kolejności albo pytanie, u którego gatunku dana wartość jest wyższa. Drugi dopisek: „najgorsza u szczura jest botulina, bo ona już w 0,001 mg zabije połowę populacji”. Nazwy wszystkich substancji są na slajdzie zakreślone.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> zwróć uwagę na dwie rzeczy. Po pierwsze — <strong>woda też ma LD<sub>50</sub></strong>. To najlepszy dowód na zasadę Paracelsusa: wszystko jest trucizną, decyduje dawka. Po drugie — <strong>teobromina</strong>: szczur znosi 950 mg/kg, a pies tylko 300 mg/kg. Dlatego czekolada jest niebezpieczna dla psów, a dla nas nie. To pokazuje, że LD<sub>50</sub> zawsze trzeba podawać razem z gatunkiem i drogą podania.</p>
+  </div>
+</section>
+
+<section id="etapy-badan">
+  <h2>Etapy badań w toksykometrii</h2>
+  <p>Badania układają się w kolejność, od najkrótszych do najdłuższych:</p>
+  <ol>
+    <li><strong>Toksyczność ostra</strong> — a przy okazji działanie drażniące/żrące na skórę i oko, działanie uczulające oraz metabolizm i toksykokinetyka.</li>
+    <li><strong>Toksyczność kumulatywna</strong></li>
+    <li><strong>Toksyczność podostra</strong></li>
+    <li><strong>Toksyczność podprzewlekła (subchroniczna)</strong></li>
+    <li><strong>Toksyczność przewlekła (chroniczna)</strong></li>
+    <li><strong>Ocena efektów odległych</strong> — działanie mutagenne, genotoksyczne, rakotwórcze, teratogenne, wpływ na płodność, rozrodczość i potomstwo.</li>
+    <li><strong>Ocena działania neurotoksycznego</strong></li>
+  </ol>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> nad schematem dopisek: „wynik pierwszego etapu decyduje, czy wejdziemy do drugiego etapu, a wynik drugiego — czy do trzeciego, itp.”. To jest sens całego schematu: to nie lista badań do odhaczenia, tylko <mark>kaskada bramek</mark>. Jeśli substancja wypadnie źle na etapie ostrym, dalej się jej nie bada.</p>
+  </div>
+
+  <h3>Porównanie rodzajów toksyczności — „tabelka”</h3>
+  <table>
+    <thead>
+      <tr><th>Toksyczność</th><th>Podanie substancji</th><th>Długość podania</th><th>Efekt działania (obserwacja)</th><th>Wynik badania</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>OSTRA</strong></td>
+        <td>jedna dawka</td>
+        <td>24 h</td>
+        <td>do 14 dni</td>
+        <td>GHS, LD<sub>50</sub></td>
+      </tr>
+      <tr>
+        <td><strong>PODOSTRA</strong></td>
+        <td>wiele dawek</td>
+        <td>14, 21, 28 dni</td>
+        <td>do 30 dni</td>
+        <td>LD<sub>50</sub>, NOAEL, LOAEL, efekty subletalne, współczynnik kumulacji K<sub>k</sub></td>
+      </tr>
+      <tr>
+        <td><strong>PODPRZEWLEKŁA</strong></td>
+        <td>wiele dawek</td>
+        <td>90 dni</td>
+        <td>~100 dni</td>
+        <td>NOAEL, LOAEL</td>
+      </tr>
+      <tr>
+        <td><strong>PRZEWLEKŁA</strong></td>
+        <td>wiele dawek</td>
+        <td>1 – 2 lata</td>
+        <td>1 – 2 lata</td>
+        <td>NOAEL, LOAEL, narządy krytyczne</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>We wszystkich badaniach wielodawkowych <mark>ilość dawek ≥ 3</mark>.</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> tabela jest podpisana „tabelka” — to znak, że trzeba ją umieć odtworzyć. Dodatkowe dopiski do niej:</p>
+    <ul>
+      <li><strong>OSTRA:</strong> „podanie związku na raz”, ale można też „podzielić na mniejsze porcje — podanie w ciągu 24 h”.</li>
+      <li><strong>PODOSTRA:</strong> „gdy substancja nierozpuszczalna — to badania nie mają sensu; nie podajemy zawiesin itp.”; „minimum przez 2 tygodnie podawana z paszą lub wodą”.</li>
+      <li><strong>Współczynnik kumulacji:</strong> K<sub>k</sub> = suma dawek / LD<sub>50</sub>.</li>
+      <li><strong>NOAEL</strong> = najwyższa dawka, która nie powoduje efektów niepożądanych. <strong>LOAEL</strong> = najniższa dawka, która wywołuje efekt niepożądany.</li>
+      <li><strong>Narządy krytyczne</strong> — „jako pierwsze uzyskują efekty toksyczne na poziomie molekularnym/biochemicznym”.</li>
+    </ul>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> <dfn>narząd krytyczny</dfn> to ten, który „pęka pierwszy”. Dla alkoholu to wątroba, dla ołowiu — układ nerwowy i krwiotwórczy. Jeśli wiemy, który narząd zareaguje najszybciej, wiemy też, co monitorować u narażonego pacjenta.</p>
+  </div>
+</section>
+
+<section id="toksycznosc-ostra">
+  <h2>Toksyczność ostra — procedury badawcze</h2>
+  <p>Toksyczność ostra to reakcja na <strong>jednorazowe</strong> podanie (lub podanie w ciągu 24 h). Dokładne postępowanie opisuje Załącznik do Rozporządzenia Ministra Zdrowia z 2003 roku. Kluczowe zdanie z tego dokumentu:</p>
+  <blockquote>
+    <p>Badania na zwierzętach przeprowadza się w sposób humanitarny, zgodnie z przepisami dotyczącymi zwierząt laboratoryjnych oraz zgodnie z międzynarodowymi zaleceniami. W przypadku istnienia kilku równoważnych metod wybiera się tę, która wymaga użycia najmniejszej liczby zwierząt.</p>
+  </blockquote>
+  <p>Przy badaniu toksyczności ostrej substancji podawanej <strong>drogą pokarmową</strong> zaleca się metodę ustalonej dawki lub metodę klas ostrej toksyczności.</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> fragment „najmniejszej liczby zwierząt” jest podkreślony i opatrzony dwoma wykrzyknikami. Obok dopisek „trudno zarejestrować nowe leki” oraz uwaga: <strong>„Chiny nie należą do MAD — jedna substancja, jedno badanie i nie poprawia się badań; nie uznajemy ich wyników, a oni naszych”</strong>. MAD (Mutual Acceptance of Data) to porozumienie OECD o wzajemnym uznawaniu wyników badań — dzięki niemu badania nie muszą być powtarzane w każdym kraju.</p>
+  </div>
+
+  <h3>Procedura klasyczna (test 401) — historia</h3>
+  <p>Została <mark>usunięta z wytycznych OECD</mark> z uwagi na dużą liczbę zwierząt i wysoką śmiertelność. Jak wyglądała:</p>
+  <ul>
+    <li>3 – 6 grup samców, w każdej 5 – 10 samców, 3 – 6 dawek → razem <strong>15 – 60 samców</strong>;</li>
+    <li>3 – 6 grup samic, w każdej 5 – 10 samic, 3 – 6 dawek → razem <strong>15 – 60 samic</strong>;</li>
+    <li>łącznie w badaniu <mark>30 – 120 zwierząt</mark>.</li>
+  </ul>
+
+  <h3>Procedury alternatywne (te obowiązujące dziś)</h3>
+  <table>
+    <thead>
+      <tr><th>Procedura</th><th>Skrót</th><th>Wytyczna OECD</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Procedura stałej dawki (Fixed Dose Procedure)</td><td>FD</td><td><strong>OECD 420</strong></td></tr>
+      <tr><td>Procedura klas toksyczności ostrej (Acute Toxic Class Method)</td><td>ATC</td><td><strong>OECD 423</strong></td></tr>
+      <tr><td>Procedura większej–mniejszej dawki (Up-Down-Up)</td><td>UDP</td><td><strong>OECD 425</strong></td></tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> nazwy wszystkich trzech procedur i ich numery (<mark>420, 423, 425</mark>) są osobno zakreślone. Numery trzeba znać na pamięć — i skojarzyć z nazwami.</p>
+  </div>
+
+  <h3>Procedura stałej dawki — OECD 420</h3>
+  <p>Ma <strong>dwa etapy</strong>: badanie wstępne i badanie zasadnicze. W obu testujemy ten sam zestaw czterech dawek: <mark>5, 50, 300, 2000 mg/kg</mark>.</p>
+  <h4>Badanie wstępne</h4>
+  <ul>
+    <li>Zaczyna się od dawki <strong>5</strong> albo <strong>50 mg/kg</strong> (albo od 300 lub 2000 mg/kg, jeśli spodziewamy się małej toksyczności).</li>
+    <li>Podanie <strong>dożołądkowe</strong>.</li>
+    <li>Na każdą dawkę przypada <strong>jedno zwierzę</strong> — i to <strong>samica</strong>.</li>
+    <li>Wynik u każdego zwierzęcia opisujemy jako: <strong>A</strong> = zgon, <strong>B</strong> = widoczna toksyczność, <strong>C</strong> = brak widocznej toksyczności i zgonu.</li>
+    <li>W zależności od wyniku idziemy w górę lub w dół skali dawek — albo od razu klasyfikujemy substancję do GHS kategorii 1.</li>
+  </ul>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> dopiski przy schemacie:</p>
+    <ul>
+      <li>„4 dawki: jedno zwierzę — samica — <strong>wykonuje się tylko na samicach!</strong>”</li>
+      <li>„Do żołądkowo”.</li>
+      <li>„Co pół godziny przez 24 h opisujemy objawy, jakie występują — i opisujemy je przez <mark>14 dni</mark>”.</li>
+      <li>„Jeśli umiera, to substancja jest odrzucana”.</li>
+      <li>„Następnie bierzemy kolejnego szczura i podajemy większą dawkę przez 14 dni itd., aż podamy następnemu zwierzęciu 2000 mg/kg”.</li>
+    </ul>
+  </div>
+
+  <h4>Badanie zasadnicze</h4>
+  <ul>
+    <li>Do badania zasadniczego wybieramy <strong>tylko jedną dawkę</strong> — tę, którą wskazało badanie wstępne.</li>
+    <li>Dawkę weryfikujemy na <mark>5 świeżych samicach</mark> (5 zwierząt na dawkę).</li>
+    <li>Wynik: <strong>A</strong> = co najmniej 2 zgony, <strong>B</strong> = ≥ 1 zwierzę z widoczną toksycznością i/lub 1 zgon, <strong>C</strong> = brak widocznej toksyczności i zgonu.</li>
+    <li>Na tej podstawie przypisujemy klasyfikację UE: <strong>T+</strong> (bardzo toksyczny), <strong>T</strong> (toksyczny), <strong>H/Xn</strong> (szkodliwy), <strong>U</strong> (nieklasyfikowany).</li>
+    <li>Jeśli dana dawka spowodowała śmierć już w badaniu wstępnym, dalszych zwierząt się nią nie bada.</li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> cała idea OECD 420 polega na tym, żeby nie zabijać zwierząt „na ilość”. Najpierw jedna samica na każdą dawkę — tanio i szybko znajdujemy mniej więcej właściwy poziom. Dopiero potem 5 zwierząt potwierdza ten jeden wynik. Stąd zamiast 30–120 zwierząt mamy ich kilkanaście. Dlatego też celem nie jest wyliczenie dokładnego LD<sub>50</sub>, tylko <strong>przypisanie do kategorii</strong>.</p>
+  </div>
+
+  <h3>Procedura klas toksyczności ostrej — OECD 423</h3>
+  <ul>
+    <li>Dawki startowe do wyboru: <strong>5, 50, 300 albo 2000 mg/kg m.c.</strong></li>
+    <li>Na każdy etap stosuje się <strong>3 zwierzęta</strong> (jednej płci, samice).</li>
+    <li>Patrzymy, ile zwierząt padło lub jest w agonii w danym etapie: wynik <strong>0–1</strong> prowadzi w jedną stronę schematu, <strong>2–3</strong> w drugą.</li>
+    <li>Krok po kroku dochodzimy do kategorii GHS: Kat. 1 (&gt; 0–5), Kat. 2 (&gt; 5–50), Kat. 3 (&gt; 50–300), Kat. 4 (&gt; 300–2000), Kat. 5 (&gt; 2000–5000) albo „nieklasyfikowane” (∞).</li>
+    <li>Każdej kategorii przypisane są wartości graniczne LD<sub>50</sub>: 5, 25, 30, 50, 200, 300, 500, 1000, 2000, 2500, 5000 mg/kg m.c.</li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> 420 i 423 różnią się liczbą zwierząt na krok (1 vs 3) i tym, co jest celem. W 420 szukamy dawki, która „coś robi, ale nie zabija”, i na jej podstawie klasyfikujemy. W 423 idziemy po drzewie decyzyjnym i wychodzimy wprost z kategorią GHS plus wartością graniczną LD<sub>50</sub>. W obu przypadkach dawki to zawsze ten sam zestaw: 5 / 50 / 300 / 2000.</p>
+  </div>
+</section>
+
+<section id="toksycznosc-kumulatywna">
+  <h2>Toksyczność kumulatywna (K-LD)</h2>
+  <p>To badanie odpowiada na pytanie: czy substancja <strong>kumuluje się</strong> w organizmie, czy raczej organizm się do niej <strong>przyzwyczaja</strong>.</p>
+  <ul>
+    <li>Związek podawany jest <strong>codziennie</strong>, w dawce wzrastającej <mark>1,5-krotnie co 4 dni</mark>, aż do padnięcia wszystkich zwierząt.</li>
+    <li>Badanie rozpoczyna się od dawki stanowiącej <mark>9% LD<sub>50</sub></mark>.</li>
+    <li><strong>5 zwierząt</strong> w grupie.</li>
+    <li>Dawka, przy której pada połowa zwierząt, to <dfn>K-LD</dfn> (kumulacyjna dawka śmiertelna).</li>
+  </ul>
+
+  <h3>Trzy możliwe wyniki</h3>
+  <table>
+    <thead>
+      <tr><th>Zależność</th><th>Interpretacja</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>K-LD = LD<sub>50</sub></td><td>Brak tolerancji i brak kumulacji.</td></tr>
+      <tr><td>K-LD &gt; LD<sub>50</sub></td><td><strong>Tolerancja</strong> na lek — organizm przyzwyczaił się, potrzeba więcej, żeby zabić.</td></tr>
+      <tr><td>K-LD &lt; LD<sub>50</sub></td><td><strong>Kumulacja</strong> leku — substancja odkłada się w organizmie, więc wystarcza mniej.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> wyróżnione są wszystkie cztery warunki techniczne (codziennie, 1,5-krotnie co 4 dni, start od 9% LD<sub>50</sub>, 5 zwierząt w grupie) oraz definicja K-LD. Trzy sytuacje z interpretacją też są podkreślone — to gotowe pytanie testowe: „co oznacza K-LD &lt; LD<sub>50</sub>?”.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> myśl o tym jak o wannie. Kumulacja to zatkany odpływ — woda (substancja) zbiera się, więc wystarczy mniejszy strumień, żeby się przelało. Tolerancja to sytuacja odwrotna: organizm rozkręcił enzymy i wypompowuje szybciej, więc żeby cokolwiek osiągnąć, trzeba lać mocniej.</p>
+  </div>
+</section>
+
+<section id="toksycznosc-podostra">
+  <h2>Toksyczność podostra — tu pojawiają się NOAEL i LOAEL</h2>
+  <ol>
+    <li>Robi się ją dla związków o <strong>spodziewanej niewielkiej toksyczności</strong>, produkowanych w niewielkich ilościach, o ograniczonym przeznaczeniu.</li>
+    <li>Badaną substancję podaje się codziennie przez <mark>14, 21 lub 28 dni</mark>, w zróżnicowanych dawkach.</li>
+    <li>Dawkę dzienną stanowi zwykle <dfn>MTD</dfn> — maksymalna dawka tolerowana, czyli <strong>maksymalna jednorazowa dawka, nie wywołująca śmierci żadnego ze zwierząt</strong>.</li>
+    <li>Przez cały okres podawania prowadzi się dokładne obserwacje zwierząt: zachowanie, ruchliwość, łaknienie, waga — żeby uchwycić objawy toksyczne.</li>
+    <li>Na zakończenie: oznaczenia <strong>hematologiczne, biochemiczne, makroskopowe i histopatologiczne</strong>.</li>
+  </ol>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> definicja MTD jest zakreślona w całości, podobnie okres 14/21/28 dni i zestaw badań końcowych. Osobny dopisek przy tabeli etapów: <strong>gdy substancja jest nierozpuszczalna, badanie nie ma sensu — nie podajemy zawiesin</strong>; substancja musi być podawana minimum przez 2 tygodnie z paszą lub wodą.</p>
+  </div>
+
+  <h3>NOAEL i LOAEL</h3>
+  <table>
+    <thead>
+      <tr><th>Parametr</th><th>Definicja</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><dfn>NOAEL</dfn> (No Observed Adverse Effect Level)</td><td><strong>Najwyższa</strong> dawka lub poziom ekspozycji, przy którym <strong>nie obserwuje się</strong> działań niepożądanych ani toksycznych.</td></tr>
+      <tr><td><dfn>LOAEL</dfn> (Lowest Observed Adverse Effect Level)</td><td><strong>Najniższa</strong> dawka lub poziom ekspozycji, przy którym <strong>widoczne są</strong> działania niepożądane lub toksyczne.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> NOAEL i LOAEL to dwa sąsiadujące szczeble drabiny: ostatni, na którym jeszcze nic się nie dzieje, i pierwszy, na którym już się dzieje. Uwaga na pułapkę: obie wartości zależą od tego, jakie dawki w ogóle przetestowaliśmy. Dlatego minimalna liczba dawek w badaniu to <mark>≥ 3</mark> — przy dwóch drabina ma za duże odstępy.</p>
+  </div>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> skróty NOAEL i LOAEL są wyróżnione na kilku slajdach z rzędu, a definicje dopisane odręcznie przy tabeli etapów. To najczęściej używane parametry w całym wykładzie — wracają potem przy ADI, MOS i MRSD.</p>
+  </div>
+</section>
+
+<section id="toksycznosc-podprzewlekla-i-przewlekla">
+  <h2>Toksyczność podprzewlekła i przewlekła</h2>
+
+  <h3>Podprzewlekła (subchroniczna)</h3>
+  <ol>
+    <li>Dostarcza informacji o zagrożeniu wynikającym z <strong>powtarzanej, przedłużonej ekspozycji obejmującej okres dojrzewania i wzrostu</strong>, aż do osiągnięcia dojrzałości.</li>
+    <li>Czas trwania to zwykle ok. <mark>1/10 normalnego okresu życia</mark> zwierzęcia — dla szczurów i myszy <strong>90 dni</strong>.</li>
+    <li>Używa się <strong>młodych zwierząt</strong> (np. szczury 4–5 tygodni).</li>
+    <li>Substancję podaje się <strong>w paszy</strong>, w <strong>3–4 różnych dawkach</strong>.</li>
+    <li>Wyznacza się <strong>NOAEL i LOAEL</strong>.</li>
+  </ol>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> wyróżnione: „okres dojrzewania i wzrostu, do osiągnięcia dojrzałości”, reguła 1/10 życia, młode zwierzęta (4–5 tyg.), podanie w paszy w 3–4 dawkach i wyznaczanie NOAEL/LOAEL. Praktycznie cały slajd — to znaczy, że liczby mają znaczenie.</p>
+  </div>
+
+  <h3>Przewlekła (chroniczna)</h3>
+  <ol>
+    <li>Cel: poznanie działania toksycznego przy długotrwałej ekspozycji, określenie <strong>narządów krytycznych</strong> i wstępna ocena ewentualnego działania <strong>rakotwórczego</strong>.</li>
+    <li>Badanie prowadzi się co najmniej <mark>12 miesięcy</mark>, a przy badaniu działania rakotwórczego <mark>2 lata</mark>.</li>
+    <li>Czas trwania to praktycznie cały okres życia zwierząt: szczury ok. <strong>2 lata</strong>, myszy <strong>1,5 roku</strong>, świnie <strong>5–7 lat</strong>.</li>
+  </ol>
+
+  <h4>Czas badania zależy od tego, jak długo lek będzie przyjmowany</h4>
+  <table>
+    <thead>
+      <tr><th>Rodzaj leku</th><th>Czas badania przewlekłego</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>A) Przyjmowane systematycznie i długotrwale (np. leki przeciwcukrzycowe)</td><td>1 – 2 lata</td></tr>
+      <tr><td>B) Stosowane w terapiach krótkotrwałych</td><td>3× dłużej niż przewidywany czas leczenia, <strong>nie krócej niż 6 tygodni</strong></td></tr>
+      <tr><td>C) Stosowane sporadycznie</td><td>4 tygodnie</td></tr>
+    </tbody>
+  </table>
+  <p>Substancję podaje się w paszy, w dawkach <mark>2–3-krotnie większych od dawek leczniczych</mark>; oddzielnej grupie podaje się dawkę <strong>MTD</strong>.</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> cały podział A/B/C jest zakreślony, w tym liczby: 1–2 lata, 3× dłużej / minimum 6 tygodni, 4 tygodnie. Wyróżniony też jest zapis o dawkach 2–3× większych od leczniczych i o osobnej grupie na MTD. Pamiętaj też o długościach życia: szczur ~2 lata, mysz 1,5 roku, świnia 5–7 lat.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> logika jest prosta — im dłużej człowiek będzie brał lek, tym dłużej trzeba go sprawdzać na zwierzętach. Lek na cukrzycę bierze się latami, więc i badanie trwa lata. Lek brany raz na kwartał wystarczy sprawdzić przez cztery tygodnie.</p>
+  </div>
+</section>
+
+<section id="co-sie-bada-u-zwierzat">
+  <h2>Co konkretnie bada się u zwierząt</h2>
+  <p>Niezależnie od rodzaju badania, zestaw oznaczeń jest podobny. To warto umieć wyliczyć.</p>
+
+  <h3>Badania ogólne</h3>
+  <ul>
+    <li>wygląd i ogólny stan zdrowia, zachowanie zwierząt</li>
+    <li>śmiertelność</li>
+    <li>codzienne spożycie paszy i wody</li>
+    <li>przyrost masy ciała</li>
+  </ul>
+
+  <h3>Badania hematologiczne</h3>
+  <ul>
+    <li>hematokryt</li>
+    <li>hemoglobina</li>
+    <li>krwinki czerwone, białe, płytki krwi</li>
+    <li>czas protrombinowy</li>
+  </ul>
+
+  <h3>Badania biochemiczne</h3>
+  <ul>
+    <li><strong>W surowicy:</strong> białko, glukoza, azot mocznikowy, TG (triglicerydy), cholesterol, elektrolity, enzymy — ALAT, ASPAT, AP (fosfataza zasadowa).</li>
+    <li><strong>W wątrobie:</strong> białko, enzymy — ALAT, ASPAT, AP.</li>
+  </ul>
+
+  <h3>Badania histopatologiczne</h3>
+  <p>Narządów i tkanek — czyli oglądanie pod mikroskopem, co dokładnie zmieniło się w tkankach.</p>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> to w zasadzie te same parametry, które lekarz zleca człowiekowi przy „badaniach kontrolnych”. ALAT i ASPAT pokażą uszkodzenie wątroby, azot mocznikowy — nerek, morfologia — szpiku. Ciekawostka z listy: enzymy oznacza się <strong>i w surowicy, i w samej wątrobie</strong>, bo czasem enzym jeszcze nie zdążył wyciec do krwi, a w narządzie zmiana już jest.</p>
+  </div>
+</section>
+
+<section id="kosmetyki-sed-mos-adi">
+  <h2>Wartości bezpieczeństwa: SED, MOS i ADI</h2>
+
+  <h3>SED — dawka narażenia ogólnoustrojowego (dla kosmetyków)</h3>
+  <p><dfn>SED</dfn> (Systemic Exposure Dose) to ile substancji z kosmetyku realnie wchodzi do organizmu. Są dwa wzory:</p>
+  <p><strong>Wzór 1:</strong> SED = [DAa (µg/cm<sup>2</sup>) × 10<sup>-3</sup> mg/µg × SSA (cm<sup>2</sup>) × F (dzień<sup>-1</sup>)] / 60 kg</p>
+  <ul>
+    <li><strong>SED</strong> — dawka narażenia ogólnoustrojowego</li>
+    <li><strong>DAa</strong> — ilość związku wchłaniana przez naskórek</li>
+    <li><strong>SSA (SAA)</strong> — powierzchnia skóry</li>
+    <li><strong>F</strong> — ilość aplikacji</li>
+    <li>60 kg — przyjęta standardowa masa ciała człowieka</li>
+  </ul>
+  <p><strong>Wzór 2:</strong> SED = A (mg/kg m.c./dzień) × C (%) / 100 × DAa (%) / 100</p>
+  <ul>
+    <li><strong>A</strong> — dzienna ekspozycja na produkt</li>
+    <li><strong>C</strong> — stężenie związku w produkcie</li>
+    <li><strong>DAa</strong> — ilość związku wchłaniana przez naskórek</li>
+  </ul>
+  <p>Źródło: SCCS/1501/12 — <em>SCCS's Notes of Guidance for the testing of Cosmetic Substances and their Safety Evaluation</em>.</p>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> we wzorze są trzy rzeczy, które decydują o ryzyku kosmetyku: ile substancji przejdzie przez skórę, na jak dużej powierzchni ją rozsmarowujesz i jak często. Krem do twarzy używany raz dziennie i balsam na całe ciało dwa razy dziennie to zupełnie inne SED, nawet przy tym samym składzie.</p>
+  </div>
+
+  <h3>MOS — margines bezpieczeństwa</h3>
+  <ul>
+    <li><strong>MOS = NOAEL / SED</strong> — w przemyśle kosmetycznym</li>
+    <li><strong>MOS = LD<sub>1</sub> / ED<sub>99</sub></strong> — w przemyśle farmaceutycznym</li>
+    <li><mark>MOS ≥ 100, im wyżej tym lepiej</mark></li>
+  </ul>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> przy slajdzie dopisek „ważne”. Oba wzory i warunek MOS ≥ 100 są zakreślone. Pytanie egzaminacyjne może brzmieć: „jaki jest wzór na MOS w kosmetyce, a jaki w farmacji?”.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> MOS to zapas bezpieczeństwa. Wersja kosmetyczna: ile razy dawka bezpieczna (NOAEL) jest większa od tej, którą naprawdę dostajesz z produktu (SED). Wersja farmaceutyczna: LD<sub>1</sub> to dawka zabijająca 1% populacji, ED<sub>99</sub> to dawka lecząca 99% — chcemy, żeby między „działa u prawie wszystkich” a „zabija choćby jednego” była jak największa przepaść.</p>
+  </div>
+
+  <h3>ADI — dopuszczalne dzienne pobranie</h3>
+  <p><dfn>ADI</dfn> (Acceptable Daily Intake) — największa ilość substancji, która może być przyjmowana codziennie, <strong>przez całe życie</strong> (np. z żywnością), bez ujemnych skutków dla zdrowia.</p>
+  <ul>
+    <li>ADI wyznacza się dla: <mark>dodatków do żywności, pozostałości pestycydów i pozostałości leków weterynaryjnych</mark>.</li>
+    <li>W UE zajmuje się tym <strong>EFSA</strong> — Europejski Urząd ds. Bezpieczeństwa Żywności.</li>
+    <li><strong>ADI = NOAEL / WN</strong>, gdzie <strong>WN</strong> to współczynnik niepewności = <mark>10</mark>.</li>
+  </ul>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> zakreślone: definicja ADI, lista zastosowań (dodatki do żywności, pestycydy, leki weterynaryjne — to szczególnie istotne dla weterynarii), nazwa EFSA i wartość WN = 10.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> zwróć uwagę, że wszystkie te wskaźniki startują z tego samego miejsca — z NOAEL — i dzielą go przez jakiś „margines głupoty”. ADI = NOAEL/10, MRSD = HED/10. Dziesiątka wraca w tym wykładzie wielokrotnie.</p>
+  </div>
+</section>
+
+<section id="ekstrapolacja-zwierzeta-czlowiek">
+  <h2>Ekstrapolacja: ze zwierzęcia na człowieka (HED i MRSD)</h2>
+  <p>Ostatni krok: mamy dane ze zwierząt, a chcemy wiedzieć, ile wolno podać pierwszemu człowiekowi w badaniu klinicznym. Szukana wielkość to <dfn>MRSD</dfn> — maksymalna zalecana bezpieczna dawka, używana do pierwszej fazy badań klinicznych (<strong>FIH</strong> — First In Human).</p>
+
+  <h3>Algorytm — cztery kroki</h3>
+  <ol>
+    <li>Wyznaczyć dawkę (mg/kg lub mg/kg/dzień), przy której nie obserwuje się działań niepożądanych — czyli <strong>NOAEL</strong>, u <mark>3 gatunków zwierząt</mark>.</li>
+    <li>Przeliczyć wartości NOAEL u zwierząt na <strong>równoważne dawki u ludzi (HED)</strong>.</li>
+    <li>Dokonać <strong>selekcji właściwego gatunku</strong> — czyli wybrać najniższą wartość HED.</li>
+    <li>Zastosować <strong>współczynnik bezpieczeństwa</strong>.</li>
+  </ol>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> cały ten czterostopniowy algorytm jest wyróżniony punkt po punkcie, razem z uwagą, że NOAEL bierzemy z <strong>trzech gatunków</strong>. To typowe pytanie: „opisz, jak wyznacza się MRSD”.</p>
+  </div>
+
+  <h3>HED — równoważna dawka u ludzi</h3>
+  <p><dfn>HED</dfn> (Human Equivalent Dose) wylicza się, biorąc pod uwagę <strong>powierzchnię ciała</strong> (BSA). Założenie: dawki skalują się w stosunku <mark>1:1</mark> pomiędzy gatunkami, gdy są znormalizowane na powierzchnię ciała.</p>
+  <p>Praktycznie: NOAEL wyrażony w mg/kg m.c. przeliczamy na HED (też w mg/kg m.c.) z tabeli przeliczeń — albo:</p>
+  <ul>
+    <li><strong>a)</strong> wartość NOAEL <strong>podzielić</strong> przez odpowiedni współczynnik, <strong>lub</strong></li>
+    <li><strong>b)</strong> wartość NOAEL <strong>pomnożyć</strong> przez odpowiedni współczynnik.</li>
+  </ul>
+  <p>Wybrane współczynniki z tabeli przeliczeń (FDA, Table 1 — Conversion of Animal Doses to Human Equivalent Doses Based on Body Surface Area):</p>
+  <table>
+    <thead>
+      <tr><th>Gatunek</th><th>Dzielnik</th><th>Mnożnik</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Mysz</td><td>12,3</td><td>0,08</td></tr>
+      <tr><td>Chomik</td><td>7,4</td><td>0,13</td></tr>
+      <tr><td>Szczur</td><td>6,2</td><td>0,16</td></tr>
+      <tr><td>Fretka</td><td>5,3</td><td>0,19</td></tr>
+      <tr><td>Świnka morska</td><td>4,6</td><td>0,22</td></tr>
+      <tr><td>Królik</td><td>3,1</td><td>0,32</td></tr>
+      <tr><td>Pies</td><td>1,8</td><td>0,54</td></tr>
+      <tr><td>Małpa</td><td>3,1</td><td>0,32</td></tr>
+      <tr><td>Mini-świnia</td><td>1,1</td><td>0,95</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Przykład liczbowy z wykładu</h3>
+  <table>
+    <thead>
+      <tr><th>NOAEL</th><th>Przez dzielenie</th><th>Przez mnożenie</th><th>HED</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>15 mg/kg u psów</td><td>15 : 1,8 = 8,33 mg/kg</td><td>15 × 0,54 = 8,1 mg/kg</td><td><strong>8 mg/kg</strong></td></tr>
+      <tr><td>50 mg/kg u szczurów</td><td>50 : 6,2 = 8,06 mg/kg</td><td>50 × 0,16 = 8 mg/kg</td><td><strong>8 mg/kg</strong></td></tr>
+      <tr><td>50 mg/kg u małp</td><td>50 : 3,1 = 16,13 mg/kg</td><td>50 × 0,32 = 16 mg/kg</td><td><strong>16 mg/kg</strong></td></tr>
+    </tbody>
+  </table>
+  <p>Wybieramy <mark>najniższą wartość HED</mark> → 8 mg/kg. Następnie:</p>
+  <p><strong>MRSD = HED / 10 = 0,8 mg/kg</strong></p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> na slajdzie wyróżnione są dwa zdania: „Wybieramy najniższą wartość HED” i „MRSD = HED/10 = 0,8 mg/kg”. Ten przykład liczbowy warto umieć przejść samodzielnie — jest idealny na zadanie obliczeniowe.</p>
+  </div>
+
+  <h3>Współczynnik bezpieczeństwa</h3>
+  <p>Dlaczego w ogóle dzielimy przez 10? Bo:</p>
+  <ul>
+    <li>ludzie są <strong>silniej wrażliwi na leki</strong> niż zwierzęta,</li>
+    <li>u zwierząt trudno ocenić objawy takie jak <strong>ból głowy, bóle mięśni, zaburzenia umysłowe</strong> — zwierzę tego nie zgłosi,</li>
+    <li>różna jest <strong>gęstość i wrażliwość receptorów</strong> u ludzi i zwierząt,</li>
+    <li>może pojawić się <strong>nieoczekiwana toksyczność</strong> związku,</li>
+    <li>odmienne są <strong>właściwości farmakokinetyczne</strong> związku u ludzi i zwierząt.</li>
+  </ul>
+  <p><strong>Domyślnie współczynnik bezpieczeństwa jest równy 10.</strong></p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> wyróżnione są wszystkie powody wprowadzenia współczynnika (silniejsza wrażliwość ludzi, trudność oceny bólu głowy / bólów mięśni / zaburzeń umysłowych, odmienna gęstość i wrażliwość receptorów) oraz zdanie, że domyślnie wynosi on 10.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> przeliczanie przez powierzchnię ciała, a nie przez masę, to kluczowa sztuczka. Mysz ma w stosunku do swojej masy ogromną powierzchnię i bardzo szybki metabolizm — gdyby liczyć wprost mg/kg, dostalibyśmy dla człowieka dawkę mocno zawyżoną. Dlatego mnożnik dla myszy to tylko 0,08, a dla psa aż 0,54. A potem i tak dzielimy przez 10, bo pierwszy człowiek w badaniu to nie jest miejsce na ryzyko.</p>
+  </div>
+</section>
+
+<section class="quiz" id="sprawdz-sie">
+  <h2>🧠 Sprawdź się</h2>
+
+  <details>
+    <summary>Uszereguj od najbardziej do najmniej toksycznej (LD<sub>50</sub> u szczura): kofeina, botulina, woda, nikotyna, aflatoksyny, etanol.</summary>
+    <p>Od najbardziej toksycznej (czyli od najniższego LD<sub>50</sub>): botulina 0,001 → aflatoksyny 5 → nikotyna 10 → kofeina 190 → etanol 7000 → woda 9000 mg/kg m.c. Najbardziej toksyczna jest <strong>botulina</strong>, najmniej — <strong>woda</strong>.</p>
+  </details>
+
+  <details>
+    <summary>Jakie są progi kategorii 1–4 GHS dla drogi pokarmowej?</summary>
+    <p>Kategoria 1: 0–5 mg/kg m.c.; Kategoria 2: 5–50; Kategoria 3: 50–300; Kategoria 4: 300–2000 mg/kg m.c. (To był dopisek „znać drogę pokarmową”.)</p>
+  </details>
+
+  <details>
+    <summary>Czym różni się NOAEL od LOAEL?</summary>
+    <p>NOAEL to <strong>najwyższa</strong> dawka, przy której <strong>nie obserwuje się</strong> działań niepożądanych. LOAEL to <strong>najniższa</strong> dawka, przy której działania niepożądane już <strong>są widoczne</strong>. To dwa sąsiednie szczeble tej samej drabiny dawek; minimalna liczba dawek w badaniu to ≥ 3.</p>
+  </details>
+
+  <details>
+    <summary>Co oznacza wynik K-LD &lt; LD<sub>50</sub>, a co K-LD &gt; LD<sub>50</sub>?</summary>
+    <p>K-LD &lt; LD<sub>50</sub> → <strong>kumulacja</strong> leku w organizmie. K-LD &gt; LD<sub>50</sub> → <strong>tolerancja</strong> na lek. K-LD = LD<sub>50</sub> → brak tolerancji i brak kumulacji. Badanie: dawka rośnie 1,5-krotnie co 4 dni, start od 9% LD<sub>50</sub>, 5 zwierząt w grupie.</p>
+  </details>
+
+  <details>
+    <summary>Dlaczego usunięto z wytycznych OECD procedurę klasyczną (test 401)?</summary>
+    <p>Z uwagi na <strong>dużą liczbę zwierząt</strong> (30–120 w jednym badaniu) oraz <strong>wysoką śmiertelność</strong>. Zastąpiły ją procedury alternatywne: OECD 420 (stałej dawki), OECD 423 (klas toksyczności ostrej) i OECD 425 (większej–mniejszej dawki).</p>
+  </details>
+
+  <details>
+    <summary>Na jakich zwierzętach i ile ich wykonuje się badanie wg OECD 420?</summary>
+    <p>Tylko na <strong>samicach</strong>. W badaniu wstępnym — <strong>jedno zwierzę na dawkę</strong>, dawki 5, 50, 300, 2000 mg/kg, podanie dożołądkowe. W badaniu zasadniczym wybraną dawkę weryfikuje się na <strong>5 świeżych samicach</strong>. Objawy opisuje się co pół godziny przez pierwsze 24 h, a obserwację prowadzi przez 14 dni.</p>
+  </details>
+
+  <details>
+    <summary>Co to są narządy krytyczne i w którym badaniu się je określa?</summary>
+    <p>To narządy, które jako <strong>pierwsze</strong> ujawniają efekty toksyczne na poziomie molekularnym/biochemicznym. Określa się je w badaniu <strong>toksyczności przewlekłej</strong> (1–2 lata), która służy też wstępnej ocenie działania rakotwórczego.</p>
+  </details>
+
+  <details>
+    <summary>Podaj wzory na MOS i wymagany próg.</summary>
+    <p>MOS = NOAEL/SED (przemysł kosmetyczny); MOS = LD<sub>1</sub>/ED<sub>99</sub> (przemysł farmaceutyczny). Wymagane: <strong>MOS ≥ 100</strong>, im wyżej, tym lepiej.</p>
+  </details>
+
+  <details>
+    <summary>Co to jest ADI, dla czego się je wyznacza i jak liczy?</summary>
+    <p>ADI — dopuszczalne dzienne pobranie: największa ilość substancji przyjmowana codziennie przez całe życie bez ujemnych skutków dla zdrowia. Wyznacza się je dla <strong>dodatków do żywności, pozostałości pestycydów i pozostałości leków weterynaryjnych</strong>. ADI = NOAEL/WN, gdzie WN (współczynnik niepewności) = 10. W UE zajmuje się tym EFSA.</p>
+  </details>
+
+  <details>
+    <summary>NOAEL wynosi 15 mg/kg u psa, 50 mg/kg u szczura i 50 mg/kg u małpy. Policz MRSD.</summary>
+    <p>HED: pies 15 × 0,54 = 8,1 ≈ 8 mg/kg; szczur 50 × 0,16 = 8 mg/kg; małpa 50 × 0,32 = 16 mg/kg. Wybieramy <strong>najniższą</strong> wartość HED = 8 mg/kg. MRSD = HED/10 = <strong>0,8 mg/kg</strong>.</p>
+  </details>
+
+  <details>
+    <summary>Dlaczego stosuje się współczynnik bezpieczeństwa i ile domyślnie wynosi?</summary>
+    <p>Bo ludzie są silniej wrażliwi na leki niż zwierzęta, a u zwierząt nie da się ocenić objawów takich jak ból głowy, bóle mięśni czy zaburzenia umysłowe. Dochodzi do tego odmienna gęstość i wrażliwość receptorów, możliwa nieoczekiwana toksyczność i inna farmakokinetyka. Domyślnie współczynnik wynosi <strong>10</strong>.</p>
+  </details>
+
+  <details>
+    <summary>Ile trwa badanie toksyczności podprzewlekłej i dlaczego akurat tyle?</summary>
+    <p>Ok. <strong>90 dni</strong> dla szczurów i myszy — to mniej więcej <strong>1/10 normalnego okresu życia</strong> zwierzęcia. Używa się młodych zwierząt (szczury 4–5 tyg.), substancję podaje się w paszy w 3–4 dawkach, a wyznacza się NOAEL i LOAEL.</p>
+  </details>
+</section>
+
+<nav class="pager"><a class="prev" href="wyklad-5.html"><small>← Wykład 5</small>Zatrucia roślinami u zwierząt</a><a class="next" href="wyklad-7.html"><small>Wykład 7 →</small>Toksykologia środowiska</a></nav>
+</article>
+</div>
+<footer>Notatki do nauki opracowane na podstawie slajdów i notatek z wykładów. To nie zastępuje materiałów prowadzących.</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

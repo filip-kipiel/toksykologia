@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wykład 1: Toksykologia ogólna — Toksykologia po ludzku</title>
+<meta name="description" content="Wykład wprowadzający: czym jest toksykologia, czym różni się trucizna od toksyny i ksenobiotyku oraz jak mierzymy toksyczność (LD50, LC50, kategorie CLP). Daje słownik pojęć i trzy grupy czynników — zależne od trucizny, organizmu i środowiska — na których opiera się cała reszta kursu.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧪</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+<a class="brand" href="index.html">🧪 Toksykologia <span>po ludzku</span></a><div class="spacer"></div>
+<button class="btn" id="review" aria-pressed="false" title="Pokaż tylko rzeczy podkreślane na wykładzie">⭐ Tryb powtórki</button><button class="btn" id="theme" title="Jasny / ciemny motyw">◐<span class="hide-sm"> Motyw</span></button>
+</div><div class="progress"></div></header>
+<div class="layout">
+<nav class="toc" aria-label="Spis treści"><h4>Wykład 1</h4><ol>
+<li><a class="special" href="#w-30-sekund">W 30 sekund</a></li>
+<li><a class="special" href="#najwazniejsze">⭐ Najważniejsze</a></li>
+<li><a href="#czym-jest-toksykologia">Czym jest toksykologia</a></li>
+<li><a href="#krotka-historia">Krótka historia toksykologii</a></li>
+<li><a href="#trucizna-toksyna-ksenobiotyk">Trucizna, toksyna, substancja toksyczna, ksenobiotyk</a></li>
+<li><a href="#dawki-i-ld50">Rodzaje dawek, LD50 i klasyfikacja toksyczności</a></li>
+<li><a href="#dzialania-niepozadane">Zakres działań niepożądanych</a></li>
+<li><a href="#drogi-narazenia">Drogi narażenia i szybkość efektu toksycznego</a></li>
+<li><a href="#rodzaje-zatruc">Co to jest zatrucie i jak je dzielimy</a></li>
+<li><a href="#zatrucia-egzogenne-i-endogenne">Zatrucia egzogenne i endogenne</a></li>
+<li><a href="#przyczyny-zatruc-u-zwierzat">Przyczyny zatruć u zwierząt</a></li>
+<li><a href="#czynniki-zalezne-od-trucizny">Czynniki zależne od trucizny</a></li>
+<li><a href="#czynniki-zalezne-od-organizmu">Czynniki zależne od organizmu</a></li>
+<li><a href="#czynniki-zalezne-od-srodowiska">Czynniki zależne od środowiska zewnętrznego</a></li>
+<li><a class="special" href="#sprawdz-sie">🧠 Sprawdź się</a></li>
+</ol></nav>
+<article>
+<div class="lecture-head"><div class="kicker">Wykład 1</div><h1>Toksykologia ogólna</h1><div class="who">dr Lucyna Pomierny-Chamioło</div></div>
+<section class="tldr" id="w-30-sekund">
+  <h2>W 30 sekund</h2>
+  <ul>
+    <li>Toksykologia to nauka o truciznach i zatruciach — od budowy chemicznej i mechanizmu działania, przez wykrywanie w materiale biologicznym, aż po ocenę toksyczności nowych związków.</li>
+    <li>Kluczowa zasada (Paracelsus): <mark>to dawka decyduje, czy substancja jest trucizną</mark>. Nie ma substancji „bezpiecznych” w każdej ilości.</li>
+    <li>Toksyczność mierzymy liczbowo: LD<sub>50</sub> (dawka zabijająca połowę badanych zwierząt, w mg/kg m.c.) i LC<sub>50</sub> (analogiczne stężenie w powietrzu/wodzie). Im mniejsze LD<sub>50</sub>, tym silniejsza trucizna.</li>
+    <li>Zatrucia dzielimy na ostre (objawy do 24 h po jednej dawce), podostre (do miesiąca) i przewlekłe (małe dawki przez miesiące — najczęściej metale).</li>
+    <li>Szybkość efektu zależy od drogi podania: dożylna i wziewna działają najszybciej, przezskórna najwolniej.</li>
+    <li>Przebieg zatrucia zależy od trzech grup czynników: od trucizny (m.in. lipofilność, podstawniki), od organizmu (gatunek, rasa, wiek, płeć, stan) i od środowiska (temperatura, ciśnienie, światło, wilgotność, promieniowanie).</li>
+    <li>W weterynarii najwięcej zatruć dotyczy psów i kotów; u zwierząt gospodarskich dominują rośliny trujące, azotany/azotyny, pestycydy i skażone pasze.</li>
+  </ul>
+</section>
+
+<section class="must" id="najwazniejsze">
+  <h2>⭐ Najważniejsze — podkreślane na wykładzie</h2>
+  <ol>
+    <li><strong>Lipofilne = bardziej toksyczne.</strong> Przy współczynniku podziału K<sub>o/w</sub> &gt; 1 substancja jest lipofilna, łatwo przechodzi przez błony komórkowe i dostaje się wszędzie — dlatego zwykle jest groźniejsza. Przy tym miejscu na slajdzie był dopisek z wykrzyknikiem.</li>
+    <li><strong>Kwaśne rozpuszcza się w kwaśnym, zasadowe w zasadowym.</strong> Reguła „podobne w podobnym” tłumaczy, gdzie w przewodzie pokarmowym dana trucizna się wchłonie.</li>
+    <li><strong>Droga dożylna — dotyczy głównie leków.</strong> Efekt natychmiastowy, bo nie ma etapu wchłaniania. W praktyce weterynaryjnej tą drogą trafiają do organizmu przede wszystkim leki, nie przypadkowe trucizny.</li>
+    <li><strong>Droga wziewna jest bardzo szybka i dotyczy substancji gazowych.</strong> Ogromna powierzchnia pęcherzyków płucnych + bezpośrednie wejście do krwi = błyskawiczne działanie.</li>
+    <li><strong>Przy drogach iniekcyjnych pamiętaj o nośniku i rozpuszczalniku.</strong> Dopisek obejmował drogę dootrzewnową, podskórną i domięśniową: to, w czym substancja jest rozpuszczona, zmienia szybkość jej wchłaniania.</li>
+    <li><strong>Droga przezskórna jest najwolniejsza.</strong> Skóra to realna bariera — trucizna wchłania się przez nią najdłużej.</li>
+    <li><strong>Antagonizm dyspozycyjny = zaburzenia w ADME.</strong> Dopisane na slajdzie: jedna substancja zmienia wchłanianie, dystrybucję, metabolizm lub wydalanie drugiej, przez co spada jej stężenie w tkance docelowej.</li>
+    <li><strong>Najczęstsze zatrucia przewlekłe to zatrucia metalami.</strong> Dopisek pod definicją zatruć przewlekłych.</li>
+    <li><strong>Substancja powoli wydalana kumuluje się w organizmie.</strong> Na wykresie narażenia powtarzanego podpisana krzywa A — stężenie nie zdąża spaść między dawkami.</li>
+    <li><strong>Przy dawkach wielokrotnych nawet niska dawka może stać się toksyczna.</strong> Z dopisku: substancja podawana wielokrotnie w niższej dawce — dopiero przy ok. 5. dawce wchodzimy w obszar toksyczny.</li>
+    <li><strong>Zakres odpowiedzi toksycznej.</strong> Zaznaczony na wykresie pas stężeń, powyżej którego pojawia się toksyczność; przy osi dopisane, że dopiero stężenie rzędu 4 (jednostek na wykresie) powoduje toksyczność.</li>
+    <li><strong>Synergizm — pytanie egzaminacyjne.</strong> Na wykładzie pokazano pytanie testowe: gdy efekt łącznego podania A i B jest większy niż suma efektów osobnych, to synergizm (2+2=20).</li>
+    <li><strong>Hapten — pytanie egzaminacyjne.</strong> Drugie pokazane pytanie: urushiol z trującego bluszczu (<em>Toxicodendron</em>) musi najpierw połączyć się z białkiem skóry, żeby układ odpornościowy go rozpoznał — to przykład haptenu.</li>
+  </ol>
+</section>
+
+<section id="czym-jest-toksykologia">
+  <h2>Czym jest toksykologia</h2>
+  <p><dfn>Toksykologia</dfn> to interdyscyplinarna nauka o truciznach i zatruciach. „Interdyscyplinarna” znaczy, że korzysta z chemii, biologii, medycyny i prawa naraz.</p>
+  <p>Czym się konkretnie zajmuje:</p>
+  <ul>
+    <li>budową chemiczną substancji toksycznych, ich właściwościami i przemianami — zarówno w organizmie, jak i w środowisku;</li>
+    <li>mechanizmami działania toksycznego (czyli: co dokładnie trucizna psuje w komórce);</li>
+    <li>wykrywaniem trucizn w materiale biologicznym (krew, mocz, tkanki) i oznaczaniem ich w środowisku;</li>
+    <li>doświadczalną oceną toksyczności nowych związków chemicznych.</li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> toksykolog odpowiada na trzy pytania: co to za substancja, co ona robi organizmowi i jak to udowodnić w próbce.</p>
+  </div>
+
+  <h3>Holistyczny podział toksykologii</h3>
+  <p>Na slajdzie podział wychodzi z jednego środka („toksykologia”) i rozgałęzia się na pięć kierunków:</p>
+  <table>
+    <thead>
+      <tr><th>Dział</th><th>Co obejmuje</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Historia toksykologii</td><td>rozwój dziedziny od starożytności do dziś</td></tr>
+      <tr><td>Ogólna</td><td>pojęcia podstawowe, czynniki toksyczności, toksykometria, toksykokinetyka, interakcje, mechanizmy, losy ksenobiotyków</td></tr>
+      <tr><td>Narządowa i układowa</td><td>układ pokarmowy i wątroba, układ oddechowy, skóra i przydatki, nefrotoksyczność, neurotoksyczność, układ wewnątrzwydzielniczy, krew i układ krwiotwórczy oraz krążenia, immunotoksyczność, toksykologia rozwojowa i reprodukcyjna</td></tr>
+      <tr><td>Stosowana</td><td>toksykologia weterynaryjna, nanotoksykologia, ocena ryzyka, ekotoksykologia i toksykologia środowiska, toksykologia żywności, kosmetyków, sądowa, kliniczna, analityczna i analiza toksykologiczna</td></tr>
+      <tr><td>Szczegółowa</td><td>toksykologia metali, trucizn naturalnych, pestycydów, substancji uzależniających</td></tr>
+    </tbody>
+  </table>
+  <p>Ten wykład to w całości <strong>toksykologia ogólna</strong> — pierwsza pozycja z listy „pojęcia podstawowe” i „czynniki toksyczności”.</p>
+</section>
+
+<section id="krotka-historia">
+  <h2>Krótka historia toksykologii</h2>
+  <p>Historii nie trzeba umieć co do dnia, ale nazwiska i „pierwsze razy” wracają na testach. Najprościej zapamiętać ją jako oś czasu.</p>
+
+  <h3>Starożytność</h3>
+  <ul>
+    <li><strong>Staroegipski papirus Ebersa</strong> (ok. 1500 r. p.n.e.) — opisy trucizn: cykuty, tojadu, opium, oraz metali: ołowiu, miedzi i antymonu.</li>
+    <li><strong>Księga Hioba</strong> (ok. 1400 r. p.n.e.) — opisy zatrutych strzał.</li>
+    <li><strong>Hipokrates, Teofrast z Eresos, Dioskurides</strong> — epoka powszechnego wykorzystywania trucizn w życiu publicznym.</li>
+    <li><strong>Teofrast z Eresos</strong> (370–287 r. p.n.e.) — opis roślin trujących w dziele „De Historia Plantarum”.</li>
+    <li><strong>Korneliusz Sulla</strong> (ok. 82 r. p.n.e.) — edykt „Lex Cornelia”, pierwsza ustawa o przeciwdziałaniu umyślnym zatruciom.</li>
+    <li><strong>Dioskurides Pedanios</strong> — pierwsza klasyfikacja trucizn na roślinne, zwierzęce i mineralne („De Materia Medica”).</li>
+  </ul>
+
+  <h3>Średniowiecze</h3>
+  <p><strong>Mojżesz Majmonides</strong> (1135–1204), filozof i lekarz, napisał traktat o leczeniu zatruć spowodowanych przez owady, węże i wściekłe psy — „Kitab as-sumum”. Opisał w nim zagadnienia <dfn>biodostępności</dfn> (czyli jaka część dawki faktycznie trafia do krwi) i zauważył, że mleko, masło i śmietana mogą opóźniać wchłanianie jelitowe.</p>
+
+  <h3>Renesans — Paracelsus</h3>
+  <p><strong>Philippus Aureolus Theophrastus Bombastus von Hohenheim — Paracelsus</strong> (1493–1541), szwajcarski lekarz i przyrodnik. Jego zdanie jest fundamentem całej dziedziny:</p>
+  <p><mark>„Wszystko jest trucizną i nic nią nie jest. Tylko dawka czyni, że dana substancja nie jest trucizną.”</mark></p>
+  <p>Jego teorie pozostają integralną częścią dzisiejszej toksykologii, farmakologii i lecznictwa.</p>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> woda w normalnej ilości jest życiodajna, a wypita w ogromnej objętości potrafi zabić (przewodnienie). Tlen leczy, ale czysty tlen pod ciśnieniem uszkadza płuca. Nie pytamy „czy to trucizna”, tylko „ile tego jest”.</p>
+  </div>
+
+  <p>W tej samej epoce działała <strong>Katarzyna Medycejska</strong> (1519–1589), królowa Francji, nazywana „trucicielką na tronie”. Testowała toksyczne mikstury na chorych i ubogich pod pozorem dostarczania żywności, zwracając uwagę na szybkość reakcji, skuteczność, stopień odpowiedzi poszczególnych organów oraz dolegliwości. Z dzisiejszej perspektywy to przykład obserwacji, które później stały się parametrami badania toksyczności — zdobyte w sposób całkowicie nieetyczny.</p>
+
+  <h3>XIX wiek i czasy nowożytne</h3>
+  <ul>
+    <li><strong>Mathieu Orfila</strong> (1787–1853) — na slajdzie pokazany jako postać przełomowa; uznawany za twórcę toksykologii sądowej.</li>
+    <li><strong>I wojna światowa</strong> — pierwsze użycie gazów bojowych: chlor i iperyt.</li>
+    <li><strong>II wojna światowa</strong> — eksterminacja ludności z użyciem m.in. Cyklonu B, tlenku węgla (CO), luizytu i fosgenu.</li>
+  </ul>
+
+  <h3>Po II wojnie światowej</h3>
+  <ul>
+    <li>powstanie dziedzin ochrony zdrowia, w tym medycyny pracy, a w niej toksykologii przemysłowej;</li>
+    <li>w toksykologii przemysłowej: ocena toksyczności nowych związków oraz ocena ekspozycji przez monitoring środowiskowy i biologiczny;</li>
+    <li>badania nad mechanizmami działania toksycznego;</li>
+    <li>epidemie zatruć, które zmieniły przepisy: <strong>smog londyński</strong>, <strong>choroba itai-itai</strong> (kadm), <strong>choroba Minamata</strong> (rtęć), <strong>encefalopatia ołowicza w USA</strong>.</li>
+  </ul>
+</section>
+
+<section id="trucizna-toksyna-ksenobiotyk">
+  <h2>Trucizna, toksyna, substancja toksyczna, ksenobiotyk</h2>
+  <p>Cztery pojęcia, które łatwo pomylić — a na egzaminie różnica jest punktowana.</p>
+  <table>
+    <thead>
+      <tr><th>Pojęcie</th><th>Definicja</th><th>Jak zapamiętać</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><dfn>Trucizna</dfn></td>
+        <td>Substancja, która wprowadzona do organizmu nawet w niewielkich ilościach wywołuje w nim uszkodzenia, zaburzenia czynności fizjologicznych lub śmierć. W środowisku zaburza równowagę biologiczną.</td>
+        <td>pojęcie najszersze — dotyczy skutku</td>
+      </tr>
+      <tr>
+        <td><dfn>Toksyna</dfn></td>
+        <td>Naturalna silna trucizna zwierzęca (<strong>zootoksyna</strong>) lub roślinna (<strong>fitotoksyna</strong>).</td>
+        <td>toksyna = pochodzenie naturalne</td>
+      </tr>
+      <tr>
+        <td><dfn>Substancja toksyczna</dfn></td>
+        <td>Trucizna syntetyczna, wyprodukowana przez człowieka lub będąca produktem ubocznym jego działalności, zdefiniowana pod względem chemicznym.</td>
+        <td>substancja toksyczna = dzieło człowieka</td>
+      </tr>
+      <tr>
+        <td><dfn>Ksenobiotyk</dfn></td>
+        <td>Substancja egzogenna dla organizmu, nie będąca naturalnym jego składnikiem ani normalnie przyjmowana z pożywieniem.</td>
+        <td>„ksenos” = obcy; ksenobiotyk nie musi być trujący!</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> jad żmii to toksyna (natura), pestycyd to substancja toksyczna (fabryka), a ksenobiotyk to każdy „obcy” związek w organizmie — także zwykły lek, który sam w sobie nie jest trucizną.</p>
+  </div>
+
+  <h3>Źródła trucizn</h3>
+  <ul>
+    <li><strong>Trucizny naturalne</strong>:
+      <ul>
+        <li>bakterie,</li>
+        <li>grzyby — trucizny grzybowe oraz <strong>mykotoksyny</strong> (ważne w weterynarii: pleśnie w paszy),</li>
+        <li>rośliny,</li>
+        <li>zwierzęta,</li>
+        <li>minerały.</li>
+      </ul>
+    </li>
+    <li><strong>Trucizny sztuczne</strong> — wytworzone przez człowieka.</li>
+  </ul>
+</section>
+
+<section id="dawki-i-ld50">
+  <h2>Rodzaje dawek, LD<sub>50</sub> i klasyfikacja toksyczności</h2>
+  <p>Skoro „dawka czyni truciznę”, trzeba umieć ją nazwać i zmierzyć. Dawki układają się w rosnącą drabinkę.</p>
+
+  <h3>Rodzaje dawek</h3>
+  <table>
+    <thead>
+      <tr><th>Dawka</th><th>Definicja</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><dfn>Dawka progowa</dfn> (graniczna, minimalna)</td><td>Ilość substancji zdolna do wywołania pierwszych dostrzegalnych skutków biologicznych.</td></tr>
+      <tr><td><dfn>Dawka lecznicza</dfn></td><td>Ilość substancji wykazująca działanie terapeutyczne bez istotnych zakłóceń procesów fizjologicznych.</td></tr>
+      <tr><td><dfn>Dawka toksyczna</dfn></td><td>Ilość substancji wywołująca efekt toksyczny.</td></tr>
+      <tr><td><dfn>Dawka śmiertelna</dfn></td><td>Ilość substancji powodująca nieodwracalne uszkodzenie lub porażenie ważnych dla życia ośrodków, czego konsekwencją jest śmierć organizmu.</td></tr>
+      <tr><td><dfn>LD<sub>50</sub></dfn> — medialna dawka śmiertelna</td><td>Statystycznie obliczona ilość substancji chemicznej, która po podaniu powoduje śmierć 50% organizmów badanych.</td></tr>
+    </tbody>
+  </table>
+
+  <h3>ED<sub>50</sub>, TD<sub>50</sub>, LD<sub>50</sub> na jednym wykresie</h3>
+  <p>Na slajdzie są trzy krzywe typu „S” (sigmoidalne), przesunięte względem siebie wzdłuż osi dawki. Oś pionowa to odsetek osobników odpowiadających na daną dawkę:</p>
+  <ul>
+    <li><strong>ED<sub>50</sub></strong> — dawka dająca efekt terapeutyczny u 50% osobników (krzywa niebieska, najbardziej na lewo),</li>
+    <li><strong>TD<sub>50</sub></strong> — dawka wywołująca efekt toksyczny u 50% osobników (krzywa zielona, pośrodku),</li>
+    <li><strong>LD<sub>50</sub></strong> — dawka zabijająca 50% osobników (krzywa czerwona, najbardziej na prawo).</li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> im większy odstęp między krzywą niebieską a zieloną, tym bezpieczniejszy lek — można zwiększać dawkę i jeszcze długo nie trafić w toksyczność. Gdy krzywe są blisko siebie, dawkowanie musi być bardzo precyzyjne (klasyczny przykład: glikozydy nasercowe).</p>
+  </div>
+
+  <h3>Przykładowe wartości LD<sub>50</sub> (mg/kg m.c., doustnie)</h3>
+  <p>Ta tabela to klasyk na testach — zwróć uwagę na kierunek: <strong>im mniejsza liczba, tym silniejsza trucizna</strong> (bo wystarczy mniej, żeby zabić).</p>
+  <table>
+    <thead>
+      <tr><th>Substancja</th><th>LD<sub>50</sub> (mg/kg m.c., p.o.)</th><th>Gatunek</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Alkohol etylowy</td><td>7060</td><td>mysz</td></tr>
+      <tr><td>Chlorek sodu (sól kuchenna)</td><td>3000</td><td>szczur</td></tr>
+      <tr><td>Kokaina</td><td>99</td><td>mysz</td></tr>
+      <tr><td>Nikotyna</td><td>50</td><td>szczur</td></tr>
+      <tr><td>Tal (tlenek talu)</td><td>39</td><td>mysz</td></tr>
+      <tr><td>Arszenik</td><td>15</td><td>szczur</td></tr>
+      <tr><td>Cyjanek potasu</td><td>10</td><td>szczur</td></tr>
+      <tr><td>Strychnina</td><td>0,16</td><td>szczur</td></tr>
+      <tr><td>Polon-210</td><td>9&nbsp;&times;&nbsp;10<sup>-6</sup></td><td>mysz</td></tr>
+    </tbody>
+  </table>
+  <p>Zwróć uwagę: nawet sól kuchenna ma swoje LD<sub>50</sub> — to najlepsza ilustracja zasady Paracelsusa. Źródło tabeli: Jurkowski K., Piekoszewski W., „Toksykologia”, PZWL 2020.</p>
+
+  <h3>Klasyfikacja toksyczności ostrej wg CLP</h3>
+  <p>Rozporządzenie (WE) nr 1272/2008 (<dfn>CLP</dfn> — przepisy o klasyfikacji, oznakowaniu i pakowaniu substancji) dzieli substancje na kategorie według <dfn>ATE</dfn> (oszacowanie toksyczności ostrej; może odpowiadać LD<sub>50</sub>, jeżeli jest ona dostępna).</p>
+  <table>
+    <thead>
+      <tr><th>Kategoria toksyczności</th><th>ATE — droga p.o. (mg/kg m.c.), np. LD<sub>50</sub></th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Kategoria 1</td><td>&le; 5</td></tr>
+      <tr><td>Kategoria 2</td><td>5–50</td></tr>
+      <tr><td>Kategoria 3</td><td>50–300</td></tr>
+      <tr><td>Kategoria 4</td><td>&gt; 300–2000</td></tr>
+    </tbody>
+  </table>
+  <p>Kategorie 1–3 noszą na opakowaniu piktogram czaszki, kategoria 4 — wykrzyknik. Im niższy numer kategorii, tym groźniejsza substancja.</p>
+
+  <h3>LC i LC<sub>50</sub> — gdy trucizna jest w powietrzu lub wodzie</h3>
+  <ul>
+    <li><dfn>Stężenie śmiertelne LC</dfn> — stężenie substancji toksycznej w medium środowiskowym (np. w powietrzu) powodujące śmierć organizmów żywych w określonym czasie po narażeniu.</li>
+    <li><dfn>LC<sub>50</sub></dfn> (medialne stężenie śmiertelne) — statystycznie obliczone stężenie substancji w medium środowiskowym, powodujące śmierć 50% organizmów danej populacji w określonych warunkach.</li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> LD mierzymy, gdy sami „podajemy” dawkę (mg na kg masy ciała). LC mierzymy, gdy zwierzę po prostu stoi w skażonym powietrzu — wtedy liczy się stężenie wokół niego i czas narażenia.</p>
+  </div>
+</section>
+
+<section id="dzialania-niepozadane">
+  <h2>Zakres działań niepożądanych</h2>
+  <p>Nie każde szkodliwe działanie to „klasyczne zatrucie dawką”. Wykład wymienia cztery odrębne zjawiska.</p>
+
+  <h3>Reakcja alergiczna (nadwrażliwość, uczulenie)</h3>
+  <p>Reakcja układu odpornościowego, nie efekt toksyczny wprost. Jej nasilenie sięga <mark>od drobnych zmian skórnych do śmiertelnego wstrząsu anafilaktycznego</mark>. Na slajdzie pokazano mechanizm haptenowy: mała cząsteczka (<dfn>hapten</dfn>) sama nie wywołuje odpowiedzi immunologicznej, dopiero po połączeniu z białkiem nośnikowym (carrier) powstaje koniugat, który układ odpornościowy rozpoznaje.</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> pokazano pytanie testowe o urushiol z trującego bluszczu (rodzaj <em>Toxicodendron</em>): aby układ odpornościowy go rozpoznał, musi najpierw zareagować i połączyć się z białkami skóry. Prawidłowa odpowiedź: urushiol jest przykładem <strong>haptenu</strong> (nie antygenu, nie superantygenu, nie cytokiny).</p>
+  </div>
+
+  <h3>Reakcja idiosynkratyczna</h3>
+  <p><dfn>Idiosynkrazja</dfn> — uwarunkowana genetycznie, nieprawidłowa reakcja na daną substancję chemiczną. Nie zależy od dawki w zwykły sposób i nie da się jej przewidzieć bez znajomości genotypu.</p>
+
+  <h3>Interakcje chemiczne</h3>
+  <p>To zaburzenia wchłaniania, wiązania z białkami, biotransformacji oraz wydalania, gdy działają dwie substancje naraz. Zapis „2+2” z wykładu jest najprostszym sposobem na zapamiętanie:</p>
+  <table>
+    <thead>
+      <tr><th>Typ interakcji</th><th>Zapis z wykładu</th><th>Co to znaczy</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Efekt addytywny</td><td>2 + 2 = 4</td><td>efekty po prostu się sumują</td></tr>
+      <tr><td>Efekt synergistyczny</td><td>2 + 2 = 20</td><td>razem działają dużo silniej niż suma osobnych działań</td></tr>
+      <tr><td>Potencjacja</td><td>0 + 2 = 10</td><td>substancja sama nieaktywna wzmacnia działanie drugiej</td></tr>
+      <tr><td>Antagonizm funkcjonalny</td><td>&darr;RR – &uarr;RR</td><td>dwie substancje działają przeciwstawnie na tę samą funkcję (np. jedna obniża, druga podnosi ciśnienie)</td></tr>
+      <tr><td>Antagonizm chemiczny</td><td>inaktywacja</td><td>substancje reagują ze sobą i wzajemnie się unieczynniają (np. odtrutka wiążąca metal)</td></tr>
+      <tr><td>Antagonizm dyspozycyjny</td><td>zaburzenia ADME</td><td>zmiana wchłaniania, dystrybucji, metabolizmu lub wydalania — spada stężenie w tkance docelowej</td></tr>
+      <tr><td>Antagonizm receptorowy</td><td>4 + 6 = 8</td><td>obie substancje konkurują o ten sam receptor, więc efekt jest mniejszy niż suma</td></tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> przy „antagonizmie dyspozycyjnym” dopisano odręcznie: <strong>zaburzenia w ADME &rarr; &darr; stężenia w docelowej tkance</strong>. Czyli trucizna nadal jest w organizmie, ale mniej jej dociera tam, gdzie mogłaby zadziałać.</p>
+  </div>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> pokazano pytanie testowe o synergizm: „gdy efekty łącznego podania A i B są większe niż suma efektów substancji podanych oddzielnie”, to <strong>synergizm</strong> — nie potencjacja (ta dotyczy sytuacji, gdy jedna substancja sama nie działa).</p>
+  </div>
+
+  <h3>Tolerancja</h3>
+  <p><dfn>Tolerancja</dfn> — zmniejszona reakcja na działanie toksyczne, wynikająca z wcześniejszego kontaktu z tą substancją lub związkiem o podobnej strukturze chemicznej. Na slajdzie jako ilustracja: Mitrydates VI Eupator (132–63 r. p.n.e.), który według przekazów przyjmował małe dawki trucizn, by się na nie uodpornić — stąd termin „mitrydatyzm”.</p>
+</section>
+
+<section id="drogi-narazenia">
+  <h2>Drogi narażenia i szybkość efektu toksycznego</h2>
+  <p>Ta sama dawka podana różnymi drogami daje zupełnie inny efekt — bo zmienia się tempo i stopień wchłaniania.</p>
+
+  <h3>Główne drogi i miejsca narażenia</h3>
+  <ul>
+    <li><strong>układ pokarmowy</strong> — najczęstsza droga zatruć u zwierząt (zjedzona pasza, roślina, trutka),</li>
+    <li><strong>płuca</strong> — gazy, pary, aerozole, pyły,</li>
+    <li><strong>skóra</strong> — preparaty spot-on, kąpiele, kontakt z rozlaną substancją.</li>
+  </ul>
+
+  <h3>Szybkość efektu — od najszybszej do najwolniejszej drogi</h3>
+  <p>Slajd przedstawia odwróconą piramidę; u góry drogi najszybsze, na dole najwolniejsze:</p>
+  <ol>
+    <li>droga dożylna,</li>
+    <li>droga wziewna,</li>
+    <li>droga dootrzewnowa,</li>
+    <li>droga podskórna,</li>
+    <li>droga domięśniowa,</li>
+    <li>droga śródskórna,</li>
+    <li>droga doustna,</li>
+    <li>droga przezskórna.</li>
+  </ol>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> przy drodze <strong>dożylnej</strong> dopisano, że dotyczy ona głównie leków. Przy <strong>wziewnej</strong> — że jest bardzo szybka i dotyczy substancji gazowych. Przy <strong>przezskórnej</strong> strzałka z podpisem: <strong>najwolniejsza</strong>.</p>
+  </div>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> klamrą objęto drogi dootrzewnową, podskórną i domięśniową z dopiskiem: <strong>trzeba pamiętać o nośniku / rozpuszczalniku, który będzie zmieniał wchłanianie</strong>. Ta sama substancja w roztworze wodnym i w oleju wchłonie się w innym tempie.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> dożylnie = substancja od razu jest we krwi, zero opóźnienia. Wziewnie = prawie tak samo szybko, bo płuca to ogromna powierzchnia wymiany. Doustnie = najpierw żołądek, jelito, potem wątroba (która część trucizny zdąży unieszkodliwić). Przezskórnie = przebijanie się przez warstwę rogową, czyli najdłużej.</p>
+  </div>
+</section>
+
+<section id="rodzaje-zatruc">
+  <h2>Co to jest zatrucie i jak je dzielimy</h2>
+  <p><dfn>Zatrucie</dfn> to stan zaburzeń czynności organizmu powstały pod wpływem trucizny — czyli skutki i objawy jej działania.</p>
+
+  <table>
+    <thead>
+      <tr><th>Rodzaj zatrucia</th><th>Narażenie</th><th>Czas / dynamika</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Ostre</strong></td>
+        <td>jednorazowa dawka trucizny</td>
+        <td>szybki rozwój objawów chorobowych z dużą dynamiką; objawy lub śmierć w przeciągu 24 h</td>
+      </tr>
+      <tr>
+        <td><strong>Podostre</strong></td>
+        <td>jednokrotne lub kilkakrotne narażenie</td>
+        <td>wyraźne objawy, ale nie tak gwałtowne; miesiąc lub krócej</td>
+      </tr>
+      <tr>
+        <td><strong>Przewlekłe</strong></td>
+        <td>długotrwałe działanie małych dawek</td>
+        <td>nie mniej niż kilka miesięcy; objawy narastają powoli i są mało specyficzne</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> pod definicją zatruć przewlekłych dopisano: <strong>najczęściej zatrucia przewlekłe to zatrucia metalami</strong> (ołów, kadm, rtęć — stąd choroby itai-itai i Minamata z części historycznej).</p>
+  </div>
+
+  <h3>Etiologia zatruć ostrych u poszczególnych gatunków</h3>
+  <table>
+    <thead>
+      <tr><th>Gatunek</th><th>Typowe przyczyny ostrych zatruć</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Pies</td><td>leki, żywność, rodentycydy</td></tr>
+      <tr><td>Kot</td><td>rośliny, leki, rodentycydy / insektycydy</td></tr>
+      <tr><td>Bydło</td><td>rośliny toksyczne, azotany/azotyny, pestycydy</td></tr>
+      <tr><td>Koń</td><td>rośliny toksyczne, jonofory, skażona pasza</td></tr>
+      <tr><td>Owce/kozy</td><td>rośliny toksyczne, azotany/azotyny, pestycydy</td></tr>
+    </tbody>
+  </table>
+  <p>Widać prawidłowość: u zwierząt towarzyszących dominują leki i preparaty domowe, u zwierząt gospodarskich — pasza, pastwisko i to, co na nim rośnie lub zostało rozpylone.</p>
+
+  <h3>Narażenie powtarzane i kumulacja</h3>
+  <p>Na wykresie z wykładu porównane są dwie sytuacje: dawka pojedyncza i dawki wielokrotne. Pokazane są trzy krzywe (A, B, C) różniące się szybkością eliminacji substancji z miejsca docelowego, oraz zaznaczony pas „zakres stężeń odpowiedzi toksycznej”.</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> krzywą A podpisano: <strong>powoli wydalana (kumuluje się w organizmie)</strong>. Przy pasie na górze wykresu dopisano: <strong>zakres odpowiedzi toksycznej</strong>, a przy osi — że to dopiero stężenie rzędu 4 (jednostek wykresu) powoduje toksyczność.</p>
+  </div>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> przy części „dawki wielokrotne” dopisano: <strong>substancja podawana wielokrotnie w niższej dawce — dopiero przy 5. dawce wpadamy w obszar toksyczny</strong>. To sedno kumulacji: pojedyncza dawka jest bezpieczna, ale kolejne nakładają się na siebie, zanim organizm zdąży wydalić poprzednią.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> wyobraź sobie wannę z zatkanym do połowy odpływem. Jedno wiadro wody spłynie bez problemu. Ale jeśli dolewasz wiadro co minutę, a odpływ jest wolniejszy — po kilku wiadrach woda przeleje się przez brzeg. „Brzeg wanny” to próg toksyczności.</p>
+  </div>
+</section>
+
+<section id="zatrucia-egzogenne-i-endogenne">
+  <h2>Zatrucia egzogenne i endogenne</h2>
+  <h3>Zatrucia egzogenne (intoksykacja)</h3>
+  <p>Trucizna pochodzi z zewnątrz. Dzielimy je według intencji.</p>
+  <ul>
+    <li><strong>Zatrucia celowe:</strong>
+      <ul>
+        <li>u zwierząt laboratoryjnych w celach doświadczalnych,</li>
+        <li>eutanazja osobników starych i nieuleczalnie chorych,</li>
+        <li>tępienie szkodników,</li>
+        <li>zatrucia złośliwe/intencjonalne — podłoże kryminalne.</li>
+      </ul>
+    </li>
+    <li><strong>Zatrucia przypadkowe:</strong>
+      <ul>
+        <li>środkami leczniczymi,</li>
+        <li>substancjami chemicznymi,</li>
+        <li>roślinami trującymi,</li>
+        <li>paszami,</li>
+        <li>jadami zwierzęcymi.</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3>Zatrucia endogenne (autointoksykacja)</h3>
+  <p><dfn>Autointoksykacja</dfn> to nagromadzenie endogennych toksycznych metabolitów — czyli organizm zatruwa się produktami własnej przemiany materii, gdy zawiedzie narząd, który normalnie je usuwa. Schemat z wykładu wskazuje trzy źródła:</p>
+  <table>
+    <thead>
+      <tr><th>Źródło</th><th>Toksyna endogenna</th><th>Skutek</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Wątroba</td>
+        <td>amoniak (NH<sub>3</sub>) — powstaje z rozkładu białek w jelitach, normalnie odtruwany w wątrobie w cyklu mocznikowym</td>
+        <td>encefalopatia wątrobowa</td>
+      </tr>
+      <tr>
+        <td>Nerki</td>
+        <td>toksyny mocznicowe — powstają m.in. z metabolizmu białek, normalnie usuwane z moczem</td>
+        <td>mocznica</td>
+      </tr>
+      <tr>
+        <td>Metabolizm energetyczny</td>
+        <td>ciała ketonowe (aceton, acetooctan, &beta;-hydroksymaślan) — przy ujemnym bilansie energetycznym: głodzenie, intensywna laktacja, ciąża, w wyniku nasilonej lipolizy i utleniania kwasów tłuszczowych</td>
+        <td>ketoza / toksemia ciążowa</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>Wszystkie trzy drogi prowadzą do tego samego: nagromadzenia endogennych toksyn we krwi.</p>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> to zatrucie „własnymi śmieciami”. Ketoza u krowy mlecznej czy toksemia ciążowa owiec to nie trutka z zewnątrz, tylko skutek tego, że organizm produkuje metabolity szybciej, niż umie je spalić lub usunąć.</p>
+  </div>
+</section>
+
+<section id="przyczyny-zatruc-u-zwierzat">
+  <h2>Przyczyny zatruć u zwierząt</h2>
+  <p>Wykład grupuje je w cztery kategorie:</p>
+  <table>
+    <thead>
+      <tr><th>Pasze złej jakości</th><th>Skażone pastwiska i łąki</th><th>Zafałszowania pasz</th><th>Leki i dodatki paszowe</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>mykotoksyny, metale, pestycydy, fitotoksyny, dioksyny</td>
+        <td>metale, pestycydy, fitotoksyny</td>
+        <td>melamina, smary jako tłuszcz paszowy</td>
+        <td>antybiotyki, leki przeciwbólowe, leki przeciwpasożytnicze, kokcydiostatyki</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>Kategoria „zafałszowania pasz” to zatrucia wynikające z oszustwa producenta — melamina dodawana, by sztucznie zawyżyć oznaczaną zawartość białka, czy smary podawane jako tłuszcz paszowy.</p>
+
+  <h3>Rozkład gatunkowy zatruć u zwierząt</h3>
+  <p>Dane z badania opublikowanego w Forensic Science International (2016, 266:440–448), w procentach:</p>
+  <table>
+    <thead>
+      <tr><th>Gatunek</th><th>Udział (%)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Psy</td><td>45,6</td></tr>
+      <tr><td>Koty</td><td>42,7</td></tr>
+      <tr><td>Ptaki</td><td>5,8</td></tr>
+      <tr><td>Lisy</td><td>3,6</td></tr>
+      <tr><td>Inne (owce, zając, kuna, królik, koń, szczur, borsuk)</td><td>2,3</td></tr>
+    </tbody>
+  </table>
+  <p>Psy i koty to razem blisko 90% przypadków — zwierzęta, które żyją najbliżej człowieka i jego chemii domowej.</p>
+</section>
+
+<section id="czynniki-zalezne-od-trucizny">
+  <h2>Czynniki zależne od trucizny</h2>
+  <p>Przebieg zatrucia zależy od trzech grup czynników: <strong>od trucizny</strong>, <strong>od środowiska</strong> i <strong>od organizmu</strong>. Zacznijmy od samej substancji.</p>
+  <ul>
+    <li>właściwości organoleptyczne (smak, zapach — decydują, czy zwierzę w ogóle to zje),</li>
+    <li>wielkość cząsteczek,</li>
+    <li>rozpuszczalność,</li>
+    <li>dysocjacja,</li>
+    <li>temperatura wrzenia i parowania (im łatwiej paruje, tym większe ryzyko narażenia wziewnego),</li>
+    <li>budowa chemiczna.</li>
+  </ul>
+
+  <h3>Rozpuszczalność i współczynnik podziału</h3>
+  <p>Kluczowy parametr to <dfn>K<sub>o/w</sub></dfn> — współczynnik podziału olej/woda, czyli K<sub>o/w</sub> = C<sub>o</sub>/C<sub>w</sub> (stosunek stężenia substancji w fazie olejowej do stężenia w fazie wodnej).</p>
+  <ul>
+    <li><strong>K<sub>o/w</sub> &gt; 1</strong> — charakter lipofilny (substancja „lubi” tłuszcze),</li>
+    <li><strong>K<sub>o/w</sub> &lt; 1</strong> — charakter hydrofilny (substancja „lubi” wodę).</li>
+  </ul>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> przy wzorze dopisano ze strzałką i wykrzyknikiem: <strong>lipofilne — bardziej toksyczne</strong>. Powód: błony komórkowe są zbudowane z lipidów, więc związek lipofilny łatwo je przekracza, wnika do komórek i odkłada się w tkance tłuszczowej.</p>
+  </div>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> nad tytułem slajdu dopisano regułę: <strong>kwaśne rozpuszcza się w kwaśnym, a zasadowe w zasadowym</strong>. Substancja niezdysocjowana (obojętna elektrycznie) łatwiej przechodzi przez błony — dlatego kwasy wchłaniają się już w kwaśnym żołądku, a zasady dopiero w zasadowym jelicie.</p>
+  </div>
+
+  <h3>Budowa chemiczna</h3>
+  <p><strong>Wiązania chemiczne:</strong> wiązania nienasycone związków alifatycznych zwiększają reaktywność chemiczną, a aromatycznych — potencjał oksydacyjny.</p>
+  <p><strong>Podstawniki</strong> — to, co „doczepione” do cząsteczki, przesuwa toksyczność w górę albo w dół:</p>
+  <table>
+    <thead>
+      <tr><th>Zwiększające toksyczność</th><th>Zmniejszające toksyczność</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>grupa nitrowa (-NO<sub>2</sub>)</td><td>grupa karboksylowa (-COO-)</td></tr>
+      <tr><td>grupa nitrozowa (-NO)</td><td>grupa sulfhydrylowa (-SH)</td></tr>
+      <tr><td>grupa aminowa (-NH<sub>2</sub>)</td><td>grupa sulfonowa (-SO<sub>2</sub>OH)</td></tr>
+      <tr><td>grupa cyjanowa (-CN)</td><td>grupa acetylowa (-CH<sub>3</sub>-CO-)</td></tr>
+      <tr><td>grupa metylowa (-CH<sub>3</sub>)</td><td>grupa metoksylowa (-CH<sub>3</sub>O-)</td></tr>
+      <tr><td>grupa azowa (-N=N-)</td><td>&nbsp;</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Długość łańcucha i jego rozgałęzienia</strong> — toksyczność węglowodorów alifatycznych rośnie wraz ze wzrostem długości łańcucha i stopnia rozgałęzienia.</p>
+  <p><strong>Izomeria strukturalna i optyczna</strong> — ten sam wzór sumaryczny, inna toksyczność:</p>
+  <ul>
+    <li>pozycja podstawnika w pierścieniu aromatycznym (orto / meta / para) zmienia aktywność związku,</li>
+    <li><strong>S-warfaryna</strong> działa silniej przeciwzakrzepowo niż jej odbicie lustrzane,</li>
+    <li><strong>fenwalerat</strong> — toksyczność i metabolizm zależne od stereoizomeru.</li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> izomery optyczne to jak prawa i lewa rękawiczka — ten sam materiał, ale pasuje tylko na jedną rękę. Receptor i enzym też „mają rękę”, więc jeden izomer działa silnie, a drugi prawie wcale.</p>
+  </div>
+</section>
+
+<section id="czynniki-zalezne-od-organizmu">
+  <h2>Czynniki zależne od organizmu</h2>
+  <p>Wykład wymienia cztery: cechy gatunkowe, rasowe i indywidualne, wiek zwierząt, płeć oraz stan organizmu. Dla weterynarza to najbardziej praktyczna część całego wykładu.</p>
+
+  <h3>Cechy gatunkowe</h3>
+  <ul>
+    <li><strong>Budowa układu pokarmowego</strong> — zwierzęta monogastryczne kontra przeżuwacze. U przeżuwaczy flora żwacza potrafi przekształcić substancję (np. azotany w groźniejsze azotyny).</li>
+    <li><strong>Różnice enzymatyczne</strong> — niska aktywność glukuronylotransferazy u kotów, cholinesterazy u bydła i psów.</li>
+    <li><strong>Zdolność do wymiotowania</strong> — gatunki, które nie wymiotują (koń, przeżuwacze, gryzonie), nie mają naturalnego mechanizmu pozbycia się trucizny z żołądka.</li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> niska glukuronylotransferaza u kota to powód, dla którego paracetamol jest dla kota skrajnie niebezpieczny — kot po prostu nie ma sprawnej „maszyny” do sprzęgania i unieszkodliwiania tego leku.</p>
+  </div>
+
+  <h3>Cechy rasowe</h3>
+  <p>To cechy genetyczne. Przykłady z wykładu: zatrucia królików atropiną, psów i kotów insektycydami fosforoorganicznymi.</p>
+
+  <h3>Wiek a zatrucia</h3>
+  <table>
+    <thead>
+      <tr><th>Noworodki i młode</th><th>Zwierzęta starsze</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          <ul>
+            <li>lepsze wchłanianie trucizn</li>
+            <li>niewykształcone bariery</li>
+            <li>niedojrzałość enzymów mikrosomalnych wątroby</li>
+            <li>mniejsza zdolność wiązania przez białka osocza</li>
+            <li>obniżona aktywność hormonalna</li>
+          </ul>
+        </td>
+        <td>
+          <ul>
+            <li>zmniejszona aktywność enzymatyczna oraz hormonalna</li>
+            <li>słabsza filtracja nerkowa</li>
+            <li>współistniejące choroby</li>
+            <li>niedotlenienie narządów</li>
+          </ul>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <p>Mechanizm jest inny, ale efekt podobny: i młode, i stare zwierzęta są bardziej wrażliwe niż osobniki dorosłe w pełni sił.</p>
+
+  <h3>Płeć a zatrucia</h3>
+  <ul>
+    <li>ogólnie bardziej wrażliwe są osobniki żeńskie,</li>
+    <li>ale bywa też odwrotnie:
+      <ul>
+        <li>nikotyna bardziej trująca dla samców myszy,</li>
+        <li>etanol i ołów — dla samców szczura,</li>
+        <li>digitoksyna — dla psów,</li>
+        <li>androgeny mogą nasilać metabolizm barbituranów.</li>
+      </ul>
+    </li>
+    <li>u podłoża leżą różnice płciowe w szybkości metabolizmu trucizn.</li>
+  </ul>
+
+  <h3>Stan organizmu — co sprzyja zatruciom</h3>
+  <ul>
+    <li>słaba kondycja,</li>
+    <li>wysoka wydajność (np. krowa w szczycie laktacji),</li>
+    <li>ciąża,</li>
+    <li>głodzenie,</li>
+    <li>dieta ubogobiałkowa/bezbiałkowa,</li>
+    <li>otłuszczenie,</li>
+    <li>choroby skóry i błon śluzowych,</li>
+    <li>choroby wątroby i nerek.</li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> wątroba i nerki to „oczyszczalnia” organizmu, a białko osocza to „taksówki”, które wiążą truciznę i trzymają ją z dala od tkanek. Głodzenie i dieta bezbiałkowa psują jedno i drugie. Otłuszczenie z kolei tworzy magazyn, w którym substancje lipofilne odkładają się na długo.</p>
+  </div>
+</section>
+
+<section id="czynniki-zalezne-od-srodowiska">
+  <h2>Czynniki zależne od środowiska zewnętrznego</h2>
+  <p>Ostatnia grupa czynników — warunki, w jakich zwierzę przebywa:</p>
+  <ul>
+    <li><strong>temperatura otoczenia</strong> — wpływa na tempo metabolizmu, parowanie substancji lotnych i przepływ krwi przez skórę,</li>
+    <li><strong>ciśnienie atmosferyczne</strong>,</li>
+    <li><strong>światło</strong> — niektóre substancje rozkładają się na świetle, inne dopiero wtedy stają się aktywne (reakcje fototoksyczne),</li>
+    <li><strong>wilgotność</strong> — sprzyja m.in. rozwojowi pleśni i mykotoksyn w paszy,</li>
+    <li><strong>promieniowanie jonizujące</strong>.</li>
+  </ul>
+  <p>Następny wykład: „Losy ksenobiotyków w organizmie” — czyli co się dzieje z substancją po wejściu do organizmu (ADME), o którym wspomniano już przy antagonizmie dyspozycyjnym.</p>
+</section>
+
+<section class="quiz" id="sprawdz-sie">
+  <h2>🧠 Sprawdź się</h2>
+
+  <details>
+    <summary>Dwie substancje podane razem dają efekt większy niż suma ich efektów osobnych. Jak nazywa się ta interakcja?</summary>
+    <p>Synergizm (zapis z wykładu: 2+2=20). Uwaga na pułapkę: potencjacja to sytuacja, w której jedna z substancji sama nie wykazuje działania (0+2=10).</p>
+  </details>
+
+  <details>
+    <summary>Urushiol z trującego bluszczu musi połączyć się z białkiem skóry, żeby układ odpornościowy go rozpoznał. Czego jest przykładem?</summary>
+    <p>Haptenu — małej cząsteczki, która sama nie wywołuje odpowiedzi immunologicznej, a staje się immunogenna dopiero po związaniu z białkiem nośnikowym.</p>
+  </details>
+
+  <details>
+    <summary>Czym jest LD<sub>50</sub> i w jakich jednostkach się ją podaje?</summary>
+    <p>Medialna dawka śmiertelna — statystycznie obliczona ilość substancji, która po podaniu powoduje śmierć 50% organizmów badanych. Podawana w mg/kg masy ciała, zawsze z określeniem drogi podania (np. p.o.) i gatunku. Im mniejsza wartość, tym silniejsza trucizna.</p>
+  </details>
+
+  <details>
+    <summary>Która droga narażenia daje najszybszy, a która najwolniejszy efekt toksyczny?</summary>
+    <p>Najszybsza jest droga dożylna (dotyczy głównie leków), tuż za nią wziewna (bardzo szybka, substancje gazowe). Najwolniejsza jest droga przezskórna. Przy drogach iniekcyjnych (dootrzewnowa, podskórna, domięśniowa) trzeba pamiętać o nośniku/rozpuszczalniku, bo zmienia on wchłanianie.</p>
+  </details>
+
+  <details>
+    <summary>Czym różnią się zatrucia ostre, podostre i przewlekłe?</summary>
+    <p>Ostre — po jednorazowej dawce, objawy lub śmierć w ciągu 24 h, duża dynamika. Podostre — po jedno- lub kilkukrotnym narażeniu, objawy wyraźne, ale łagodniejsze, miesiąc lub krócej. Przewlekłe — małe dawki przez nie mniej niż kilka miesięcy, objawy narastają powoli i są mało specyficzne; najczęściej są to zatrucia metalami.</p>
+  </details>
+
+  <details>
+    <summary>Co oznacza K<sub>o/w</sub> &gt; 1 i jak wiąże się to z toksycznością?</summary>
+    <p>Oznacza charakter lipofilny (substancja lepiej rozpuszcza się w fazie olejowej niż wodnej). Związki lipofilne są z reguły bardziej toksyczne — łatwiej przechodzą przez błony komórkowe i kumulują się w tkance tłuszczowej. K<sub>o/w</sub> &lt; 1 to charakter hydrofilny.</p>
+  </details>
+
+  <details>
+    <summary>Na czym polega antagonizm dyspozycyjny?</summary>
+    <p>Jedna substancja zaburza ADME drugiej — jej wchłanianie, dystrybucję, metabolizm lub wydalanie — przez co spada stężenie substancji w tkance docelowej. To nie jest blokowanie receptora (to antagonizm receptorowy) ani reakcja chemiczna między substancjami (antagonizm chemiczny).</p>
+  </details>
+
+  <details>
+    <summary>Dlaczego substancja podawana wielokrotnie w niskiej dawce może w końcu zatruć zwierzę?</summary>
+    <p>Bo jest powoli wydalana i kumuluje się w organizmie — kolejne dawki nakładają się, zanim poprzednia zostanie usunięta. Na wykresie z wykładu dopiero przy około piątej dawce stężenie wchodzi w zakres odpowiedzi toksycznej.</p>
+  </details>
+
+  <details>
+    <summary>Jakie cechy gatunkowe wpływają na przebieg zatrucia u zwierząt i co to są zatrucia endogenne?</summary>
+    <p>Cechy gatunkowe: budowa układu pokarmowego (monogastryczne kontra przeżuwacze), różnice enzymatyczne (niska aktywność glukuronylotransferazy u kotów, cholinesterazy u bydła i psów) oraz zdolność do wymiotowania. Zatrucia endogenne (autointoksykacja) to nagromadzenie własnych toksycznych metabolitów: amoniak przy niewydolności wątroby (encefalopatia wątrobowa), toksyny mocznicowe przy niewydolności nerek (mocznica), ciała ketonowe przy ujemnym bilansie energetycznym (ketoza / toksemia ciążowa).</p>
+  </details>
+
+  <details>
+    <summary>Jak CLP klasyfikuje toksyczność ostrą i co oznacza ATE?</summary>
+    <p>Rozporządzenie (WE) nr 1272/2008 dzieli substancje na 4 kategorie wg ATE dla drogi p.o.: kategoria 1 &le; 5 mg/kg m.c., kategoria 2: 5–50, kategoria 3: 50–300, kategoria 4: &gt; 300–2000. ATE to oszacowanie toksyczności ostrej, które może odpowiadać LD<sub>50</sub>, jeżeli jest ona dostępna.</p>
+  </details>
+</section>
+
+<nav class="pager"><a class="prev" href="index.html"><small>←</small>Wszystkie wykłady</a><a class="next" href="wyklad-2.html"><small>Wykład 2 →</small>Losy ksenobiotyków w organizmie</a></nav>
+</article>
+</div>
+<footer>Notatki do nauki opracowane na podstawie slajdów i notatek z wykładów. To nie zastępuje materiałów prowadzących.</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

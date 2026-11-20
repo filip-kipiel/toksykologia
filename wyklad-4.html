@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wykład 4: Mechanizmy działania toksycznego — Toksykologia po ludzku</title>
+<meta name="description" content="Jak trucizna krok po kroku dochodzi do komórki, co w niej psuje i dlaczego komórka umiera — cztery etapy działania toksycznego, trzy stany krytyczne komórki oraz różnica między apoptozą a nekrozą.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧪</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+<a class="brand" href="index.html">🧪 Toksykologia <span>po ludzku</span></a><div class="spacer"></div>
+<button class="btn" id="review" aria-pressed="false" title="Pokaż tylko rzeczy podkreślane na wykładzie">⭐ Tryb powtórki</button><button class="btn" id="theme" title="Jasny / ciemny motyw">◐<span class="hide-sm"> Motyw</span></button>
+</div><div class="progress"></div></header>
+<div class="layout">
+<nav class="toc" aria-label="Spis treści"><h4>Wykład 4</h4><ol>
+<li><a class="special" href="#w-30-sekund">W 30 sekund</a></li>
+<li><a class="special" href="#najwazniejsze">⭐ Najważniejsze</a></li>
+<li><a href="#etapy-dzialania-toksycznego">Cztery etapy rozwoju działania toksycznego</a></li>
+<li><a href="#etap-1-transport">Etap 1: transport — przeciąganie liny</a></li>
+<li><a href="#etap-2-czasteczka-docelowa">Etap 2a: reakcja z cząsteczką docelową</a></li>
+<li><a href="#trucizny-uklad-nerwowy-i-oddychanie">Przykłady działania specyficznego: nerwy, tlen, energia, enzymy</a></li>
+<li><a href="#etap-2b-mikrosrodowisko">Etap 2b: zmiana mikrośrodowiska biologicznego</a></li>
+<li><a href="#etap-3-zaburzenia-funkcji">Etap 3: zaburzenia funkcji komórkowych</a></li>
+<li><a href="#trzy-stany-krytyczne">Trzy stany krytyczne komórki</a></li>
+<li><a href="#nekroza-czy-apoptoza">Nekroza czy apoptoza — dwie formy śmierci komórki</a></li>
+<li><a href="#co-decyduje-o-rodzaju-smierci">Co decyduje o rodzaju śmierci komórki?</a></li>
+<li><a href="#etap-4-naprawa">Etap 4: naprawa i adaptacja</a></li>
+<li><a href="#kiedy-naprawa-zawodzi">Kiedy naprawa jest nieskuteczna</a></li>
+<li><a class="special" href="#sprawdz-sie">🧠 Sprawdź się</a></li>
+</ol></nav>
+<article>
+<div class="lecture-head"><div class="kicker">Wykład 4</div><h1>Mechanizmy działania toksycznego</h1><div class="who">Lucyna Pomierny-Chamioło</div></div>
+<section class="tldr" id="w-30-sekund">
+  <h2>W 30 sekund</h2>
+  <ul>
+    <li>Zatrucie to nie jeden „skok”, tylko łańcuch czterech etapów: transport trucizny do miejsca docelowego → reakcja z cząsteczką docelową → zaburzenie funkcji komórki → naprawa (albo jej brak).</li>
+    <li>Na etapie transportu organizm i trucizna „przeciągają linę”: wchłanianie, dystrybucja do celu, reabsorpcja i aktywacja metaboliczna pomagają truciźnie, a eliminacja przedukładowa, wydalanie, magazynowanie i detoksykacja chronią organizm.</li>
+    <li>Końcowa substancja toksyczna reaguje z cząsteczką docelową (białko, lipid, DNA) — niespecyficznie (addukty, stres oksydacyjny → mutacje, nowotwór) albo specyficznie (receptory, kanały jonowe, enzymy, oddychanie komórkowe).</li>
+    <li>Na poziomie komórki wszystko sprowadza się do trzech stanów krytycznych: deficytu ATP, wzrostu wewnątrzkomórkowego Ca<sup>2+</sup> i nadmiaru reaktywnych form tlenu i azotu (RFT/RFA). One się nawzajem napędzają.</li>
+    <li>Komórka może umrzeć na dwa sposoby: apoptoza (aktywna, „posprzątana”, bez zapalenia) albo nekroza (bierna, rozlana, z zapaleniem). O tym, która nastąpi, decyduje głównie dawka i to, czy starczyło ATP.</li>
+    <li>Etap 4 decyduje o finale: skuteczna naprawa i adaptacja = brak toksyczności; naprawa nieskuteczna lub nieprawidłowa = nekroza tkanek, zwłóknienie albo kancerogeneza.</li>
+  </ul>
+</section>
+
+<section class="must" id="najwazniejsze">
+  <h2>⭐ Najważniejsze — podkreślane na wykładzie</h2>
+  <ol>
+    <li><strong>Trzy szlaki apoptozy — dopisane ręcznie „WAŻNE!”.</strong> Schemat trzech ścieżek (receptory śmierci, uszkodzenie mitochondriów, uszkodzenie DNA) ma na slajdzie odręczny czerwony dopisek „WAŻNE!” i ponumerowane strzałki 1–3. To trzeba umieć opowiedzieć.</li>
+    <li><strong>„Pamiętać trzy stany krytyczne”.</strong> Odręczna notatka przy trójkącie ↓ATP – ↑Ca<sup>2+</sup> – ↑RFT/RFA. To są trzy mechanizmy zagrażające przeżyciu komórki i one tworzą błędne koło.</li>
+    <li><strong>Toksyczność pojawia się wtedy, gdy naprawa zawodzi.</strong> Odręczny dopisek przy schemacie etapów: toksyczność powstaje, „gdy naprawa wykracza poza zdolności organizmu lub jest nieprawidłowa”.</li>
+    <li><strong>Lewa strona schematu transportu = czynniki ułatwiające, prawa = ochrona.</strong> Tak to opisano odręcznie na slajdzie: pomarańczowe strzałki to „czynniki ułatwiające proces dotarcia substancji toksycznej do miejsca docelowego”, zielone to „ochrona”.</li>
+    <li><strong>Eliminacja przedukładowa = usunięcie trucizny, zanim dotrze do celu.</strong> Odręczne wyjaśnienia na slajdzie: eliminacja przedukładowa to „eliminacja, zanim dotrze do miejsca docelowego”, a dystrybucja poza miejsce docelowe to „kierowanie w miejsca inne niż docelowe”.</li>
+    <li><strong>Trzy mechanizmy toksycznej śmierci komórki — slajd z wykrzyknikami.</strong> Wyczerpanie ATP, wzrost Ca<sup>2+</sup> i nadprodukcja RFT/RFA są na slajdzie ujęte w wykrzykniki: „! Są to mechanizmy prowadzące do toksycznej śmierci komórki !”.</li>
+    <li><strong>Wyczerpanie ATP decyduje o rodzaju śmierci komórki.</strong> Wytłuszczone na slajdzie podsumowującym: to ATP jest czynnikiem krytycznym — jest ATP, będzie apoptoza; nie ma ATP, będzie nekroza.</li>
+    <li><strong>Gradient jonów jest „istotny dla procesu nekrozy!”.</strong> Ten wykrzyknik stoi w druku przy roli ATP w pompach jonowych — bez ATP komórka traci kontrolę nad jonami i wodą, puchnie i pęka.</li>
+    <li><strong>Eliminacja przedukładowa obniża toksyczność, ALE.</strong> Czerwony tekst na slajdzie: efekt pierwszego przejścia chroni organizm, ale sam może uszkadzać śluzówkę, wątrobę i płuca.</li>
+    <li><strong>Cząsteczki niezjonizowane lepiej rozpuszczają się w tłuszczach.</strong> Zaznaczone na czerwono przy reabsorpcji — dlatego wracają z kanalików nerkowych do krwi, a wydalanie kwasów i zasad zależy od pH.</li>
+    <li><strong>Nekroza = zapalenie, apoptoza = brak zapalenia.</strong> Jedyne dwa punkty zaznaczone na czerwono w tabeli porównawczej — klasyczne pytanie egzaminacyjne.</li>
+    <li><strong>Peroksydacja lipidów jest procesem autokatalitycznym.</strong> Podkreślone na slajdzie: jeden rodnik uruchamia lawinę, która sama się podtrzymuje.</li>
+    <li><strong>Stężenie Ca<sup>2+</sup> w komórce jest <em>ściśle regulowane</em>.</strong> Podkreślone w tytule slajdu: różnica wewnątrz/na zewnątrz wynosi 10 000 razy (0,1 µM wewnątrz, 1000 µM na zewnątrz).</li>
+    <li><strong>Wszystko, co mocno zaburza funkcje komórki, zabija komórkę.</strong> Czerwona ramka na slajdzie podsumowującym — zwłaszcza zaburzenie produkcji energii w mitochondriach i syntezy białek.</li>
+  </ol>
+</section>
+
+<section id="etapy-dzialania-toksycznego">
+  <h2>Cztery etapy rozwoju działania toksycznego</h2>
+  <p>Cały wykład trzyma się jednego szkieletu. Trucizna nie działa „od razu” — musi przejść przez kolejne etapy, a na każdym z nich organizm może ją zatrzymać.</p>
+  <ol>
+    <li><strong>Etap 1 — transport:</strong> z miejsca narażenia (skóra, przewód pokarmowy, płuca, iniekcja/ukąszenie, łożysko) do miejsca docelowego. Wchłanianie i dystrybucja.</li>
+    <li><strong>Etap 2 — reakcja:</strong> końcowa substancja toksyczna (a) reaguje z cząsteczką docelową albo (b) zmienia środowisko biologiczne wokół komórek.</li>
+    <li><strong>Etap 3 — zaburzenia funkcji komórkowych:</strong> dysfunkcja i uszkodzenie komórki.</li>
+    <li><strong>Etap 4 — naprawa i regeneracja:</strong> albo komórka/tkanka wraca do normy, albo naprawa jest niewłaściwa.</li>
+  </ol>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> przy schemacie dopisano odręcznie, kiedy w ogóle pojawia się toksyczność — „gdy naprawa wykracza poza zdolności organizmu lub jest nieprawidłowa”. Czyli sama obecność trucizny to za mało: toksyczność to wynik przegranej naprawy.</p>
+  </div>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> wyobraź sobie włamywacza. Najpierw musi dojechać pod dom i wejść (etap 1), potem coś zepsuć (etap 2), przez co dom przestaje działać — nie ma prądu, wody (etap 3). Na końcu przyjeżdża ekipa naprawcza (etap 4). Szkoda jest dopiero wtedy, gdy ekipa nie daje rady albo naprawi źle.</p>
+  </div>
+</section>
+
+<section id="etap-1-transport">
+  <h2>Etap 1: transport — przeciąganie liny</h2>
+  <p>Na tym etapie wszystko sprowadza się do jednego pytania: ile substancji dotrze do <dfn>miejsca docelowego</dfn> (tam, gdzie znajduje się cząsteczka, z którą trucizna zareaguje — białko, lipid, kwas nukleinowy lub kompleks makrocząsteczkowy). Cztery procesy ułatwiają truciźnie dotarcie do celu i cztery jej w tym przeszkadzają.</p>
+  <table>
+    <thead>
+      <tr><th>Ułatwiają dotarcie do celu</th><th>Chronią organizm</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Wchłanianie</td><td>Eliminacja przedukładowa</td></tr>
+      <tr><td>Dystrybucja do miejsca docelowego</td><td>Dystrybucja poza miejsce docelowe</td></tr>
+      <tr><td>Reabsorpcja</td><td>Wydalanie</td></tr>
+      <tr><td>Aktywacja metaboliczna (wzrost toksyczności)</td><td>Detoksykacja</td></tr>
+    </tbody>
+  </table>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> ten podział dopisano odręcznie wprost na slajdzie — lewa kolumna to „czynniki ułatwiające proces dotarcia substancji toksycznej do miejsca docelowego”, prawa to po prostu „ochrona”. Przy eliminacji przedukładowej dopisano „eliminacja, zanim dotrze do miejsca docelowego”, a przy dystrybucji poza cel — „kierowanie w miejsca inne niż docelowe”.</p>
+  </div>
+
+  <h3>Wchłanianie i eliminacja przedukładowa</h3>
+  <p><dfn>Wchłanianie</dfn> to przemieszczanie się substancji z miejsca narażenia do krążenia ogólnoustrojowego — przez transportery w przewodzie pokarmowym albo przez powłoki ciała. Zależy od: stężenia, rodzaju powierzchni kontaktu, cech warstwy nabłonkowej i <mark>rozpuszczalności w lipidach</mark>.</p>
+  <p><dfn>Eliminacja przedukładowa</dfn> (efekt pierwszego przejścia) to usunięcie substancji, zanim zdąży rozejść się po organizmie. Jest powszechna dla substancji wchłanianych w przewodzie pokarmowym:</p>
+  <ul>
+    <li><strong>Etanol</strong> — utleniany przez dehydrogenazę alkoholową już w komórkach śluzówki.</li>
+    <li><strong>Cyklosporyna</strong> — usuwana z enterocytów z powrotem do światła jelita przez glikoproteinę P i hydroksylowana przez cytochrom P450.</li>
+    <li><strong>Morfina</strong> — wiązana przez glukuronian w śluzówce jelit i w wątrobie.</li>
+  </ul>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> na czerwono zaznaczono haczyk — eliminacja i efekt pierwszego przejścia obniżają toksyczność, <strong>ale</strong> same mogą przyczyniać się do uszkodzeń śluzówki, wątroby i płuc. Obrona kosztuje.</p>
+  </div>
+
+  <h3>Dystrybucja do miejsca docelowego i poza nie</h3>
+  <table>
+    <thead>
+      <tr><th>Mechanizmy ułatwiające (do celu)</th><th>Mechanizmy ograniczające (poza cel)</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Porowatość nabłonka naczyń włosowatych wątroby i nerek</td>
+        <td>Wiązanie z białkami osocza</td>
+      </tr>
+      <tr>
+        <td>Transport wyspecjalizowany przez błonę (kanały jonowe, transportery) — np. arsen, bar, jony talu</td>
+        <td>Wyspecjalizowane bariery chroniące przed substancjami hydrofilowymi: krew–mózg, krew–płyn mózgowo-rdzeniowy, łożysko</td>
+      </tr>
+      <tr>
+        <td>Gromadzenie w organellach komórkowych — ksenobiotyki amfipatyczne z grupami aminowymi, lipofilne, kumulują się w lizosomach i mitochondriach (amiodaron → fosfolipidoza)</td>
+        <td>Dystrybucja do miejsc magazynowania — chlorowane węglowodory do adipocytów, ołów do kości</td>
+      </tr>
+      <tr>
+        <td>Odwracalne wiązanie wewnątrzkomórkowe — np. uwolnienie związanej z melaniną chloropromazyny → nefrotoksyczność</td>
+        <td>Połączenie z wewnątrzkomórkowymi białkami wiążącymi (metalotioneina – kadm) oraz usuwanie z komórek przez białka MDR (multidrug-resistance protein)</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> magazynowanie w tkance tłuszczowej czy w kościach to taki „areszt domowy” dla trucizny — nie działa, dopóki siedzi zamknięta. Problem w tym, że przy głodzeniu czy w ciąży magazyn się opróżnia i trucizna wraca do obiegu.</p>
+  </div>
+
+  <h3>Reabsorpcja i wydalanie</h3>
+  <p><dfn>Reabsorpcja</dfn> to powrót trucizny do organizmu zamiast jej usunięcia. Toksyny, które trafiły do kanalików nerkowych, mogą przenikać z powrotem przez komórki kanalików do okołokanalikowych naczyń włosowatych — zależy to od lipofilności i stopnia jonizacji. Mogą też być zwracane przez transportery (antybiotyki β-laktamowe). Toksyny wydalone z żółcią, przez żołądek, jelita, ślinę lub trzustkę bywają wchłaniane ponownie drogą dyfuzji przez śluzówkę jelita (krążenie jelitowo-wątrobowe).</p>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> na czerwono wyróżniono zasadę: <mark>cząsteczki niezjonizowane mają lepszą rozpuszczalność w tłuszczach</mark>, więc łatwiej wracają. Dlatego wydalanie kwasów i zasad organicznych zależy od pH — klasyczne przykłady: kwas salicylowy, barbiturany, amfetamina, prokainamid.</p>
+  </div>
+  <p><dfn>Wydalanie</dfn> to usuwanie ksenobiotyków z krwi do środowiska zewnętrznego. Narządy odpowiedzialne: <mark>wątroba i nerki</mark>. W kłębuszkach nerkowych filtrowane są substancje rozpuszczalne w osoczu. Brakuje natomiast skutecznych mechanizmów usuwania substancji nielotnych i silnie lipofilnych (np. polichlorowane bifenyle) — ich oporność na biotransformację prowadzi do kumulacji w organizmie.</p>
+
+  <h3>Aktywacja metaboliczna a detoksykacja</h3>
+  <p>To samo narzędzie — biotransformacja — może truciznę unieszkodliwić albo dopiero stworzyć. <dfn>Aktywacja metaboliczna</dfn> to przemiana do produktów szkodliwych:</p>
+  <ol>
+    <li><strong>Elektrofile</strong> (cząsteczki z luką elektronową) — np. acetaldehyd powstający z etanolu.</li>
+    <li><strong>Wolne rodniki</strong> (cząsteczki z niesparowanym elektronem na ostatniej orbicie) — np. fenotiazyny, aminy aromatyczne.</li>
+    <li><strong>Nukleofile</strong> (rzadko) — np. cyjanki powstające z amigdaliny przy udziale bakteryjnej β-glukozydazy.</li>
+    <li><strong>Substancje o aktywności oksydo-redukcyjnej</strong> — np. methemoglobina powstająca z przemiany azotynów do azotanów przy udziale reduktaz bakteryjnych w jelicie.</li>
+  </ol>
+  <p><dfn>Detoksykacja</dfn> to biotransformacja do nieszkodliwych metabolitów albo zapobieganie ich powstaniu: detoksykacja związków bez grup funkcyjnych (np. benzen), nukleofilów, elektrofilów, wolnych rodników i trucizn białkowych.</p>
+</section>
+
+<section id="etap-2-czasteczka-docelowa">
+  <h2>Etap 2a: reakcja z cząsteczką docelową</h2>
+  <p><dfn>Cząsteczka docelowa</dfn> to konkretna cząsteczka w organizmie, z którą reaguje końcowa substancja toksyczna. Żeby nią być, musi mieć trzy cechy: <strong>reaktywność, dostępność i krytyczną funkcję</strong> (jeśli jej uszkodzenie nic nie zmienia, nie ma toksyczności).</p>
+  <h3>Rodzaje reakcji</h3>
+  <ul>
+    <li>wiązanie niekowalencyjne (odwracalne),</li>
+    <li>wiązanie kowalencyjne (trwałe),</li>
+    <li>oderwanie atomu wodoru,</li>
+    <li>przeniesienie elektronów,</li>
+    <li>reakcja enzymatyczna.</li>
+  </ul>
+  <p>Efekt takiej reakcji to: upośledzenie funkcji cząsteczki, zniszczenie cząsteczki albo <strong>utworzenie nowych antygenów</strong> (organizm przestaje rozpoznawać własne białko). Toksyny mające więcej niż jeden typ reaktywności mogą działać na różne cząsteczki docelowe różnymi mechanizmami.</p>
+
+  <h3>Działanie niespecyficzne</h3>
+  <p>Substancja nie trafia w jeden konkretny cel, tylko „psuje wszystko dookoła”:</p>
+  <ul>
+    <li>addukty DNA → mutacje DNA,</li>
+    <li>addukty białkowe → zaburzona funkcja białek,</li>
+    <li>stres oksydacyjny → mutacje DNA.</li>
+  </ul>
+  <p>Dalej: aktywacja szlaków śmierci komórkowej i autoagresja (addukty białkowe działają jak nowe antygeny) → aktywacja procesów onkogenezy lub dezaktywacja procesów hamujących → niekontrolowana proliferacja → proces nowotworzenia.</p>
+
+  <h3>Działanie specyficzne</h3>
+  <table>
+    <thead>
+      <tr><th>Mechanizm</th><th>Skutek</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Aktywacja lub dezaktywacja kanałów jonowych i/lub receptorów</td><td>Zaburzenia funkcji komórkowych, wiele objawów patologicznych, śmierć komórek</td></tr>
+      <tr><td>Zahamowanie oddychania komórkowego</td><td>Deficyt energetyczny, śmierć komórek</td></tr>
+      <tr><td>Zahamowanie produkcji elementów budulcowych</td><td>Brak nukleotydów, lipidów, aminokwasów</td></tr>
+      <tr><td>Zahamowanie reakcji enzymatycznych</td><td>Zaburzenia procesów metabolicznych</td></tr>
+    </tbody>
+  </table>
+  <p>Wszystkie powyższe mechanizmy mogą dodatkowo indukować reakcję zapalną, która sama w sobie upośledza funkcję komórki.</p>
+</section>
+
+<section id="trucizny-uklad-nerwowy-i-oddychanie">
+  <h2>Przykłady działania specyficznego: nerwy, tlen, energia, enzymy</h2>
+
+  <h3>Wpływ trucizn na przewodzenie nerwowe — układ cholinergiczny</h3>
+  <p>Trucizna może zaatakować synapsę na cztery sposoby:</p>
+  <ul>
+    <li>agoniści receptora cholinergicznego (pobudzają receptor),</li>
+    <li>antagoniści receptora cholinergicznego (blokują receptor),</li>
+    <li>blokowanie uwalniania acetylocholiny,</li>
+    <li>hamowanie migracji jonów przez błonę.</li>
+  </ul>
+  <p>Klasyczne przykłady z natury to batrachotoksyna żab drzewołazów i tetrodotoksyna ryb z rodziny rozdymkowatych.</p>
+
+  <h3>Niedotlenienie tkanek — przyczyny</h3>
+  <p>Jedna z najczęstszych dróg do śmierci komórki. <mark>Najbardziej wrażliwe na niedotlenienie są mózg i serce.</mark></p>
+  <ul>
+    <li><strong>Deficyt tlenu w powietrzu oddechowym.</strong></li>
+    <li><strong>Toksyczna niedokrwistość:</strong> zatrucia ostre arsenowodorem, fenylohydrazyną, chloronitrobenzenem (hemoliza erytrocytów); zahamowanie syntezy hemoglobiny w przewlekłym zatruciu ołowiem; anemia aplastyczna po benzenie, promieniowaniu X, cytostatykach lub antymetabolitach.</li>
+    <li><strong>Unieczynnienie hemoglobiny:</strong> tlenek węgla, azotany III, aminy aromatyczne.</li>
+    <li><strong>Zablokowanie oddychania tkankowego</strong> (zahamowanie przepływu elektronów w łańcuchu oddechowym): tlenek węgla, cyjanki, azydek — blokują oksydazę cytochromową.</li>
+  </ul>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> tlen można odciąć na czterech poziomach — nie ma go w powietrzu, nie ma czym go wozić (niedokrwistość), transportowiec jest zepsuty (methemoglobina, karboksyhemoglobina) albo komórka nie umie go zużyć (cyjanki). Objaw ten sam: brak energii.</p>
+  </div>
+
+  <h3>Nieprawidłowe wykorzystanie energii spalania</h3>
+  <p>Fosforylacja oksydacyjna sprzęga utlenianie z produkcją ATP. <dfn>Rozprzężenie</dfn> tego procesu oznacza, że energia uwalnia się w niekontrolowany sposób — jako ciepło, a nie jako ATP. Objawia się to podwyższeniem ciepłoty ciała, a nawet może doprowadzić do zgonu. Przykład: zatrucie pochodnymi <strong>2,4-dinitrofenolu</strong>, stosowanymi jako pestycydy i obecnymi w nielegalnych preparatach „wspomagających odchudzanie”.</p>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> to jak silnik na luzie — pali paliwo na full, a samochód nie jedzie, tylko się grzeje. Stąd zgony z przegrzania po DNP.</p>
+  </div>
+
+  <h3>Inhibitory reakcji enzymatycznych</h3>
+  <ul>
+    <li><strong>Inhibitory esterazy acetylocholinowej</strong> — acetylocholina gromadzi się w synapsach i zakończeniach nerwowych, stymuluje receptory muskarynowe i nikotynowe na obwodzie i w OUN; zgon następuje na skutek porażenia ośrodka oddechowego.</li>
+    <li><strong>Fluorooctan</strong> — pestycyd do zwalczania gryzoni; jego metabolity silnie hamują reakcje cyklu Krebsa.</li>
+    <li><strong>Luizyt i tlenek arsenu III</strong> — związki As(III) reagują z grupami –SH enzymów i blokują cykl Krebsa.</li>
+  </ul>
+</section>
+
+<section id="etap-2b-mikrosrodowisko">
+  <h2>Etap 2b: zmiana mikrośrodowiska biologicznego</h2>
+  <p>Trucizna nie musi reagować z konkretną cząsteczką — wystarczy, że zepsuje warunki, w których komórka pracuje.</p>
+  <ul>
+    <li><strong>Substancje zmieniające stężenie jonów H<sup>+</sup> w wodnej biofazie:</strong> kwasy oraz substancje metabolizowane do kwasów — <strong>metanol</strong> (kwas mrówkowy), <strong>glikol etylenowy</strong> (kwas szczawiowy).</li>
+    <li><strong>Rozpuszczalniki i detergenty</strong> zmieniające fazę lipidową błony komórkowej.</li>
+    <li><strong>Substancje uszkadzające przez zajmowanie przestrzeni lub miejsca:</strong> substancje wytrącające się w kanalikach nerkowych oraz sulfonamidy, które zajmują miejsce wiązania bilirubiny na albuminach i przez to indukują toksyczność bilirubiny u noworodków.</li>
+  </ul>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> sulfonamid nie jest tu trucizną sam w sobie — po prostu „zajmuje miejsce w autobusie”, przez co wolna bilirubina krąży po krwi noworodka i uszkadza mózg.</p>
+  </div>
+</section>
+
+<section id="etap-3-zaburzenia-funkcji">
+  <h2>Etap 3: zaburzenia funkcji komórkowych</h2>
+  <p>To, co się stanie, zależy od <strong>roli cząsteczki docelowej</strong>. Jeśli trucizna trafi w element regulacji komórki (sygnały), skutki są inne niż wtedy, gdy trafi w utrzymanie komórki przy życiu.</p>
+  <table>
+    <thead>
+      <tr><th>Co zostało zaburzone</th><th>Skutek</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Zaburzenia ekspresji genowej (regulacja)</td>
+        <td>Niewłaściwy podział komórki → nowotwory, teratogeneza; niewłaściwa apoptoza → zanik tkanek, teratogeneza; niewłaściwa synteza białek</td>
+      </tr>
+      <tr>
+        <td>Dysregulacja bieżących funkcji komórkowych (regulacja)</td>
+        <td>Nieprawidłowa czynność neuromięśniowa: drżenie, drgawki, skurcze, arytmia; działanie nekrotyczne, porażenie</td>
+      </tr>
+      <tr>
+        <td>Zmiany w środowisku wewnętrznym (utrzymanie komórki)</td>
+        <td>Zaburzona synteza ATP, regulacja Ca<sup>2+</sup>, synteza białek, funkcja mikrotubul i błon → uszkodzenie lub śmierć komórki</td>
+      </tr>
+      <tr>
+        <td>Zmiany w środowisku zewnętrznym (utrzymanie komórki)</td>
+        <td>Zaburzona funkcja zintegrowanych układów, np. hemostaza → krwawienie</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="trzy-stany-krytyczne">
+  <h2>Trzy stany krytyczne komórki</h2>
+  <p>Jeśli masz zapamiętać z tego wykładu jedną rzecz o komórce, to właśnie tę trójkę. To trzy główne mechanizmy zagrażające przeżyciu komórki:</p>
+  <ol>
+    <li><strong>Deficyt ATP</strong> (↓ATP),</li>
+    <li><strong>Wzrost stężenia wewnątrzkomórkowego Ca<sup>2+</sup></strong> (↑Ca<sup>2+</sup>),</li>
+    <li><strong>Nadmierna produkcja RFT i RFA</strong> (↑reaktywnych form tlenu i azotu).</li>
+  </ol>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> obok trójkąta ↓ATP – ↑Ca<sup>2+</sup> – ↑RFT/RFA widnieje odręczna notatka: <mark>„pamiętać trzy stany krytyczne”</mark>. Drugi slajd z tym samym trójkątem opatrzono wykrzyknikami: „! Są to mechanizmy prowadzące do toksycznej śmierci komórki !”.</p>
+  </div>
+  <p>Najważniejsze jest to, że one się nawzajem napędzają — to błędne koło:</p>
+  <ul>
+    <li>↓ATP → nie działa Ca<sup>2+</sup>-ATPaza → ↑Ca<sup>2+</sup>;</li>
+    <li>↑Ca<sup>2+</sup> → ↑oksydaza ksantynowa (XO), ↑syntaza tlenku azotu (NOS), ↑transport elektronów przy ↓syntazie ATP → ↑RFT/RFA;</li>
+    <li>↑RFT/RFA → deaktywacja kompleksu MET, aktywacja PARP (w odpowiedzi na uszkodzenie DNA), ↓NAD(P)H → ↓ATP.</li>
+  </ul>
+  <p>Skróty: <dfn>Δφm</dfn> — mitochondrialny potencjał błonowy; <dfn>ATP-SYN</dfn> — syntaza ATP; <dfn>MET</dfn> — mitochondrialny transport elektronowy; <dfn>NOS</dfn> — syntaza tlenku azotu; <dfn>PARP</dfn> — poli(ADP-rybozo)polimeraza; <dfn>RFA</dfn> — reaktywne formy azotu; <dfn>RFT</dfn> — reaktywne formy tlenu; <dfn>XO</dfn> — oksydaza ksantynowa.</p>
+
+  <h3>I. Deficyt ATP</h3>
+  <p>ATP jest potrzebne komórce i jako cząsteczka do biosyntezy, i jako główne źródło energii. Konkretnie odpowiada za:</p>
+  <ol>
+    <li>transport jonów — Na<sup>+</sup>/K<sup>+</sup>-ATPaza (błona komórkowa), Ca<sup>2+</sup>-ATPaza (retikulum endoplazmatyczne i błona komórkowa) — czyli utrzymanie gradientu jonów,</li>
+    <li>reakcje biosyntezy (fosforylacja, adenylacja),</li>
+    <li>regulację przekazywania sygnału w komórkach pobudliwych,</li>
+    <li>wbudowywanie w nić DNA,</li>
+    <li>skurcze mięśni (aktyna/miozyna) i neurotransmisję,</li>
+    <li>polimeryzację cytoszkieletu (aktyna/tubulina),</li>
+    <li>podziały komórkowe,</li>
+    <li>utrzymanie morfologii komórki.</li>
+  </ol>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> przy punkcie o gradiencie jonów slajd zawiera wykrzyknik — „<mark>istotne dla procesu nekrozy!</mark>”. To właśnie utrata gradientu jonowego prowadzi prostą drogą do martwicy.</p>
+  </div>
+  <p><strong>Bezpośrednie konsekwencje deficytu ATP</strong> — zagrożone są pompy jonowe (Na/K-ATPaza, Ca<sup>2+</sup>-ATPaza), a dalej dwie drogi:</p>
+  <ul>
+    <li>utrata jonów i kontroli objętości komórki → obrzęknięcie komórki (napływ wody, wzrost wewnątrzkomórkowego Na<sup>+</sup>) → liza komórki → <strong>nekroza</strong>;</li>
+    <li>wzrost wewnątrzkomórkowego Ca<sup>2+</sup>/Na<sup>+</sup> → otwarcie kanałów napięciozależnych → depolaryzacja błony → jeszcze większy napływ Ca<sup>2+</sup> i Na<sup>+</sup> → <strong>nekroza</strong>.</li>
+  </ul>
+  <h4>Czynniki upośledzające syntezę ATP</h4>
+  <p><strong>A. Inhibitory dostarczania wodoru do łańcucha transportu elektronów</strong>, działające na:</p>
+  <ol>
+    <li>glikolizę (krytyczna dla neuronów): hipoglikemia,</li>
+    <li>glukoneogenezę (krytyczna dla komórek kanalików nerkowych): wyczerpanie koenzymu A,</li>
+    <li>oksydację kwasów tłuszczowych (krytyczna dla kardiomiocytów): hipoglicyna,</li>
+    <li>dehydrogenazę pirogronianową: arsenian,</li>
+    <li>cykl kwasu cytrynowego: fluorooctan,</li>
+    <li>czynniki powodujące wyczerpanie NADH.</li>
+  </ol>
+  <p><strong>B. Czynniki hamujące transport elektronów:</strong> inhibitory reduktazy NADH (rotenon, parakwat), inhibitory oksydazy cytochromowej (cyjanki, siarkowodór, azydek, mrówczan), akceptory elektronów (CCl<sub>4</sub>, doksorubicyna, menadion).</p>
+  <p><strong>C. Inhibitory dostarczania tlenu:</strong> powodujące paraliż oddechowy (depresanty OUN — opiaty, środki drgawkotwórcze), zakłócające wymianę gazową w płucach (CO<sub>2</sub>, NO<sub>2</sub>, fosgen), hamujące utlenowanie hemoglobiny (CO, związki methemoglobinotwórcze).</p>
+  <p><strong>D. Inhibitory fosforylacji ADP:</strong> DDT (insektycyd), oligomycyna.</p>
+  <p><strong>E. Substancje uszkadzające mitochondrialny DNA:</strong> leki przeciwwirusowe, chloramfenikol (przedawkowanie), etanol (przewlekłe spożycie).</p>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> ta lista to po prostu elektrownia rozebrana na części. Można odciąć dowóz paliwa (A), zepsuć taśmę produkcyjną (B), odciąć powietrze (C), zepsuć generator (D) albo zniszczyć dokumentację techniczną — mtDNA (E). Zwróć uwagę, że każda tkanka ma swoje wrażliwe miejsce: neurony — glikoliza, kanaliki nerkowe — glukoneogeneza, kardiomiocyty — oksydacja kwasów tłuszczowych.</p>
+  </div>
+
+  <h3>II. Długotrwały wzrost stężenia wewnątrzkomórkowego Ca<sup>2+</sup></h3>
+  <p>Jony Ca<sup>2+</sup> są zaangażowane w: regulację przekazywania sygnału (np. aktywacja fosfokinazy C przez DAG i Ca<sup>2+</sup>) oraz endocytozę, skurcze mięśni, polimeryzację cytoszkieletu, neurotransmisję (receptory glutaminianergiczne, kanały Ca<sup>2+</sup> i kanały napięciozależne) i plastyczność synaptyczną, indukcję enzymatyczną oraz pracę transporterów (Ca<sup>2+</sup>/ATPaza, wymiennik Na/Ca<sup>2+</sup>).</p>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> w tytule slajdu podkreślono, że stężenie Ca<sup>2+</sup> jest <em>ściśle regulowane</em>. Liczby do zapamiętania: <mark>różnica 10 000-krotna</mark> między stężeniem zewnątrz- i wewnątrzkomórkowym — 0,1 µM wewnątrz, 1000 µM na zewnątrz komórki.</p>
+  </div>
+  <p>Ta różnica jest utrzymywana dzięki nieprzepuszczalności błony plazmatycznej dla Ca<sup>2+</sup> i mechanizmom usuwającym Ca<sup>2+</sup> z cytoplazmy. Zapasy wapnia leżą poza cytoplazmą — w retikulum endoplazmatycznym i mitochondriach (jako fosforan wapnia).</p>
+  <p>Konsekwencje wzrostu Ca<sup>2+</sup> w komórce to <dfn>ekscytotoksyczność</dfn>:</p>
+  <ol>
+    <li><strong>Zmniejszenie rezerwy energetycznej</strong> — osłabienie mitochondrialnej syntezy ATP i jednocześnie zwiększone zużycie ATP przez aktywację Ca<sup>2+</sup>-ATPazy.</li>
+    <li><strong>Rozpad mikrofilamentów</strong> — upośledzenie ruchliwości komórek, zaburzenie ich morfologii i funkcji.</li>
+    <li><strong>Aktywacja enzymów hydrolitycznych</strong> — rozpad błony komórkowej, degradacja białek i kwasów nukleinowych.</li>
+    <li><strong>Nadprodukcja RFT i RFA</strong> — dezintegracja błon, uszkodzenie białek i kwasów nukleinowych.</li>
+  </ol>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> wapń w komórce to sygnał „do roboty!”. Gdy wlewa się go 10 000 razy więcej niż trzeba, komórka naraz włącza wszystkie procesy, zużywa resztę ATP i trawi samą siebie.</p>
+  </div>
+
+  <h3>III. Stres oksydacyjny</h3>
+  <p><dfn>Stres oksydacyjny</dfn> to dysbalans pomiędzy ilością komórkowych oksydantów i antyoksydantów — na korzyść oksydantów.</p>
+  <p><strong>Bezpośrednie wytwarzanie RFT i RFA przez ksenobiotyki:</strong> bioaktywacja ksenobiotyków (tetrachlorek węgla, benzen), związki redoks (parakwat), metale przejściowe (Fe<sup>2+</sup>, Cu<sup>2+</sup>), hamowanie mitochondrialnego łańcucha transportu elektronów (fitotoksyny).</p>
+  <p><strong>Pośrednie:</strong> wzrost wewnątrzkomórkowego Ca<sup>2+</sup> zwiększa ilość RFT i RFA oraz indukcja cytochromów P450.</p>
+  <h4>Peroksydacja lipidów — krok po kroku</h4>
+  <ol>
+    <li>Wolny rodnik odłącza atom wodoru od cząsteczki kwasu tłuszczowego.</li>
+    <li>Powstały rodnik lipidowy (L·) przyłącza cząsteczkę tlenu → lipidowy rodnik nadtlenkowy (LOO·).</li>
+    <li>LOO· przejmuje atom wodoru od innego lipidu → nadtlenek lipidu (LOOH) — i tu zaczyna się lawina, bo „obrabowany” lipid staje się kolejnym rodnikiem.</li>
+    <li>LOOH wchodzi w reakcję Fentona i przy udziale jonów Fe(II) powstaje rodnik alkoksylowy lipidu.</li>
+    <li>Fragmentacja rodnika daje aldehyd lipidowy oraz kolejne wolne rodniki.</li>
+  </ol>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> podkreślone na slajdzie — <mark>peroksydacja lipidów jest procesem autokatalitycznym</mark>, czyli sama siebie podtrzymuje i nabiera rozpędu.</p>
+  </div>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> to jak jełczenie masła, tylko że dzieje się w Twoich błonach komórkowych. Jedna iskra wystarczy, żeby zapalił się cały las — dlatego antyoksydanty (witamina E, witamina C) są tak ważne.</p>
+  </div>
+  <p><strong>Konsekwencje nadprodukcji RFT i RFA:</strong> peroksydacja lipidów → uszkodzenie błon i/lub obrzęk komórki → liza komórki; ↓ATP → zaburzenie osmolarności i obrzęk → zniszczenie komórki; ↑Ca<sup>2+</sup> → rozpad mikrofilamentów i pęcherzykowa fragmentacja błony → zniszczenie komórki.</p>
+</section>
+
+<section id="nekroza-czy-apoptoza">
+  <h2>Nekroza czy apoptoza — dwie formy śmierci komórki</h2>
+  <h3>Apoptoza</h3>
+  <p><dfn>Apoptoza</dfn> to główna forma programowanej śmierci komórki — nie jest tak niebezpieczna dla organizmu jak nekroza.</p>
+  <ul>
+    <li>aktywna forma śmierci — komórka „popełnia samobójstwo” pojedynczo,</li>
+    <li>zależna od enzymów z rodziny <strong>kaspaz</strong>,</li>
+    <li>umierające komórki kurczą się, chromatyna ulega kondensacji, komórka fragmentuje i uwalnia małe <strong>ciała apoptotyczne</strong> otoczone błoną, które fagocytują komórki odpornościowe (makrofagi),</li>
+    <li>składniki wewnątrzkomórkowe nie wydostają się na zewnątrz, więc sąsiednie komórki nie cierpią.</li>
+  </ul>
+  <p>Apoptoza służy organizmowi do eliminacji komórek z mutacjami, niepotrzebnych lub niebezpiecznych. Ma kluczowe znaczenie dla prawidłowego rozwoju zarodka i profilaktyki nowotworów.</p>
+  <p><strong>Fenotyp komórki apoptotycznej:</strong> zmniejszenie objętości komórki i jądra, utrata przyczepności do sąsiednich komórek, pęcherzyki na powierzchni, fragmentacja DNA (podział chromatyny na małe fragmenty), szybkie pochłonięcie przez komórki fagocytujące.</p>
+  <p><strong>Czynniki wywołujące apoptozę:</strong> zewnętrzne — niedobór czynników wzrostu, nadmiar cytokin (TNF); wewnętrzne — nieprawidłowości w budowie DNA.</p>
+
+  <h3>Trzy szlaki apoptozy</h3>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> ten slajd ma odręczny, czerwony dopisek <mark>„WAŻNE!”</mark> oraz ręcznie ponumerowane strzałki 1, 2, 3 przy każdej ścieżce. Trzeba umieć wymienić wszystkie trzy i wiedzieć, co je uruchamia.</p>
+  </div>
+  <ol>
+    <li><strong>Zewnątrzpochodna</strong> (niezależna od mitochondriów) — inicjowana stymulacją receptorów śmierci <strong>Fas i TNF1</strong>. Receptory te przez białka adaptorowe aktywują kaspazy inicjujące, a te — kaspazy wykonawcze hydrolizujące białka.</li>
+    <li><strong>Wewnątrzpochodna, mitochondrialna</strong> — inicjowana zaburzeniami przepuszczalności błony mitochondriów i/lub uwalnianiem <strong>cytochromu c</strong>, co aktywuje kaspazy inicjujące i wykonawcze.</li>
+    <li><strong>Wewnątrzpochodna, od uszkodzenia DNA</strong> — uszkodzone DNA aktywuje i stabilizuje białko <strong>p53</strong>, co zwiększa ekspresję białek Bax (pośredniczą w uwalnianiu cyt c) oraz Fas (aktywacja szlaku zewnątrzpochodnego).</li>
+  </ol>
+  <p>Wszystkie trzy zbiegają się w tym samym miejscu: kaspazy wykonawcze → hydroliza swoistych białek komórkowych → apoptoza.</p>
+
+  <h3>Nekroza</h3>
+  <p><dfn>Nekroza</dfn> (martwica) to nieprogramowana, niebezpieczna śmierć komórki.</p>
+  <ul>
+    <li>bierna forma śmierci, wywołana przypadkowym uszkodzeniem tkanki — nie obejmuje aktywacji żadnego programu komórkowego,</li>
+    <li>wczesna utrata integralności błony plazmatycznej, obrzęk komórki, a następnie jej rozerwanie,</li>
+    <li>zawartość komórki i jej mitochondriów wylewa się do tkanki, uszkadza sąsiednie komórki i indukuje stan zapalny,</li>
+    <li>komórki wchodzą na szlak nekrozy w odpowiedzi na uszkodzenie tkanek: substancje chemiczne, wirusy, infekcja, nowotwory, zapalenie, niedokrwienie.</li>
+  </ul>
+
+  <h3>Porównanie — to trzeba znać</h3>
+  <table>
+    <thead>
+      <tr><th>Cecha</th><th>Nekroza</th><th>Apoptoza</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Charakter</td><td>Zawsze patologiczna</td><td>Może być fizjologiczna lub patologiczna</td></tr>
+      <tr><td>Zasięg</td><td>Wpływa na sąsiadujące komórki</td><td>Dotyczy pojedynczej komórki</td></tr>
+      <tr><td>Wielkość komórki</td><td>Zwiększenie rozmiarów (obrzęk)</td><td>Obkurczenie komórki</td></tr>
+      <tr><td>Mechanizm</td><td>Bierna</td><td>Aktywna</td></tr>
+      <tr><td>Zapalenie</td><td><mark>Indukcja reakcji zapalnej</mark></td><td><mark>Brak reakcji zapalnej</mark></td></tr>
+      <tr><td>Błona plazmatyczna</td><td>Uszkodzona</td><td>Ciągłość zachowana</td></tr>
+      <tr><td>Finał</td><td>Trawienie enzymatyczne i utrata zawartości komórki</td><td>Fagocytoza ciałek apoptotycznych i fragmentów komórek</td></tr>
+    </tbody>
+  </table>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> w tej tabeli tylko jedna para cech jest wyróżniona czerwonym drukiem — indukcja reakcji zapalnej (nekroza) kontra brak reakcji zapalnej (apoptoza). To najprostsze rozróżnienie obu form i wdzięczny materiał na pytanie testowe.</p>
+  </div>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> apoptoza to wyprowadzka z zapakowanymi pudłami — sąsiedzi nic nie zauważą. Nekroza to wybuch gazu — cały blok w gruzach i przyjeżdża straż (zapalenie).</p>
+  </div>
+</section>
+
+<section id="co-decyduje-o-rodzaju-smierci">
+  <h2>Co decyduje o rodzaju śmierci komórki?</h2>
+  <p>Ta sama substancja może zabić komórkę na różne sposoby — decyduje dawka i stopień uszkodzenia mitochondriów.</p>
+  <p><strong>Zależność dawka–odpowiedź:</strong> niskie dawki zwykle powodują autofagię lub apoptozę, wyższe poziomy tej samej substancji — martwicę.</p>
+  <table>
+    <thead>
+      <tr><th>Uszkodzenie mitochondriów</th><th>Co się dzieje</th><th>Los komórki</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>W niewielu mitochondriach</td><td>Autofagia mitochondriów</td><td>Przeżycie komórki</td></tr>
+      <tr><td>W większości mitochondriów</td><td>Aktywacja kaspaz</td><td>Apoptoza</td></tr>
+      <tr><td>We wszystkich mitochondriach</td><td>Wyczerpanie ATP</td><td>Nekroza</td></tr>
+    </tbody>
+  </table>
+  <p>Wszystkie trzy szlaki (uszkodzenie mitochondriów → ↓ATP, ↑Ca<sup>2+</sup>, ↑RFT/RFA; uszkodzenie DNA → stabilizacja p53 → Bax; stymulacja receptorów śmierci → aktywacja kaspazy 8 → Bid) prowadzą do tego samego punktu: wzrostu przepuszczalności błony mitochondrialnej i uwolnienia cytochromu c.</p>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> wytłuszczony wniosek na slajdzie — <mark>wyczerpanie ATP jest krytycznym czynnikiem determinującym rodzaj śmierci</mark>. Przy niskim poziomie ekspozycji lub wcześnie po ekspozycji na wysoką dawkę substancja raczej indukuje apoptozę; później lub przy wysokich poziomach — martwicę.</p>
+  </div>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> apoptoza to proces, który kosztuje energię. Jeśli komórce zostało ATP, stać ją na „kulturalne samobójstwo”. Jeśli ATP nie ma — zostaje jej tylko pęknięcie, czyli nekroza.</p>
+  </div>
+  <p><strong>Podsumowanie etapu 3 — zadania komórki:</strong> synteza endogennych cząsteczek, wytwarzanie energii, tworzenie kompleksów wielkocząsteczkowych i błon, utrzymanie środowiska wewnętrznego.</p>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> cały wniosek został wzięty na slajdzie w czerwoną ramkę: wszystkie czynniki zakłócające te funkcje w znacznym stopniu — <strong>zwłaszcza produkcję energii w mitochondriach oraz syntezę białek</strong> — prowadzą do śmierci komórki.</p>
+  </div>
+</section>
+
+<section id="etap-4-naprawa">
+  <h2>Etap 4: naprawa i adaptacja</h2>
+  <p>Naprawa zachodzi na trzech poziomach: cząsteczki (białka, lipidy, DNA), komórki oraz tkanki (apoptoza, proliferacja, skutki uszkodzenia tkanek). Obok naprawy organizm uruchamia mechanizmy adaptacji do uszkodzenia.</p>
+
+  <h3>Naprawa białek</h3>
+  <ul>
+    <li><strong>Utlenione grupy tiolowe</strong> (potrzebne wielu receptorom, enzymom i białkom cytoszkieletu) — utlenienie jest odwracane przez redukcję enzymatyczną z udziałem <strong>tioreduktazy i glutareduktazy</strong>; reaktywacja enzymu wymaga NADPH.</li>
+    <li><strong>Utleniona hemoglobina</strong> (methemoglobina) — naprawiana przez transfer elektronu z cytochromu b5, który następnie jest regenerowany przez reduktazę NADH.</li>
+    <li><strong>Białka zdenaturowane</strong> — rozpuszczalne białka wewnątrzkomórkowe łatwo denaturują i agregują. W odpowiedzi produkowane są <dfn>białka opiekuńcze</dfn> (chaperony), np. białka szoku cieplnego (Hsp70). Dzięki nim białka mogą być ponownie sfałdowane albo zdegradowane w proteasomach lub w procesie autofagii.</li>
+  </ul>
+
+  <h3>Naprawa utlenionych lipidów</h3>
+  <p>Jest złożona i wieloetapowa, wymaga NADPH, a cały proces zachodzi sprawnie pod warunkiem dostępności <strong>alfa-tokoferolu (witaminy E) i kwasu askorbinowego (witaminy C)</strong>.</p>
+  <ol>
+    <li>Rodniki ponadtlenkowe fosfolipidów (PL-OO·) przejmują atom wodoru z alfa-tokoferolu (TOC-OH) i tworzą wodoronadtlenek fosfolipidowy (PL-OOH). Powstały TOC-O· jest regenerowany przez kwas askorbinowy, ten przez glutaredoksynę (GRO), a ona przez reduktazę glutationu (GR).</li>
+    <li>PL-OOH może zostać zregenerowany z powrotem do fosfolipidu.</li>
+    <li>Fosfolipaza wycina nadtlenki kwasów tłuszczowych (FA-OOH) przy udziale peroksydazy glutationu (GPX).</li>
+  </ol>
+
+  <h3>Naprawa DNA</h3>
+  <p><mark>DNA jądrowe jest mniej podatne na uszkodzenia niż mitochondrialne.</mark> Dlaczego? DNA mitochondrialne nie ma histonów i nie ma skutecznych mechanizmów naprawy; DNA jądrowe jest upakowane w chromatynie i ma wiele mechanizmów naprawczych.</p>
+  <ul>
+    <li><strong>Naprawa bezpośrednia</strong> — pewne kowalencyjne modyfikacje DNA mogą być odwrócone przez enzymy (np. fotoliaza DNA).</li>
+    <li><strong>Naprawa przez wycinanie</strong> — dwa mechanizmy usuwania uszkodzonych zasad z DNA.</li>
+    <li><strong>Naprawa rekombinacyjna (postreplikacyjna)</strong> — gdy przed rozpoczęciem replikacji nie dojdzie do wycięcia uszkodzonego fragmentu.</li>
+  </ul>
+  <p><strong>Przykład — wycięcie zasady:</strong> deaminacja cytozyny przekształca ją w uracyl → uracyl rozpoznaje i usuwa specyficzna glikozylaza DNA → nukleotyd pozbawiony zasady usuwa endonukleaza → lukę uzupełnia polimeraza DNA, a ligaza łączy fragmenty.</p>
+  <p><strong>Przykład — wycięcie nukleotydów:</strong> promieniowanie UV powoduje dimeryzację nukleotydów → dimer wykrywa nukleaza zależna od ATP, okoliczne fragmenty nici zostają otwarte → uszkodzenie wraz z otoczeniem jest wycinane → polimeraza DNA i ligaza odtwarzają brakującą część według komplementarnej nici.</p>
+
+  <h3>Naprawa na poziomie komórkowym i tkankowym</h3>
+  <ul>
+    <li>W większości tkanek uszkodzone komórki umierają i są zastępowane przez nowe.</li>
+    <li><mark>W ośrodkowym układzie nerwowym dojrzałe neurony nie namnażają się — uszkodzenie jest nieodwracalne.</mark></li>
+    <li>Obwodowe neurony z uszkodzeniem aksonalnym mogą być regenerowane przy udziale makrofagów i komórek Schwanna.</li>
+  </ul>
+  <p>Naprawa uszkodzonych tkanek obejmuje: wymianę utraconych komórek na nowe (mitoza i migracja), regenerację macierzy zewnątrzkomórkowej (znaczna rola PDGF i TGF-β) oraz reintegrację nowo powstałych elementów.</p>
+  <p><strong>Skutki uboczne uszkodzenia tkanek:</strong> stan zapalny i nadmierna produkcja RFT i RFA, zmiany syntezy białek (produkcja białek ostrej fazy) oraz reakcje uogólnione (np. gorączka).</p>
+
+  <h3>Mechanizmy adaptacji do toksycznego uszkodzenia</h3>
+  <ol>
+    <li><strong>Zmniejszenie dostarczania substancji toksycznej do miejsca docelowego:</strong> ograniczenie wchłaniania z udziałem transporterów, zwiększenie wychwytu przez wewnątrzkomórkowe białka wiążące, ułatwienie i nasilenie detoksykacji, pobudzenie do usuwania uszkodzonych komórek.</li>
+    <li><strong>Zmniejszenie wielkości lub wrażliwości miejsca docelowego:</strong> desensytyzacja receptorów, internalizacja receptorów.</li>
+    <li><strong>Zwiększenie możliwości samodzielnej naprawy:</strong> indukcja enzymów naprawiających utlenione białka, indukcja procesów regenerujących białka zdenaturowane, indukcja enzymów naprawiających DNA, nasilenie proliferacji.</li>
+    <li><strong>Wzmocnienie mechanizmów kompensujących dysfunkcje:</strong> adaptacja do hipoksji, adaptacja do nadciśnienia.</li>
+  </ol>
+</section>
+
+<section id="kiedy-naprawa-zawodzi">
+  <h2>Kiedy naprawa jest nieskuteczna</h2>
+  <p>Są trzy klasyczne scenariusze przegranej naprawy — i to one odpowiadają za większość przewlekłych skutków zatruć.</p>
+
+  <h3>1. Nekroza tkanek</h3>
+  <p>Uszkodzenie komórek postępuje w kierunku martwicy, jeśli molekularne mechanizmy naprawy są nieefektywne lub uszkodzenie molekularne nie jest łatwo odwracalne. <strong>Ale:</strong> kierowanie uszkodzonych komórek na szlak martwicy może zostać przerwane przez apoptozę i szybką proliferację komórek.</p>
+
+  <h3>2. Zwłóknienie</h3>
+  <p><dfn>Zwłóknienie</dfn> to stan patologiczny z nadmiernym odkładaniem macierzy zewnątrzkomórkowej o nieprawidłowym składzie (zwiększone stężenie kolagenu i lamininy). Jest specyficznym przejawem „ruiny” przewlekle zranionej tkanki. Głównym mediatorem fibrogenezy jest <strong>TGF-β</strong>.</p>
+  <p>Zwiększona ekspresja TGF-β to normalna odpowiedź pośrednicząca w regeneracji macierzy po ostrym uszkodzeniu. Po zakończeniu naprawy nadekspresja tego czynnika powinna jednak zostać wyhamowana. Jeśli nie zostanie wyciszona, dochodzi do zwłóknienia. Powodem braku wyciszenia bywa powtarzające się uszkodzenie albo deficyt regulacji TGF-β.</p>
+  <p><strong>Przykłady:</strong></p>
+  <ul>
+    <li>zwłóknienie wątroby — długotrwałe przyjmowanie alkoholu lub wysokich dawek witaminy A,</li>
+    <li>zwłóknienie płuc — leki: bleomycyna, amiodaron, długotrwała inhalacja czystym tlenem,</li>
+    <li>zwłóknienie mięśnia sercowego — terapia doksorubicyną.</li>
+  </ul>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> TGF-β to ekipa remontowa. Po jednej awarii wstawi nową ścianę i pójdzie. Jeśli awarie powtarzają się bez końca, ekipa zostaje na stałe i zalewa cały dom betonem — tkanka przestaje działać, choć formalnie jest „naprawiona”.</p>
+  </div>
+
+  <h3>3. Kancerogeneza</h3>
+  <p>Nowotworzenie to też skutek niewłaściwego działania mechanizmów naprawczych:</p>
+  <ul>
+    <li>nieprawidłowa naprawa DNA → mutacje krytycznych genów → przeprogramowanie komórki w kierunku namnażania się → potomne komórki ze zwiększoną skłonnością do proliferacji,</li>
+    <li>niepowodzenie apoptozy → ułatwione mutacje i klonalny rozrost komórek preneoplastycznych,</li>
+    <li>niepowodzenie w zakończeniu proliferacji komórek.</li>
+  </ul>
+</section>
+
+<section class="quiz" id="sprawdz-sie">
+  <h2>🧠 Sprawdź się</h2>
+  <details>
+    <summary>Wymień cztery etapy rozwoju działania toksycznego i powiedz, kiedy w ogóle powstaje toksyczność.</summary>
+    <p>1) Transport z miejsca narażenia do miejsca docelowego (wchłanianie i dystrybucja), 2) reakcja końcowej substancji toksycznej z cząsteczką docelową albo zmiana środowiska biologicznego, 3) zaburzenia funkcji komórkowych i wynikająca z nich toksyczność, 4) naprawa i regeneracja. Toksyczność pojawia się wtedy, gdy naprawa wykracza poza zdolności organizmu lub jest nieprawidłowa (odręczny dopisek na slajdzie).</p>
+  </details>
+  <details>
+    <summary>Które procesy na etapie transportu ułatwiają dotarcie trucizny do celu, a które chronią organizm?</summary>
+    <p>Ułatwiają: wchłanianie, dystrybucja do miejsca docelowego, reabsorpcja, aktywacja metaboliczna. Chronią: eliminacja przedukładowa, dystrybucja poza miejsce docelowe, wydalanie, detoksykacja.</p>
+  </details>
+  <details>
+    <summary>Co to jest eliminacja przedukładowa? Podaj trzy przykłady i jeden haczyk.</summary>
+    <p>To usunięcie substancji, zanim dotrze do miejsca docelowego (efekt pierwszego przejścia) — powszechna dla substancji wchłanianych w przewodzie pokarmowym. Przykłady: etanol utleniany przez dehydrogenazę alkoholową w śluzówce, cyklosporyna usuwana z enterocytów przez glikoproteinę P i hydroksylowana przez CYP450, morfina wiązana przez glukuronian w śluzówce jelit i wątrobie. Haczyk: choć obniża toksyczność, sama może uszkadzać śluzówkę, wątrobę i płuca.</p>
+  </details>
+  <details>
+    <summary>Jakie są trzy stany krytyczne komórki i jak się napędzają?</summary>
+    <p>Deficyt ATP, wzrost wewnątrzkomórkowego Ca<sup>2+</sup> i nadprodukcja RFT/RFA. ↓ATP wyłącza Ca<sup>2+</sup>-ATPazę → ↑Ca<sup>2+</sup>; ↑Ca<sup>2+</sup> podnosi aktywność XO, NOS i zaburza MET/ATP-syntazę → ↑RFT/RFA; RFT/RFA deaktywują kompleks MET, aktywują PARP i zużywają NAD(P)H → ↓ATP. Błędne koło prowadzące do toksycznej śmierci komórki.</p>
+  </details>
+  <details>
+    <summary>Przyporządkuj trucizny do miejsca, w którym blokują produkcję ATP: rotenon, cyjanki, fluorooctan, arsenian, hipoglicyna.</summary>
+    <p>Rotenon (i parakwat) — inhibitory reduktazy NADH; cyjanki (a także siarkowodór, azydek, mrówczan) — inhibitory oksydazy cytochromowej; fluorooctan — cykl kwasu cytrynowego; arsenian — dehydrogenaza pirogronianowa; hipoglicyna — oksydacja kwasów tłuszczowych (krytyczna dla kardiomiocytów).</p>
+  </details>
+  <details>
+    <summary>Dlaczego wzrost stężenia Ca<sup>2+</sup> w cytoplazmie jest tak groźny? Podaj liczby.</summary>
+    <p>Różnica stężeń wynosi 10 000 razy (0,1 µM wewnątrz, 1000 µM na zewnątrz), więc nawet niewielka nieszczelność błony zalewa komórkę wapniem. Skutki (ekscytotoksyczność): zmniejszenie rezerwy energetycznej, rozpad mikrofilamentów, aktywacja enzymów hydrolitycznych, nadprodukcja RFT i RFA.</p>
+  </details>
+  <details>
+    <summary>Opisz peroksydację lipidów w pięciu krokach i powiedz, dlaczego jest tak niebezpieczna.</summary>
+    <p>1) Wolny rodnik odrywa wodór od kwasu tłuszczowego, 2) powstaje rodnik lipidowy L·, który przyłącza tlen → LOO·, 3) LOO· zabiera wodór od kolejnego lipidu → nadtlenek LOOH, 4) LOOH w reakcji Fentona z Fe(II) daje rodnik alkoksylowy, 5) fragmentacja daje aldehyd lipidowy i kolejne rodniki. Niebezpieczna, bo jest procesem autokatalitycznym — sama się podtrzymuje.</p>
+  </details>
+  <details>
+    <summary>Nekroza czy apoptoza — podaj co najmniej cztery różnice.</summary>
+    <p>Nekroza: zawsze patologiczna, bierna, dotyczy grup komórek i wpływa na sąsiadujące, obrzęk komórki, uszkodzona błona plazmatyczna, indukuje zapalenie, kończy się trawieniem enzymatycznym i utratą zawartości. Apoptoza: może być fizjologiczna lub patologiczna, aktywna (zależna od kaspaz), dotyczy pojedynczej komórki, obkurczenie komórki, zachowana ciągłość błony, brak reakcji zapalnej, ciałka apoptotyczne są fagocytowane.</p>
+  </details>
+  <details>
+    <summary>Wymień trzy szlaki apoptozy (slajd oznaczony odręcznie „WAŻNE!”).</summary>
+    <p>1) Zewnątrzpochodna — stymulacja receptorów śmierci Fas i TNF1, przez białka adaptorowe aktywują kaspazy inicjujące, a te wykonawcze. 2) Wewnątrzpochodna mitochondrialna — zaburzenia przepuszczalności błony mitochondriów i/lub uwolnienie cytochromu c. 3) Wewnątrzpochodna od uszkodzenia DNA — stabilizacja p53 → wzrost ekspresji Bax (uwolnienie cyt c) i Fas (aktywacja szlaku zewnątrzpochodnego).</p>
+  </details>
+  <details>
+    <summary>Co decyduje o tym, czy komórka umrze przez apoptozę, czy przez nekrozę?</summary>
+    <p>Przede wszystkim dawka i stopień uszkodzenia mitochondriów oraz zapas ATP. Uszkodzenie w niewielu mitochondriach → autofagia i przeżycie; w większości → aktywacja kaspaz i apoptoza; we wszystkich → wyczerpanie ATP i nekroza. Niskie dawki (lub wczesny etap) sprzyjają apoptozie, wysokie dawki (lub późny etap) — martwicy. Wyczerpanie ATP jest czynnikiem krytycznym.</p>
+  </details>
+  <details>
+    <summary>Dlaczego mitochondrialne DNA jest bardziej narażone na uszkodzenia niż jądrowe?</summary>
+    <p>Bo nie ma histonów (brak upakowania w chromatynie) i nie ma skutecznych mechanizmów naprawy. DNA jądrowe jest upakowane w chromatynie i dysponuje wieloma mechanizmami naprawczymi (bezpośrednia, przez wycinanie zasad lub nukleotydów, rekombinacyjna).</p>
+  </details>
+  <details>
+    <summary>Czym jest zwłóknienie, jaki czynnik za nie odpowiada i jakie znasz przykłady toksyczne?</summary>
+    <p>To nadmierne odkładanie macierzy zewnątrzkomórkowej o nieprawidłowym składzie (więcej kolagenu i lamininy) — przejaw przewlekle zranionej tkanki. Główny mediator: TGF-β, którego nadekspresja nie została wyciszona po naprawie. Przykłady: zwłóknienie wątroby (alkohol, wysokie dawki witaminy A), zwłóknienie płuc (bleomycyna, amiodaron, długotrwała inhalacja czystym tlenem), zwłóknienie mięśnia sercowego (doksorubicyna).</p>
+  </details>
+</section>
+
+<nav class="pager"><a class="prev" href="wyklad-3.html"><small>← Wykład 3</small>Metabolizm ksenobiotyków</a><a class="next" href="wyklad-5.html"><small>Wykład 5 →</small>Zatrucia roślinami u zwierząt</a></nav>
+</article>
+</div>
+<footer>Notatki do nauki opracowane na podstawie slajdów i notatek z wykładów. To nie zastępuje materiałów prowadzących.</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

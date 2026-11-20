@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wykład 2: Losy ksenobiotyków w organizmie — Toksykologia po ludzku</title>
+<meta name="description" content="Co się dzieje z trucizną od momentu kontaktu z organizmem aż do jej usunięcia — czyli ADME: wchłanianie, dystrybucja, metabolizm i wydalanie. Bez tego nie da się zrozumieć, dlaczego ta sama substancja truje psa inaczej niż krowę i dlaczego jedno zatrucie mija w godzinę, a inne ciągnie się tygodniami.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧪</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+<a class="brand" href="index.html">🧪 Toksykologia <span>po ludzku</span></a><div class="spacer"></div>
+<button class="btn" id="review" aria-pressed="false" title="Pokaż tylko rzeczy podkreślane na wykładzie">⭐ Tryb powtórki</button><button class="btn" id="theme" title="Jasny / ciemny motyw">◐<span class="hide-sm"> Motyw</span></button>
+</div><div class="progress"></div></header>
+<div class="layout">
+<nav class="toc" aria-label="Spis treści"><h4>Wykład 2</h4><ol>
+<li><a class="special" href="#w-30-sekund">W 30 sekund</a></li>
+<li><a class="special" href="#najwazniejsze">⭐ Najważniejsze</a></li>
+<li><a href="#adme-i-blony">ADME — cztery etapy losu trucizny</a></li>
+<li><a href="#transportery-ksenobiotykow">Transportery ksenobiotyków — ABC i SLC</a></li>
+<li><a href="#wchlanianie-z-przewodu-pokarmowego">Wchłanianie z przewodu pokarmowego</a></li>
+<li><a href="#co-modyfikuje-wchlanianie-w-jelicie">Od czego jeszcze zależy wchłanianie w przewodzie pokarmowym</a></li>
+<li><a href="#wchlanianie-przez-drogi-oddechowe">Wchłanianie przez drogi oddechowe</a></li>
+<li><a href="#wchlanianie-przez-skore">Wchłanianie przez skórę</a></li>
+<li><a href="#inne-drogi-podania">Inne drogi podania</a></li>
+<li><a href="#dystrybucja-i-vd">Dystrybucja — rozmieszczenie w organizmie</a></li>
+<li><a href="#magazyny-ksenobiotykow">Gdzie trucizna się odkłada — magazyny w organizmie</a></li>
+<li><a href="#bariery-wewnatrzustrojowe">Bariery wewnątrzustrojowe</a></li>
+<li><a href="#wydalanie">Wydalanie</a></li>
+<li><a class="special" href="#sprawdz-sie">🧠 Sprawdź się</a></li>
+</ol></nav>
+<article>
+<div class="lecture-head"><div class="kicker">Wykład 2</div><h1>Losy ksenobiotyków w organizmie</h1><div class="who">dr Lucyna Pomierny-Chamioło</div></div>
+<section class="tldr" id="w-30-sekund">
+  <h2>W 30 sekund</h2>
+  <ul>
+    <li>Los każdej trucizny w organizmie opisuje skrót <strong>ADME</strong>: wchłanianie (Absorption), dystrybucja (Distribution), metabolizm (Metabolism), wydalanie (Excretion). Ten wykład to A, D i E — metabolizm jest osobno.</li>
+    <li>Przez błony komórkowe trucizny przechodzą głównie <strong>dyfuzją bierną</strong>. Przejdzie to, co małe, lipofilne (rozpuszczalne w tłuszczach) i niezjonizowane.</li>
+    <li>Ruchem ksenobiotyków przez błony sterują też <strong>transportery</strong>: ABC (z ATP, zwykle wyrzucają na zewnątrz — efflux, np. P-glikoproteina) i SLC/SLCO (bez bezpośredniego ATP, zwykle wciągają do komórki — uptake).</li>
+    <li>U zwierząt najwięcej zatruć idzie <strong>drogą pokarmową</strong>, ale wchłanianie w przewodzie pokarmowym zależy mocno od gatunku (pies/kot vs koń/krowa), od pH, wypełnienia jelit, składu paszy, perystaltyki i wieku.</li>
+    <li>Płuca wchłaniają gazy <strong>bardzo szybko i wydajnie</strong>; o tempie decyduje współczynnik podziału krew/powietrze (k/p). Skóra wchłania powoli i głównie substancje lipofilne.</li>
+    <li>Dystrybucję opisuje <dfn>V<sub>d</sub></dfn> (pozorna objętość dystrybucji) — im większa, tym głębiej w organizm wszedł związek. Powyżej 60% masy ciała to już kumulacja w tkankach.</li>
+    <li>Wydalanie: głównie nerki (mocz) i wątroba (żółć → kał, z możliwością ponownego wchłonięcia), a dodatkowo płuca, skóra, pot, ślina i <mark>mleko</mark> — czyli droga zatrucia potomstwa i ludzi.</li>
+  </ul>
+</section>
+
+<section class="must" id="najwazniejsze">
+  <h2>⭐ Najważniejsze — podkreślane na wykładzie</h2>
+  <ol>
+    <li><strong>Dla trucizn najczęstsza droga przez błonę to dyfuzja bierna.</strong> Dopisane odręcznie nad schematem mechanizmów transportu. Przechodzi cząsteczka mała, lipofilna i niezjonizowana — reszta mechanizmów (dyfuzja ułatwiona, transport aktywny, endocytoza) ma znacznie mniejsze znaczenie.</li>
+    <li><strong>ABC = ATP = efflux, SLC/SLCO = uptake.</strong> Podkreślone i dopisane: ABC bezpośrednio zużywają ATP i mogą pchać wbrew gradientowi, więc wyrzucają coś z komórki. SLC nie zużywają ATP bezpośrednio, a kierunek zależy od typu transportera i gradientów. W jelicie: „do przewodu kierują SLC, a z przewodu wyrzucają ABC”.</li>
+    <li><strong>P-glikoproteina (P-gp, MDR1) — jelito, BBB, wątroba, nerki, łożysko.</strong> Te lokalizacje były wyróżnione. P-gp wypompowuje leki i ksenobiotyki z komórki; w barierze krew–mózg chroni OUN. Przy niesprawnej P-gp ekspozycja mózgu rośnie — klinicznie ważne u psów z wariantem ABCB1/MDR1.</li>
+    <li><strong>Trucizna musi pokonać pięć warstw po kolei.</strong> Odręcznie ponumerowane na schemacie: warstwa śluzu → nabłonek → błona podstawna → tkanka łączna → naczynie włosowate → krew. Dopisek przy lipofilności: <mark>przenikają niezdysocjowane</mark>.</li>
+    <li><strong>To, co wchłonie się w jamie ustnej, omija żołądek i wątrobę.</strong> Dopisek pod slajdem: nie jest poddane działaniu enzymów w żołądku i nie idzie do krążenia wątrobowego — czyli ucieka przed efektem pierwszego przejścia i działa szybciej.</li>
+    <li><strong>U psa i kota w żołądku pH jest kwaśne, u konia i krowy zasadowe.</strong> Dopisane dużymi literami na górze slajdu o zależności gatunkowej. To tłumaczy, dlaczego ta sama trucizna wchłania się u różnych gatunków w innym miejscu i w innym tempie.</li>
+    <li><strong>Z pustego przewodu pokarmowego wchłania się łatwiej.</strong> Dopisek nad listą czynników. Dodatkowo podkreślono, że u przeżuwaczy wchłanianie jest wolniejsze niż u monogastrycznych (ogromna objętość treści rozcieńcza truciznę).</li>
+    <li><strong>Chory przewód pokarmowy wchłania więcej.</strong> Dopisek ze strzałką: „jeśli przewód pokarmowy objęty procesami chorobowymi, to łatwiej się wchłaniają”. Obok: porażenie perystaltyki = ksenobiotyk zostaje długo, biegunka = ksenobiotyk szybciej usuwany.</li>
+    <li><strong>Garbniki strącają alkaloidy i metale ciężkie.</strong> Dopisek przy slajdzie o składzie treści pokarmowej — to przykład, że pasza może truciznę unieczynnić. Podświetlone zostało też: tłuszcze zwiększają toksyczność substancji lipofilnych (pasza tłuszczowa!), a alkohol wzmaga wchłanianie trucizn.</li>
+    <li><strong>Młode zwierzęta są bardziej narażone.</strong> Dopisek nad slajdem o wieku: słabiej wykształcona flora jelitowa i słabiej rozwinięte przedżołądki. U cielęcia mleko rynienką przełykową idzie wprost do trawieńca — inne warunki wchłaniania niż u dorosłej krowy.</li>
+    <li><strong>Niski k/p vs wysoki k/p.</strong> Dopiski przy wzorze: przy <em>niskim</em> k/p jest wysokie stężenie w powietrzu, a niskie we krwi, więc decyduje przepływ krwi przez płuca. Przy <em>wysokim</em> k/p decyduje wentylacja — czyli głębokość i szybkość oddechów.</li>
+    <li><strong>Cztery typy gazów — cztery losy.</strong> Każdy punkt ma dopisek: reaktywne + rozpuszczalne w wodzie rozpuszczają się w śluzie i działają cytotoksycznie na śluzówki; niereaktywne + rozpuszczalne łatwo i szybko dyfundują do śluzu i krążenia; reaktywne + nierozpuszczalne wiążą się ze śluzem i wnikają do krążenia; niereaktywne + nierozpuszczalne wnikają do pęcherzyków. Zasada z ramki: <mark>gaz reaktywny truje drogi oddechowe, gaz niereaktywny szybciej dotrze do narządów</mark>.</li>
+    <li><strong>Przy aerozolach kluczowa jest wielkość cząstki.</strong> Dopisek nad schematem plus opisy przy każdym piętrze: największe (≥ 5 µm) usuwane przez kichanie i połykanie; mniejsze (~2,5 µm) wracają wstecznym ruchem śluzu do jamy nosowo-gardłowej i są połykane; najmniejsze (≤ 1 µm) wchłaniają się do krwi albo są usuwane z chłonką lub do drzewa oskrzelowego i połykane. I jeszcze: najdłużej cząstki przebywają w pęcherzykach płucnych.</li>
+    <li><strong>Przez skórę najlepiej wchłaniają się substancje rozpuszczalne w tłuszczach.</strong> Podświetlone na slajdzie. Dopiski wyjaśniają dlaczego temperatura i wilgotność pomagają: wysoka temperatura rozszerza naczynia, wilgoć daje większe uwodnienie warstwy rogowej.</li>
+    <li><strong>Duże V<sub>d</sub> = mało we krwi, dużo w organizmie.</strong> Dopisek przy wzorze V<sub>d</sub>=A/C: „jak dobrze rozpuszcza się w tłuszczach, to w osoczu będzie go mało, ale w organizmie dużo”. Przy 10% m.c. dopisek: ksenobiotyk nie wychodzi z łożyska naczyniowego. Przy ponad 60% m.c.: kumulacja w organizmie.</li>
+    <li><strong>Zakwaszanie moczu grozi kwasicą.</strong> Na slajdzie o wydalaniu z moczem zaznaczono to czterema wykrzyknikami. Alkalizacja (wodorowęglan/mleczan sodu) przyspiesza wydalanie kwasów, zakwaszenie (chlorek amonowy) — słabych zasad, ale ryzyko kwasicy jest realne.</li>
+    <li><strong>Wydalanie z żółcią.</strong> Wyróżnione na slajdzie o wydalaniu z kałem — bo tu działa krążenie wątrobowo-jelitowe: związek wydalony z żółcią może wrócić do krwi i cykl się powtarza.</li>
+  </ol>
+</section>
+
+<section id="adme-i-blony">
+  <h2>ADME — cztery etapy losu trucizny</h2>
+  <p>Zanim trucizna cokolwiek zepsuje, musi przejść drogę. Ta droga ma cztery etapy i opisuje je skrót <dfn>ADME</dfn> — od angielskich nazw:</p>
+  <table>
+    <thead>
+      <tr><th>Etap</th><th>Po angielsku</th><th>Gdzie się dzieje (główny kompartment)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Wchłanianie</td><td>Absorption</td><td>osocze</td></tr>
+      <tr><td>Dystrybucja (rozmieszczenie)</td><td>Distribution</td><td>płyn śródmiąższowy</td></tr>
+      <tr><td>Metabolizm</td><td>Metabolism</td><td>płyn wewnątrzkomórkowy</td></tr>
+      <tr><td>Wydalanie</td><td>Excretion</td><td>mocz, żółć, powietrze wydychane…</td></tr>
+    </tbody>
+  </table>
+  <p><dfn>Wchłanianie</dfn> to przejście ksenobiotyku z miejsca narażenia do krążenia ogólnego. Dlatego podanie dożylne <em>nie wymaga</em> etapu wchłaniania — substancja od razu jest we krwi.</p>
+
+  <h3>Drogi wchłaniania</h3>
+  <ul>
+    <li><strong>Dojelitowa</strong> — z przewodu pokarmowego (skażona pasza, woda, leki, rośliny, ciało obce).</li>
+    <li><strong>Pozajelitowe</strong> — przez płuca (gazy, pary, aerozole, pyły) i przez skórę (kontakt bezpośredni, preparaty miejscowe); dochodzą jeszcze błony śluzowe: oczy, jama nosowa, jama ustna, narządy płciowe.</li>
+  </ul>
+
+  <h3>Jak trucizna przechodzi przez błonę komórkową</h3>
+  <ol>
+    <li><strong>Dyfuzja bierna</strong> — wprost przez dwuwarstwę lipidową, bez energii, z gradientem.</li>
+    <li><strong>Dyfuzja ułatwiona</strong> — przez kanały i transportery, nadal bez nakładu energii.</li>
+    <li><strong>Transport aktywny</strong> — z nakładem energii (ATP), może iść pod górę gradientu.</li>
+    <li><strong>Endocytoza (pinocytoza)</strong> — komórka „połyka” fragment środowiska w pęcherzyku.</li>
+  </ol>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> nad schematem dopisano ręcznie, że <mark>dla trucizn najczęstszą drogą jest dyfuzja bierna</mark>. Na slajdzie jest to też w ramce z wykrzyknikiem: przejdzie cząsteczka mała, lipofilna i niezjonizowana.</p>
+  </div>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> błona komórkowa to tłusta ściana. Coś, co jest „tłuste” (lipofilne) i nie ma ładunku, przenika przez nią jak kropla oleju przez olej — samo z siebie, za darmo. Cząsteczka z ładunkiem (zjonizowana) odbija się od tej ściany, bo woda trzyma ją mocniej niż tłuszcz.</p>
+  </div>
+</section>
+
+<section id="transportery-ksenobiotykow">
+  <h2>Transportery ksenobiotyków — ABC i SLC</h2>
+  <p>Organizm nie jest bierny. Na błonach siedzą białka, które aktywnie decydują, co wejdzie do komórki, a co z niej wyleci. Dzielą się na dwie wielkie rodziny.</p>
+  <table>
+    <thead>
+      <tr><th></th><th>ABC — transport aktywny</th><th>SLC / SLCO — transport nośnikowy</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Energia</td><td>bezpośrednio zużywają ATP</td><td>nie zużywają ATP bezpośrednio</td></tr>
+      <tr><td>Kierunek</td><td>mogą transportować wbrew gradientowi</td><td>kierunek zależy od typu transportera i gradientów</td></tr>
+      <tr><td>Rola</td><td>najczęściej <strong>efflux</strong> — wyrzucają coś z komórki</td><td>najczęściej <strong>uptake</strong> — pobieranie lub wymiana</td></tr>
+      <tr><td>Wspólne cechy</td><td colspan="2">są wysycalne, wykazują selektywność substratową, a substraty mogą <strong>konkurować</strong> o transporter</td></tr>
+    </tbody>
+  </table>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> podświetlone były punkty „mogą transportować wbrew gradientowi” (ABC) oraz „nie zużywają ATP bezpośrednio” i „kierunek zależy od typu transportera i gradientów” (SLC). Dopisek przy jelicie streszcza całość: <mark>do przewodu kierują SLC, a z przewodu wyrzucają ABC</mark>. Na dole slajdu hasło do zapamiętania: ABC = ATP → zwykle efflux | SLC/SLCO = bez bezpośredniego ATP → uptake / wymiana.</p>
+  </div>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> wyobraź sobie klub. SLC to hostessa, która wpuszcza gości do środka i nic ją to nie kosztuje — idzie z tłumem. ABC to ochroniarz, który wyprowadza niechcianych na zewnątrz — a to już wymaga wysiłku, czyli ATP. „Wysycalny” znaczy, że ochroniarz jest jeden: jak przyjdzie za dużo gości naraz, przestanie nadążać.</p>
+  </div>
+
+  <h3>Najważniejsze transportery</h3>
+  <table>
+    <thead>
+      <tr><th>Transporter</th><th>Rodzina</th><th>Co robi?</th><th>Gdzie szczególnie ważny?</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>P-gp (MDR1)</strong></td><td>ABC</td><td>wypompowuje wiele leków i ksenobiotyków</td><td><mark>jelito, BBB, wątroba, nerki</mark>, łożysko</td></tr>
+      <tr><td>MRP</td><td>ABC</td><td>usuwa głównie aniony organiczne i związki sprzężone</td><td><mark>wątroba, nerki, jelito</mark></td></tr>
+      <tr><td>BSEP</td><td>ABC</td><td>transportuje sole kwasów żółciowych do żółci</td><td>wątroba</td></tr>
+      <tr><td>OATP</td><td>SLCO</td><td>transportuje wiele anionów organicznych do komórek</td><td>głównie wątroba, jelito</td></tr>
+      <tr><td>OAT / OCT</td><td>SLC</td><td>transport anionów i kationów organicznych</td><td>głównie nerki i wątroba</td></tr>
+      <tr><td>PEPT</td><td>SLC</td><td>transportuje di- i tripeptydy oraz część ksenobiotyków</td><td>jelito, nerki</td></tr>
+    </tbody>
+  </table>
+  <p><dfn>P-gp</dfn> to glikoproteina P (dawniej opisywana jako białko mdr — <em>multidrug resistance</em>). W barierze krew–mózg siedzi w komórce śródbłonka i wyrzuca ksenobiotyki z powrotem do krwi, zanim dotrą do mózgu.</p>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> P-gp ogranicza przenikanie wielu ksenobiotyków do OUN. Przy niesprawnej P-gp ekspozycja OUN na jej substraty rośnie — <mark>klinicznie ważne m.in. u psów z wariantem ABCB1/MDR1</mark>. To te rasy (owczarkowate), u których zwykła dawka niektórych leków przeciwpasożytniczych daje ciężkie objawy neurologiczne.</p>
+  </div>
+</section>
+
+<section id="wchlanianie-z-przewodu-pokarmowego">
+  <h2>Wchłanianie z przewodu pokarmowego</h2>
+  <p>To najważniejsza droga w weterynarii: <strong>najwięcej zatruć u zwierząt następuje drogą pokarmową</strong>. Większość ksenobiotyków wchłania się tu w wyniku dyfuzji biernej. U ssaków działają też systemy transportu aktywnego, które wchłanianie <em>ograniczają</em> (np. transporter mdr — glikoproteina P wyrzucająca ksenobiotyk z powrotem do światła jelita).</p>
+
+  <h3>Co trucizna musi pokonać</h3>
+  <ol>
+    <li>warstwa śluzu,</li>
+    <li>nabłonek z połączeniami międzykomórkowymi,</li>
+    <li>błona podstawna,</li>
+    <li>tkanka łączna (śródmiąższ),</li>
+    <li>ściana naczynia włosowatego → i dopiero wtedy krew.</li>
+  </ol>
+  <p>Na wchłanianie wpływają: <strong>lipofilność</strong>, <strong>stopień jonizacji</strong> (pH i pKa), wielkość cząsteczki, powierzchnia wchłaniania, ukrwienie i czas kontaktu.</p>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> te pięć warstw zostało odręcznie ponumerowanych po kolei na schemacie, a przy lipofilności dopisano: <mark>przenikają niezdysocjowane</mark>. Czyli: sama lipofilność nie wystarczy — cząsteczka musi jeszcze być pozbawiona ładunku.</p>
+  </div>
+
+  <h3>Lipofilność i rozpuszczalność w wodzie</h3>
+  <ul>
+    <li><strong>Substancje rozpuszczalne w tłuszczach</strong> wchłaniają się szybciej i wydajniej.</li>
+    <li><strong>Substancje rozpuszczalne w wodzie</strong> mogą wchłaniać się już w jamie ustnej — np. cyjanki, nikotyna, nitrogliceryna, alkohole, strychnina.</li>
+  </ul>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> dopisek pod slajdem tłumaczy, czemu to groźne. To, co wchłonie się w jamie ustnej, <mark>nie jest poddane działaniu enzymów w żołądku i nie idzie do krążenia wątrobowego</mark> — omija więc efekt pierwszego przejścia i trafia do krwi w pełnej, niezmienionej dawce.</p>
+  </div>
+  <p>Dla porównania: substancje wchłaniane z żołądka i jelit <strong>ulegają efektowi pierwszego przejścia</strong> — płyną żyłą wrotną przez wątrobę, która część z nich metabolizuje, zanim dotrą do krążenia ogólnego.</p>
+
+  <h3>Gatunek i pH — dlaczego to takie ważne</h3>
+  <p><mark>Wiele trucizn to słabe kwasy albo słabe zasady.</mark> Taki związek występuje w dwóch formach:</p>
+  <table>
+    <thead>
+      <tr><th></th><th>Słabe kwasy (HA ⇌ H<sup>+</sup> + A<sup>−</sup>)</th><th>Słabe zasady (BH<sup>+</sup> ⇌ B + H<sup>+</sup>)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Forma niezjonizowana (lepiej przenika)</td><td>HA</td><td>B</td></tr>
+      <tr><td>Forma zjonizowana (gorzej przenika)</td><td>A<sup>−</sup></td><td>BH<sup>+</sup></td></tr>
+      <tr><td>Gdzie jest głównie niezjonizowana</td><td>w środowisku kwaśnym (żołądek)</td><td>w środowisku zasadowym (jelito)</td></tr>
+    </tbody>
+  </table>
+  <p>Dlatego: <strong>w żołądku zwierząt monogastrycznych i w trawieńcu przeżuwaczy wchłaniają się słabe kwasy, a w jelitach słabe zasady.</strong> Uwaga na zastrzeżenie ze slajdu: pH wpływa na jonizację, ale samo nie decyduje o miejscu wchłaniania — liczy się też powierzchnia, ukrwienie i czas kontaktu. Dlatego mimo wszystko <strong>najwięcej wchłania się w jelicie cienkim</strong> (ogromna powierzchnia kosmków), choć wchłanianie możliwe jest w każdym odcinku.</p>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> dużymi literami dopisano u góry slajdu: <mark>u psa/kota w żołądku pH kwaśne, u konia/krowy w żołądku pH zasadowe</mark>. To sedno zdania „wchłanianie w przewodzie pokarmowym jest mocno zależne od gatunku”: ta sama trucizna u psa wchłonie się już w żołądku, a u krowy dopiero dalej.</p>
+  </div>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> forma zjonizowana to cząsteczka „ubrana w ładunek”. Woda ją kocha, tłuszcz nie chce. W kwaśnym żołądku kwas „zdejmuje ładunek” ze słabego kwasu — i ten przenika. W zasadowym jelicie to samo dzieje się ze słabą zasadą. Zasada jest prosta: <strong>kwas lubi kwaśne, zasada lubi zasadowe.</strong></p>
+  </div>
+</section>
+
+<section id="co-modyfikuje-wchlanianie-w-jelicie">
+  <h2>Od czego jeszcze zależy wchłanianie w przewodzie pokarmowym</h2>
+  <p>Cztery grupy czynników: wypełnienie przewodu, skład treści pokarmowej, stan przewodu i flora bakteryjna, szybkość perystaltyki. Do tego dochodzi wiek.</p>
+
+  <h3>Stan wypełnienia</h3>
+  <ul>
+    <li>Z <strong>pustego</strong> przewodu pokarmowego wchłanianie jest łatwiejsze.</li>
+    <li>U <strong>przeżuwaczy wchłanianie jest wolniejsze niż u monogastrycznych.</strong></li>
+    <li>Ogromna ilość treści działa <strong>rozcieńczająco</strong>…</li>
+    <li>…ale uwaga: czasem rozcieńczenie <em>zwiększa</em> ilość wchłoniętej trucizny (bo związek lepiej się rozpuszcza i uwalnia z pokarmu).</li>
+  </ul>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> dopisek nad listą — <mark>łatwiej wchłaniają się z pustego przewodu pokarmowego</mark>. Osobno podświetlone zdanie o wolniejszym wchłanianiu u przeżuwaczy.</p>
+  </div>
+
+  <h3>Skład treści pokarmowej</h3>
+  <ul>
+    <li>Składniki treści mogą <strong>unieczynniać trucizny</strong> przez wiązanie się z nimi.</li>
+    <li><strong>Tłuszcze zwiększają toksyczność substancji lipofilnych</strong> (np. pestycydów).</li>
+    <li><strong>Alkohol może wzmagać wchłanianie trucizn.</strong></li>
+    <li>Interakcje między składnikami pożywienia — np. kadm zmniejsza wchłanianie cynku i miedzi.</li>
+  </ul>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> dopisek nad tytułem: <mark>garbniki strącają alkaloidy i metale ciężkie</mark> — to konkretny przykład unieczynniania trucizny przez paszę. Strzałka wskazuje na punkt o tłuszczach z podpisem „pasza tłuszczowa”: tłusta karma = większe ryzyko przy pestycydach. Podświetlone były też punkty o tłuszczach i alkoholu.</p>
+  </div>
+
+  <h3>Stan przewodu pokarmowego i perystaltyka</h3>
+  <ul>
+    <li><strong>Uszkodzenie błon śluzowych ułatwia wchłanianie</strong> (nie ma bariery).</li>
+    <li><strong>Zwolnienie perystaltyki zwiększa wchłanianie</strong> — trucizna dłużej leży przy ścianie jelita.</li>
+    <li><strong>Biegunka skraca czas przebywania trucizny</strong> w przewodzie pokarmowym.</li>
+    <li>Trucizny mogą ulegać przemianom przy udziale <strong>flory jelitowej</strong>, co może zmniejszać <em>lub zwiększać</em> ich toksyczność (klasyczny przykład: azotany → azotyny).</li>
+  </ul>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> trzy dopiski. „Jeśli przewód pokarmowy objęty procesami chorobowymi, to łatwiej się wchłaniają”. „Jak porażenie perystaltyki, to ksenobiotyk długo [zostaje]”. „Jak biegunka, to ksenobiotyk szybciej usuwany”.</p>
+  </div>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> biegunka przy zatruciu to często sojusznik, a nie wróg — organizm sam skraca czas kontaktu. Dlatego zatrzymywanie biegunki „na siłę” u zatrutego zwierzęcia bywa błędem.</p>
+  </div>
+
+  <h3>Wiek</h3>
+  <p>Wiek i rozwój przewodu pokarmowego zmieniają warunki wchłaniania. U cielęcia ssącego <strong>rynienka przełykowa</strong> kieruje mleko wprost do trawieńca, z pominięciem żwacza — czyli zupełnie inna droga niż u dorosłej krowy, u której wszystko ląduje najpierw w żwaczu.</p>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> dopisek nad tytułem: <mark>młodsze bardziej narażone, bo słabiej wykształcona flora jelitowa i słabiej rozwinięte przedżołądki</mark>. Brak dojrzałej flory = brak „pierwszej linii obrony”, która u dorosłego mogłaby część trucizny rozłożyć.</p>
+  </div>
+</section>
+
+<section id="wchlanianie-przez-drogi-oddechowe">
+  <h2>Wchłanianie przez drogi oddechowe</h2>
+
+  <h3>Gazy i pary lotnych cieczy</h3>
+  <p>Wchłanianie jest tu <strong>bardzo szybkie i wysokowydajne</strong> — pęcherzyki płucne to ogromna powierzchnia tuż przy krwi, bez żadnego „filtra wątrobowego” po drodze.</p>
+  <p><mark>Szybkość wchłaniania w płucach zależy od współczynnika podziału krew/powietrze (k/p) substancji toksycznej.</mark> Gaz rozpuszcza się we krwi aż do stanu równowagi, a dalej szybkość wchłaniania jest równa szybkości usuwania.</p>
+  <table>
+    <thead>
+      <tr><th>Współczynnik k/p</th><th>Co ogranicza wchłanianie</th><th>Jak to rozumieć</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Niski k/p</strong></td><td>szybkość przepływu krwi przez płuca (perfuzja)</td><td>gaz słabo rozpuszcza się we krwi: wysokie stężenie zostaje w powietrzu, niskie jest we krwi</td></tr>
+      <tr><td><strong>Wysoki k/p</strong></td><td>wentylacja</td><td>krew „bierze” gaz chętnie, więc wszystko zależy od tego, ile go dowieziemy oddechem</td></tr>
+    </tbody>
+  </table>
+  <p>Przykłady: amoniak, tlenek węgla, siarkowodór, lotne pary rtęci i ołowiu, rozpuszczalniki organiczne.</p>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> przy niskim k/p dopisano <mark>wysokie stężenie w powietrzu, a niskie we krwi</mark>, a przy wysokim k/p wyjaśniono, że wentylacja to <mark>głębokość i szybkość oddechów</mark>. Samo zdanie o współczynniku k/p jest na slajdzie wyróżnione w kolorowej ramce.</p>
+  </div>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> wyobraź sobie wlewanie wody do wiadra przez lejek. Przy niskim k/p wąskim gardłem jest wiadro (krew niewiele mieści) — liczy się, jak szybko je wymieniasz, czyli przepływ krwi. Przy wysokim k/p wiadro jest bezdenne — liczy się tylko, jak szybko lejesz, czyli wentylacja.</p>
+  </div>
+
+  <h3>Cztery typy gazów</h3>
+  <table>
+    <thead>
+      <tr><th>Typ</th><th>Przykład</th><th>Co się z nim dzieje</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Reaktywny + rozpuszczalny w wodzie</td><td>formaldehyd</td><td>rozpuszcza się w śluzie i działa cytotoksycznie na śluzówki</td></tr>
+      <tr><td>Niereaktywny + rozpuszczalny w wodzie</td><td>etanol, metanol</td><td>łatwo i szybko dyfunduje do śluzu i do krążenia</td></tr>
+      <tr><td>Reaktywny + nierozpuszczalny w wodzie</td><td>ozon</td><td>wiąże się ze śluzem i wnika do krążenia</td></tr>
+      <tr><td>Niereaktywny + nierozpuszczalny w wodzie</td><td>benzen</td><td>wnika do pęcherzyków płucnych</td></tr>
+    </tbody>
+  </table>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> każdy z czterech punktów dostał odręczne wyjaśnienie (powyżej w tabeli), a na slajdzie jest ramka z wykrzyknikiem: <mark>gaz reaktywny działa toksycznie głównie na drogi oddechowe, podczas gdy gaz niereaktywny szybciej dotrze do narządów</mark>.</p>
+  </div>
+
+  <h3>Aerozole i cząstki stałe</h3>
+  <p>Miejsce osadzania zależy od <strong>wielkości cząstek aerozolu</strong>:</p>
+  <table>
+    <thead>
+      <tr><th>Wielkość</th><th>Gdzie się osadza</th><th>Jak jest usuwana</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>≥ 5 µm (największe)</td><td>część nosowo-gardłowa</td><td>kichanie, połykanie</td></tr>
+      <tr><td>~2,5 µm (mniejsze)</td><td>część tchawiczo-oskrzelowa</td><td>wsteczny ruch śluzu do jamy nosowo-gardłowej, skąd są połykane</td></tr>
+      <tr><td>≤ 1 µm (najmniejsze)</td><td>pęcherzyki płucne</td><td>wchłaniane do krwi albo usuwane z chłonką, albo do drzewa oskrzelowego i połykane</td></tr>
+    </tbody>
+  </table>
+  <p>Typowe przykłady: pyliste środki owadobójcze, dymy, mgły.</p>
+  <p>Usuwanie cząstek z pęcherzyków odbywa się trzema drogami: aspiracja do układu śluzowo-rzęskowego do jamy ustnej, fagocytoza przez makrofagi pęcherzykowe, odpływ przez układ limfatyczny. <strong>Cząstki mogą pozostawać w tkance limfatycznej przez długi czas</strong>, a im mniejsza rozpuszczalność związku w płynach ustrojowych, tym wolniejsze usuwanie.</p>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> dopisek nad schematem: <mark>kluczowa jest wielkość cząsteczki</mark>, plus odręczne opisy losu każdej frakcji (ujęte w tabeli). Na kolejnym slajdzie dopisano: <mark>najdłużej cząstki przebywają w pęcherzykach płucnych</mark>.</p>
+  </div>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> drogi oddechowe działają jak zestaw sit o coraz drobniejszych oczkach. Duże ziarno zatrzyma się już w nosie i zostanie wykichane albo połknięte. Najdrobniejszy pył przelatuje przez wszystkie sita aż do pęcherzyków — i tam zostaje najdłużej. Paradoks: <strong>im mniejsza cząstka, tym głębiej wchodzi i tym trudniej ją usunąć.</strong></p>
+  </div>
+</section>
+
+<section id="wchlanianie-przez-skore">
+  <h2>Wchłanianie przez skórę</h2>
+  <p>Skóra to najtrudniejsza droga — <strong>wchłanianie jest powolne</strong>. Mechanizmy są dwa: dyfuzja przez kolejne warstwy skóry oraz droga przez przydatki (mieszki włosowe, gruczoły).</p>
+  <table>
+    <thead>
+      <tr><th>Droga</th><th>Co tędy przechodzi</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Przez warstwy skóry</td><td>węglowodory aromatyczne i alifatyczne, aromatyczne aminy, związki nitrowe, fenole, insektycydy fosforoorganiczne</td></tr>
+      <tr><td>Przez przydatki skóry</td><td>elektrolity, metale ciężkie</td></tr>
+    </tbody>
+  </table>
+  <p>Co zwiększa wchłanianie przez skórę:</p>
+  <ul>
+    <li><strong>lipofilność</strong> — dobrze wchłaniają się substancje rozpuszczalne w tłuszczach;</li>
+    <li><strong>podwyższona temperatura i duża wilgotność</strong>;</li>
+    <li><strong>detergenty</strong> (rozpuszczają barierę lipidową);</li>
+    <li><strong>uszkodzenia i choroby skóry</strong> — zwiększają wchłanianie znacznie.</li>
+  </ul>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> podświetlony punkt o substancjach rozpuszczalnych w tłuszczach, z dopiskiem „przez skórę”. Dopiski wyjaśniają mechanizm: <mark>podwyższona temperatura działa, bo rozszerza naczynia</mark>, a <mark>wilgotność, bo daje większe uwodnienie</mark> (rozpulchniona warstwa rogowa przepuszcza więcej).</p>
+  </div>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> praktyczny wniosek weterynaryjny: preparat typu spot-on na pchły wchłonie się zupełnie inaczej u zwierzęcia zdrowego niż u takiego z rozdrapaną, zapaloną, wilgotną skórą — a w upał jeszcze bardziej. To samo dotyczy osoby, która aplikuje preparat gołą ręką.</p>
+  </div>
+</section>
+
+<section id="inne-drogi-podania">
+  <h2>Inne drogi podania</h2>
+  <table>
+    <thead>
+      <tr><th>Droga</th><th>Co się dzieje</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Dootrzewnowo (i.p.)</td><td>szybkie wchłanianie do krążenia <strong>wrotnego</strong> — czyli przez wątrobę</td></tr>
+      <tr><td>Podskórnie (s.c.)</td><td>bezpośrednie wnikanie do krążenia ogólnego, mniejsza szybkość wchłaniania</td></tr>
+      <tr><td>Domięśniowo (i.m.)</td><td>jw. — bezpośrednio do krążenia ogólnego, wolniej</td></tr>
+      <tr><td>Dożylnie (i.v.)</td><td><strong>z pominięciem procesu wchłaniania</strong> — 100% dawki od razu we krwi</td></tr>
+    </tbody>
+  </table>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> zapamiętaj kontrast dootrzewnowo vs podskórnie/domięśniowo. Dootrzewnowo idzie do żyły wrotnej, więc wątroba dostaje substancję pierwsza i część „zabiera”. Podskórnie i domięśniowo omija wątrobę, ale wchłania się wolniej. Dożylnie to jedyna droga bez etapu wchłaniania.</p>
+  </div>
+</section>
+
+<section id="dystrybucja-i-vd">
+  <h2>Dystrybucja — rozmieszczenie w organizmie</h2>
+  <p>Po wchłonięciu trucizna rozkłada się po kompartmentach płynowych organizmu:</p>
+  <table>
+    <thead>
+      <tr><th>Kompartment</th><th>Udział wody</th><th>% masy ciała</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Płyn wewnątrzkomórkowy (ICF)</td><td>2/3 wody</td><td>ok. 40% m.c.</td></tr>
+      <tr><td>Płyn zewnątrzkomórkowy (ECF)</td><td>1/3 wody</td><td>ok. 20% m.c.</td></tr>
+      <tr><td>— w tym płyn śródmiąższowy (tkankowy + limfa)</td><td colspan="2">75–80% ECF</td></tr>
+      <tr><td>— w tym osocze</td><td colspan="2">20–25% ECF</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Pozorna objętość dystrybucji (V<sub>d</sub>)</h3>
+  <p><dfn>V<sub>d</sub></dfn> to objętość, w której określona ilość substancji chemicznej (A) powinna ulec równomiernemu rozpuszczeniu, żeby osiągnąć stężenie obserwowane we krwi (C):</p>
+  <p><strong>V<sub>d</sub> = A / C</strong></p>
+  <p>Czyli — mówiąc po ludzku — <mark>ilość płynów ustrojowych, do których dociera ksenobiotyk</mark>.</p>
+  <table>
+    <thead>
+      <tr><th>V<sub>d</sub></th><th>Co to znaczy</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>ok. 10% m.c.</td><td>dystrybucja jedynie w łożysku naczyniowym — związek nie wychodzi z naczyń</td></tr>
+      <tr><td>ok. 30% m.c.</td><td>przenika do przestrzeni pozanaczyniowej, rozmieszcza się w płynach pozakomórkowych</td></tr>
+      <tr><td>ok. 60% m.c.</td><td>rozmieszczenie w całkowitej wodzie organizmu</td></tr>
+      <tr><td>powyżej 60% m.c. (nawet &gt;100%)</td><td>wiązanie ze strukturami wewnątrzkomórkowymi i <strong>kumulacja w organizmie</strong></td></tr>
+    </tbody>
+  </table>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> przy wzorze dopisano kluczową intuicję: <mark>jak dobrze rozpuszcza się w tłuszczach, to w osoczu będzie go mało, ale w organizmie dużo</mark>. Przy wartości 10% zaznaczono strzałką: dany ksenobiotyk nie wychodzi z łożyska naczyniowego. Przy wartości powyżej 60% dopisano: <mark>kumulacja w organizmie</mark>. Na slajdzie tytułowym dystrybucji dopisek: „rozmieszczenie w organizmie”, a przy kompartmentach: „objętość dystrybucji = gdzie ksenobiotyk dociera w organizmie”.</p>
+  </div>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> V<sub>d</sub> to nie jest prawdziwa objętość — dlatego nazywa się „pozorna”. To liczba, która mówi: skoro we krwi znalazłem tak mało, a podałem tyle, to reszta musi gdzieś siedzieć. Wysokie V<sub>d</sub> (powyżej 100% masy ciała!) to sygnał: <strong>związek schował się w tkankach i trudno go stamtąd wyciągnąć</strong>. Dla toksykologa to zła wiadomość — dializa nie pomoże, bo we krwi prawie go nie ma.</p>
+  </div>
+
+  <h3>Od czego zależy dystrybucja</h3>
+  <ul>
+    <li>ukrwienie narządów i tkanek,</li>
+    <li>przepuszczalność błon biologicznych,</li>
+    <li>różnica wartości pH pomiędzy osoczem a tkanką,</li>
+    <li>wielkość cząsteczek substancji,</li>
+    <li>wiązanie z białkami osocza i narządów,</li>
+    <li>rozpuszczalność.</li>
+  </ul>
+</section>
+
+<section id="magazyny-ksenobiotykow">
+  <h2>Gdzie trucizna się odkłada — magazyny w organizmie</h2>
+
+  <h3>Białka osocza</h3>
+  <p>Największym „magazynem transportowym” jest <strong>albumina</strong>. Wiąże m.in.: Ca<sup>2+</sup>, Cu<sup>2+</sup>, Zn<sup>2+</sup>, bilirubinę, witaminę C, tetracykliny, chloramfenikol, digitoninę, kwasy tłuszczowe, penicylinę, salicylany, sulfonamidy, streptomycynę, histaminę, barbiturany. Inne frakcje: α- i β-globuliny wiążą hormony sterydowe, tyroksynę, kwas sialowy, Zn<sup>2+</sup>, lipidy, cholesterol i witaminy A, D, E, K; wśród białek nośnikowych są ceruloplazmina, hemoglobina, transferyna.</p>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> związek związany z białkiem jest chwilowo nieaktywny i nie przechodzi przez błony — ale to zbiornik, z którego się uwalnia. Problem robi się, gdy dwie substancje konkurują o to samo miejsce na albuminie: jedna wypiera drugą i nagle wolnej, aktywnej frakcji jest dużo więcej.</p>
+  </div>
+
+  <h3>Wątroba i nerki</h3>
+  <p>Nie są typowymi „magazynami” jak tkanka tłuszczowa czy kości — wysokie stężenia wynikają tu głównie z intensywnego przepływu, wychwytu i transportu.</p>
+  <table>
+    <thead>
+      <tr><th>Wątroba (wychwyt • retencja • żółć)</th><th>Nerki (filtracja • transport kanalikowy)</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Duży przepływ krwi — szybki kontakt z ksenobiotykiem, także z krążenia wrotnego</td>
+        <td>Duży przepływ nerkowy — intensywna ekspozycja na związki obecne we krwi</td>
+      </tr>
+      <tr>
+        <td>Transportery hepatocytów — aktywny wychwyt niektórych związków z krwi</td>
+        <td>Filtracja kłębuszkowa — dostarcza do przesączu głównie <strong>wolną</strong> frakcję ksenobiotyku</td>
+      </tr>
+      <tr>
+        <td>Wiązanie wewnątrzkomórkowe — m.in. z metalotioneinami i białkami cytoplazmatycznymi</td>
+        <td>Transport kanalikowy — OAT/OCT i inne transportery mogą koncentrować związki w kanaliku bliższym</td>
+      </tr>
+      <tr>
+        <td>Sekwestracja — część związków gromadzi się w organellach, np. w lizosomach</td>
+        <td>Wychwyt przez komórki — sprzyja akumulacji i może zwiększać nefrotoksyczność</td>
+      </tr>
+      <tr>
+        <td>Przykłady kumulacji: <strong>Cu, Cd, Pb</strong></td>
+        <td>Przykłady kumulacji: <strong>Cd, Hg, Pb</strong></td>
+      </tr>
+    </tbody>
+  </table>
+  <p>Przykład kadmu (do zapamiętania jako ciąg): wątroba → Cd–metalotioneina → filtracja w nerce → wychwyt w kanaliku bliższym → kumulacja w korze nerki.</p>
+  <p><mark>Narząd, w którym ksenobiotyk się gromadzi, może stać się jego narządem docelowym.</mark></p>
+
+  <h3>Tkanka tłuszczowa</h3>
+  <ul>
+    <li>Kumuluje substancje <strong>silnie lipofilowe</strong> — insektycydy chloroorganiczne, polichlorowane bifenyle.</li>
+    <li><strong>Niebezpieczna jest gwałtowna mobilizacja tkanki tłuszczowej.</strong></li>
+  </ul>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> tłuszcz działa jak sejf. Dopóki zwierzę jest w dobrej kondycji, trucizna siedzi w środku i nie szkodzi. Ale gdy zwierzę nagle chudnie — głodówka, choroba, laktacja, stres — sejf się otwiera i cała zgromadzona dawka wchodzi do krwi naraz. Zatrucie może wtedy wybuchnąć miesiące po narażeniu.</p>
+  </div>
+
+  <h3>Kości</h3>
+  <ul>
+    <li><strong>Ołów</strong> — zaburzenie funkcji osteoblastów i osteoklastów, hamowanie syntezy osteokalcyny i kolagenu.</li>
+    <li><strong>Fluorki</strong> — fluoroza kostna, sztywność stawów, kulawizna.</li>
+    <li><strong>Stront i rad</strong> — kostniakomięsaki i inne nowotwory kości.</li>
+  </ul>
+</section>
+
+<section id="bariery-wewnatrzustrojowe">
+  <h2>Bariery wewnątrzustrojowe</h2>
+
+  <h3>Bariera krew–mózg (BBB) — dlaczego trudna do pokonania</h3>
+  <ul>
+    <li><strong>Ścisłe przyleganie komórek śródbłonka</strong> (tight junctions), brak porów.</li>
+    <li><strong>Znaczna ekspresja białek mdr</strong> (czyli P-gp) na komórkach śródbłonka naczyń włosowatych.</li>
+    <li>Naczynia otoczone przez <strong>wypustki astrocytów</strong>.</li>
+    <li>Stężenie białek w płynie śródmiąższowym OUN jest <strong>niższe niż na obwodzie</strong> — mniej „taksówek” do przewożenia związków.</li>
+    <li>Szybkość pokonania bariery zależy od <strong>rozpuszczalności w tłuszczach i stopnia jonizacji</strong>.</li>
+  </ul>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> BBB to nie jeden mur, tylko trzy zabezpieczenia naraz: szczelna ściana bez szpar, ochroniarz (P-gp), który wyrzuca intruza z powrotem, i brak transportu „na gapę” z białkami. Dlatego do mózgu wchodzi głównie to, co lipofilne, małe i bez ładunku — i dlatego uszkodzenie P-gp tak bardzo zmienia obraz zatrucia.</p>
+  </div>
+
+  <h3>Bariera łożyskowa</h3>
+  <ul>
+    <li><strong>Przenikalna</strong> dla wielu substancji, wirusów, patogenów komórkowych i immunoglobulin.</li>
+    <li>Transport najczęściej na drodze <strong>dyfuzji biernej</strong>.</li>
+    <li>Obecne są systemy transportu aktywnego i <strong>enzymy biotransformacji</strong>.</li>
+    <li>Złożona z wielu warstw rozdzielających krążenie matki i płodu.</li>
+    <li><strong>Najszybciej przenikają substancje rozpuszczalne w tłuszczach.</strong></li>
+  </ul>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> łożysko bywa nazywane barierą, ale jest raczej sitem niż murem — zwłaszcza dla związków lipofilnych. Praktycznie: u ciężarnej samicy zakładaj, że to, co wchłonęła matka, dotrze też do płodu.</p>
+  </div>
+</section>
+
+<section id="wydalanie">
+  <h2>Wydalanie</h2>
+
+  <h3>Jak mierzyć szybkość eliminacji</h3>
+  <ul>
+    <li><dfn>Stała eliminacji K<sub>e</sub></dfn> — odsetek zmniejszania się stężenia substancji w jednostce czasu. <strong>Im większa K<sub>e</sub>, tym szybciej substancja jest eliminowana.</strong></li>
+    <li><dfn>T<sub>0,5</sub> eliminacji</dfn> (okres półtrwania) — czas, w którym stężenie trucizny zmniejszy się o połowę w stosunku do wartości wyjściowej.</li>
+  </ul>
+
+  <h3>Wydalanie z moczem</h3>
+  <p>Trzy mechanizmy: <strong>przesączanie kłębuszkowe</strong>, <strong>bierna dyfuzja kanalikowa</strong> i <strong>czynny transport kanalikowy</strong>.</p>
+  <ul>
+    <li>Do kłębuszka trafia ok. <strong>20% krwi</strong>; pozostałe <strong>80%</strong> przepływa obok kanalików, gdzie zachodzi <strong>sekrecja — zarówno postaci wolnej, jak i związanej z białkami</strong> (to ważne: filtracja bierze tylko wolną frakcję, sekrecja potrafi „zdjąć” też związaną).</li>
+    <li>Bierna dyfuzja kanalikowa działa w drugą stronę: <strong>związki rozpuszczalne w tłuszczach i niezjonizowane wracają z moczu do krwi</strong> (reabsorpcja).</li>
+    <li>Wydajność zależy od przepływu krwi przez nerki: <strong>↓ w stanach zapalnych</strong>, <strong>↑ przy wzmożonym przyjmowaniu płynów</strong>.</li>
+  </ul>
+
+  <h3>Co jest ważne przy wydalaniu nerkowym</h3>
+  <ul>
+    <li><strong>Alkalizacja moczu</strong> (podanie wodorowęglanu sodu lub mleczanu sodu) sprzyja wydalaniu substancji kwaśnych — np. barbiturany, salicylany, sulfonamidy.</li>
+    <li><strong>Zakwaszenie moczu</strong> (podanie chlorku amonowego) wzmaga wydalanie słabych zasad — np. morfina, dolargan, chinina.</li>
+    <li>Substancje rozprzęgające oksydacyjną fosforylację (dinitrofenol) są <strong>inhibitorami aktywnego transportu kanalikowego</strong>.</li>
+    <li><strong>Czynny transport kanalikowy jest słabo rozwinięty u noworodków</strong> — dlatego młode gorzej usuwają trucizny.</li>
+  </ul>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> przy zakwaszaniu moczu zaznaczono czterema wykrzyknikami: <mark>ryzyko kwasicy!</mark> To nie jest zabieg bez konsekwencji — można wyleczyć z zatrucia i jednocześnie wpędzić zwierzę w kwasicę metaboliczną.</p>
+  </div>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> zasada jest odwrotna niż przy wchłanianiu — i to jest jej sens. W kanaliku chcemy, żeby trucizna była <em>zjonizowana</em>, bo wtedy nie wróci do krwi i wyleci z moczem. Kwas jonizuje się w zasadowym moczu → alkalizuj. Zasada jonizuje się w kwaśnym moczu → zakwaszaj. Krótko: <strong>„pułapka jonowa” w moczu.</strong></p>
+  </div>
+
+  <h3>Wydalanie z żółcią i z kałem</h3>
+  <p>Na wydalanie z kałem składają się: wydalanie z żółcią, wydalanie jelitowe oraz udział ściany jelita i flory jelitowej. Wydalanie żółciowe regulują transportery ksenobiotyków na błonie kanalikowej hepatocytu.</p>
+  <p>Ksenobiotyk, który dotarł do hepatocytu, może:</p>
+  <ul>
+    <li>być transportowany z powrotem do krwi,</li>
+    <li>być transportowany do żółci,</li>
+    <li>ulec biotransformacji do formy rozpuszczalnej w wodzie i zostać wydalonym do żółci albo przemieszczonym do krwi.</li>
+  </ul>
+  <p>Ksenobiotyk wydalony z żółcią do jelit może:</p>
+  <ul>
+    <li><strong>zostać powtórnie wchłonięty</strong> do krwi i krążenia wrotnego — dotyczy substancji lipofilnych i niezjonizowanych,</li>
+    <li>zostać wydalony z kałem — substancje hydrofilne.</li>
+  </ul>
+  <p>Typowe przykłady związków idących tą drogą: insektycydy polichlorowane, polichlorowane bifenyle, wielopierścieniowe węglowodory aromatyczne, dioksyny, metylortęć.</p>
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> hasło „wydalanie z żółcią” zostało wyraźnie wyróżnione na slajdzie o wydalaniu z kałem — bo to tu kryje się <dfn>krążenie wątrobowo-jelitowe</dfn>: związek wydalony do jelita wraca do krwi i cykl się powtarza.</p>
+  </div>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> krążenie wątrobowo-jelitowe to karuzela: wątroba wyrzuca truciznę do żółci, jelito wchłania ją z powrotem, wątroba znowu wyrzuca. Dlatego taki związek siedzi w organizmie tygodniami. I dlatego w leczeniu zatruć stosuje się <strong>powtarzane dawki węgla aktywowanego</strong> — żeby przerwać karuzelę, wiążąc truciznę w jelicie.</p>
+  </div>
+
+  <h3>Wydalanie z powietrzem wydychanym</h3>
+  <ul>
+    <li>Zachodzi na drodze <strong>dyfuzji biernej</strong>.</li>
+    <li><strong>Gazy trudno rozpuszczalne we krwi wydalają się szybko, łatwo rozpuszczalne — znacznie wolniej</strong> (lustrzane odbicie zasady z wchłaniania).</li>
+    <li>Szybkość zależy od różnicy ciśnienia cząsteczkowego gazu, stopnia wentylacji płuc i ukrwienia płuc.</li>
+    <li>Co się tędy wydala: <strong>cyjanki, alkohole, fenol, etery, fosfor, olejki eteryczne</strong>.</li>
+  </ul>
+
+  <h3>Inne drogi eliminacji</h3>
+  <table>
+    <thead>
+      <tr><th>Droga</th><th>Co się wydala / co warto wiedzieć</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Skóra (włosy)</td>
+        <td>metale, arsen, selen, fluor, krzem, brom, polichlorowane bifenyle, insektycydy — wiążą się z <strong>keratyną włosów</strong> (stąd włos jako materiał diagnostyczny)</td>
+      </tr>
+      <tr>
+        <td>Pot</td>
+        <td>jod, brom, fenol; możliwy rozwój zapalenia skóry</td>
+      </tr>
+      <tr>
+        <td>Ślina</td>
+        <td>penicyliny, streptomycyna, sulfonamidy, kwas salicylowy, digitoksyna, chinidyna, etanol, nikotyna, pestycydy, związki rtęci, kadmu i ołowiu. <strong>Związki wydalane ze śliną ulegają ponownemu wchłanianiu w przewodzie pokarmowym</strong> — kolejna karuzela</td>
+      </tr>
+      <tr>
+        <td>Mleko</td>
+        <td>możliwe zatrucie u potomstwa, możliwe zatrucie u ludzi (mleko spożywcze!)</td>
+      </tr>
+      <tr>
+        <td>Płyn mózgowo-rdzeniowy</td>
+        <td>dla substancji eliminowanych z OUN</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> wydalanie z mlekiem to w weterynarii temat podwójnie ważny: truje się cielę/szczenię, a przy zwierzętach mlecznych — także konsument. Stąd okresy karencji na mleko po podaniu leków.</p>
+  </div>
+</section>
+
+<section class="quiz" id="sprawdz-sie">
+  <h2>🧠 Sprawdź się</h2>
+  <details>
+    <summary>Jaki mechanizm przechodzenia przez błonę jest najważniejszy dla trucizn i jakie cechy musi mieć cząsteczka?</summary>
+    <p>Dyfuzja bierna. Cząsteczka musi być mała, lipofilna (rozpuszczalna w tłuszczach) i niezjonizowana. Pozostałe mechanizmy — dyfuzja ułatwiona, transport aktywny, endocytoza — mają mniejsze znaczenie.</p>
+  </details>
+  <details>
+    <summary>Czym różnią się transportery ABC od SLC/SLCO?</summary>
+    <p>ABC bezpośrednio zużywają ATP, mogą transportować wbrew gradientowi i najczęściej działają jako transportery wypływowe (efflux) — wyrzucają związek z komórki. SLC/SLCO nie zużywają ATP bezpośrednio, kierunek zależy od typu transportera i gradientów, a ich typowa rola to pobieranie (uptake) lub wymiana. Obie grupy są wysycalne i selektywne, a substraty konkurują o transporter.</p>
+  </details>
+  <details>
+    <summary>Gdzie szczególnie ważna jest P-glikoproteina i jakie ma to znaczenie kliniczne u psów?</summary>
+    <p>Jelito, bariera krew–mózg (BBB), wątroba, nerki, łożysko. P-gp ogranicza przenikanie wielu ksenobiotyków do OUN. U psów z wariantem genu ABCB1/MDR1 P-gp jest niesprawna, więc ekspozycja OUN na jej substraty znacznie rośnie — stąd ciężkie objawy neurologiczne po standardowych dawkach niektórych leków.</p>
+  </details>
+  <details>
+    <summary>Dlaczego wchłanianie trucizny w jamie ustnej jest szczególnie niebezpieczne?</summary>
+    <p>Bo to, co wchłonie się w jamie ustnej, nie jest poddane działaniu enzymów w żołądku i nie idzie do krążenia wątrobowego — omija efekt pierwszego przejścia. Cała dawka trafia do krążenia ogólnego w niezmienionej formie. Tą drogą mogą wchłaniać się substancje rozpuszczalne w wodzie: cyjanki, nikotyna, nitrogliceryna, alkohole, strychnina.</p>
+  </details>
+  <details>
+    <summary>Jaka jest różnica w pH żołądka między psem/kotem a koniem/krową i jakie ma to znaczenie?</summary>
+    <p>U psa i kota pH w żołądku jest kwaśne, u konia i krowy zasadowe. W środowisku kwaśnym niezjonizowane (a więc dobrze przenikające) są słabe kwasy, w zasadowym — słabe zasady. Dlatego ta sama trucizna wchłania się u różnych gatunków w innym odcinku i w innym tempie. Ogólna zasada: w żołądku monogastrycznych i w trawieńcu przeżuwaczy wchłaniają się słabe kwasy, w jelitach — słabe zasady.</p>
+  </details>
+  <details>
+    <summary>Jak wypełnienie przewodu pokarmowego i perystaltyka wpływają na wchłanianie?</summary>
+    <p>Z pustego przewodu wchłanianie jest łatwiejsze. U przeżuwaczy jest wolniejsze niż u monogastrycznych, bo ogromna ilość treści rozcieńcza truciznę (choć czasem rozcieńczenie zwiększa ilość wchłoniętej trucizny). Zwolnienie perystaltyki (albo jej porażenie) zwiększa wchłanianie, bo trucizna zostaje dłużej; biegunka skraca czas kontaktu i przyspiesza usuwanie. Uszkodzenie błon śluzowych i procesy chorobowe ułatwiają wchłanianie.</p>
+  </details>
+  <details>
+    <summary>Od czego zależy szybkość wchłaniania gazu w płucach przy niskim, a od czego przy wysokim k/p?</summary>
+    <p>Przy <strong>niskim</strong> współczynniku podziału krew/powietrze szybkość zależy od przepływu krwi przez płuca (wysokie stężenie zostaje w powietrzu, niskie jest we krwi). Przy <strong>wysokim</strong> k/p zależy od wentylacji, czyli głębokości i szybkości oddechów.</p>
+  </details>
+  <details>
+    <summary>Gdzie osadzają się cząstki aerozolu o wielkości ≥ 5 µm, ~2,5 µm i ≤ 1 µm, i jak są usuwane?</summary>
+    <p>≥ 5 µm — część nosowo-gardłowa, usuwane przez kichanie i połykanie. ~2,5 µm — część tchawiczo-oskrzelowa, usuwane wstecznym ruchem śluzu do jamy nosowo-gardłowej i połykane. ≤ 1 µm — pęcherzyki płucne; wchłaniane do krwi albo usuwane z chłonką lub do drzewa oskrzelowego i połykane. Najdłużej cząstki przebywają w pęcherzykach płucnych; im mniejsza rozpuszczalność, tym wolniejsze usuwanie.</p>
+  </details>
+  <details>
+    <summary>Co oznacza V<sub>d</sub> powyżej 60% masy ciała?</summary>
+    <p>Wiązanie ze strukturami wewnątrzkomórkowymi i kumulację w organizmie (V<sub>d</sub> może przekroczyć nawet 100% m.c.). Dla porównania: ok. 10% m.c. — dystrybucja tylko w łożysku naczyniowym, ok. 30% — płyny pozakomórkowe, ok. 60% — całkowita woda organizmu. Zasada: jeśli związek dobrze rozpuszcza się w tłuszczach, w osoczu będzie go mało, a w organizmie dużo.</p>
+  </details>
+  <details>
+    <summary>Dlaczego gwałtowna mobilizacja tkanki tłuszczowej jest niebezpieczna?</summary>
+    <p>Bo tkanka tłuszczowa kumuluje substancje silnie lipofilowe (insektycydy chloroorganiczne, polichlorowane bifenyle). Przy nagłej utracie masy — głodówka, choroba, laktacja — zgromadzona trucizna uwalnia się do krwi naraz i może dać objawy zatrucia długo po samym narażeniu.</p>
+  </details>
+  <details>
+    <summary>Kiedy alkalizujemy, a kiedy zakwaszamy mocz i jakie jest ryzyko?</summary>
+    <p>Alkalizacja (wodorowęglan sodu lub mleczan sodu) sprzyja wydalaniu substancji kwaśnych — barbiturany, salicylany, sulfonamidy. Zakwaszenie (chlorek amonowy) wzmaga wydalanie słabych zasad — morfina, dolargan, chinina — ale niesie ryzyko kwasicy. Dodatkowo: dinitrofenol (rozprzęga fosforylację oksydacyjną) hamuje aktywny transport kanalikowy, a sam transport kanalikowy jest słabo rozwinięty u noworodków.</p>
+  </details>
+  <details>
+    <summary>Co się dzieje z ksenobiotykiem wydalonym z żółcią do jelit?</summary>
+    <p>Substancje lipofilne i niezjonizowane mogą zostać powtórnie wchłonięte do krwi i krążenia wrotnego (krążenie wątrobowo-jelitowe), co znacznie wydłuża ich obecność w organizmie. Substancje hydrofilne zostają wydalone z kałem. Tą drogą idą m.in. insektycydy polichlorowane, PCB, wielopierścieniowe węglowodory aromatyczne, dioksyny, metylortęć.</p>
+  </details>
+  <details>
+    <summary>Dlaczego bariera krew–mózg jest trudna do pokonania?</summary>
+    <p>Ścisłe przyleganie komórek śródbłonka bez porów, znaczna ekspresja białek mdr (P-gp) na śródbłonku naczyń włosowatych, naczynia otoczone wypustkami astrocytów, niższe niż na obwodzie stężenie białek w płynie śródmiąższowym OUN. Szybkość przejścia zależy od rozpuszczalności w tłuszczach i stopnia jonizacji.</p>
+  </details>
+</section>
+
+<nav class="pager"><a class="prev" href="wyklad-1.html"><small>← Wykład 1</small>Toksykologia ogólna</a><a class="next" href="wyklad-3.html"><small>Wykład 3 →</small>Metabolizm ksenobiotyków</a></nav>
+</article>
+</div>
+<footer>Notatki do nauki opracowane na podstawie slajdów i notatek z wykładów. To nie zastępuje materiałów prowadzących.</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

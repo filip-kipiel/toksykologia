@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wykład 3: Metabolizm ksenobiotyków — Toksykologia po ludzku</title>
+<meta name="description" content="Jak organizm przerabia trucizny i leki: faza I (funkcjonalizacja, cytochrom P450) i faza II (sprzęganie). Z tego wykładu wiadomo, skąd biorą się metabolity toksyczne, interakcje lekowe i dlaczego kot nie zniesie paracetamolu.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧪</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+<a class="brand" href="index.html">🧪 Toksykologia <span>po ludzku</span></a><div class="spacer"></div>
+<button class="btn" id="review" aria-pressed="false" title="Pokaż tylko rzeczy podkreślane na wykładzie">⭐ Tryb powtórki</button><button class="btn" id="theme" title="Jasny / ciemny motyw">◐<span class="hide-sm"> Motyw</span></button>
+</div><div class="progress"></div></header>
+<div class="layout">
+<nav class="toc" aria-label="Spis treści"><h4>Wykład 3</h4><ol>
+<li><a class="special" href="#w-30-sekund">W 30 sekund</a></li>
+<li><a class="special" href="#najwazniejsze">⭐ Najważniejsze</a></li>
+<li><a href="#po-co-metabolizm">Po co organizm metabolizuje ksenobiotyki</a></li>
+<li><a href="#co-moze-powstac">Co może powstać z ksenobiotyku — cztery scenariusze</a></li>
+<li><a href="#gdzie-zachodzi">Gdzie zachodzi metabolizm i czym jest efekt pierwszego przejścia</a></li>
+<li><a href="#fazy-metabolizmu">Dwie fazy metabolizmu i ich kolejność</a></li>
+<li><a href="#faza-i">Faza I — funkcjonalizacja</a></li>
+<li><a href="#cytochrom-p450">Cytochrom P450 — główny enzym fazy I</a></li>
+<li><a href="#faza-ii">Faza II — reakcje sprzęgania</a></li>
+<li><a href="#enzymy-ii-fazy">Enzymy II fazy — co trzeba o nich wiedzieć</a></li>
+<li><a href="#paracetamol">Metabolizm paracetamolu — modelowy przykład</a></li>
+<li><a href="#indukcja-inhibicja">Indukcja i inhibicja CYP450 — źródło interakcji</a></li>
+<li><a href="#roznice-miedzygatunkowe">Różnice międzygatunkowe — ważne w weterynarii</a></li>
+<li><a href="#badania-in-vitro">Badanie metabolizmu in vitro — na czym się to robi</a></li>
+<li><a class="special" href="#sprawdz-sie">🧠 Sprawdź się</a></li>
+</ol></nav>
+<article>
+<div class="lecture-head"><div class="kicker">Wykład 3</div><h1>Metabolizm ksenobiotyków</h1><div class="who">dr hab. Maria Walczak, prof. UJ</div></div>
+<section class="tldr" id="w-30-sekund">
+  <h2>W 30 sekund</h2>
+  <ul>
+    <li>Metabolizm (biotransformacja) ma zamienić tłuszczolubną truciznę w związek polarny, rozpuszczalny w wodzie, który nerki potrafią wydalić. Główne miejsce to hepatocyty wątroby.</li>
+    <li>Faza I (funkcjonalizacja) dokłada lub odsłania grupę funkcyjną — OH, COOH, NH<sub>2</sub>, SH. Robi to głównie cytochrom P450 przez utlenianie, redukcję i hydrolizę.</li>
+    <li>Faza II (sprzęganie) dokleja do tej grupy duży, polarny „balast”: kwas glukuronowy, siarczan, glutation, aminokwas, grupę acetylową lub metylową.</li>
+    <li>Kolejność nie jest obowiązkowa: bywa tylko faza II, bywa dwa razy faza I, a potem II.</li>
+    <li>Metabolizm nie zawsze detoksykuje. Czasem powstaje metabolit aktywny (prolek) albo toksyczny — klasyk to paracetamol → NAPQI przy niedoborze glutationu.</li>
+    <li>Enzymy można indukować (przyspieszenie metabolizmu) albo hamować (inhibicja). <mark>Inhibicja jest groźniejsza, bo działa od razu</mark>, a indukcja potrzebuje dni.</li>
+    <li>Gatunki metabolizują różnie: pies nie acetyluje, świnia nie siarczanuje, kot słabo glukuronizuje (stąd wrażliwość na aspirynę i paracetamol).</li>
+  </ul>
+</section>
+
+<section class="must" id="najwazniejsze">
+  <h2>⭐ Najważniejsze — podkreślane na wykładzie</h2>
+  <ol>
+    <li><strong>Paracetamol — zapamiętać.</strong> Przy slajdzie o metabolitach toksycznych dopisek „pamiętać o paracetamolu”. Paracetamol → NAPQI, który uszkadza hepatocyty, gdy brakuje glutationu.</li>
+    <li><strong>Schemat metabolizmu paracetamolu będzie na egzaminie.</strong> Dopisek: „to będzie!!!! daje schematy i wycina część i trzeba uzupełnić, podpisać”. Czyli trzeba umieć narysować i podpisać wszystkie trzy drogi (glukuronidacja, siarczanowanie, CYP2E1 → NAPQI → GSH).</li>
+    <li><strong>Inhibicja jest groźniejsza niż indukcja.</strong> Dopisek przy alprazolamie: „indukcja wymaga czasu, inhibicję można zrobić od razu (wysycamy miejsca) — dlatego jest bardzo niebezpieczna!!!!!!”.</li>
+    <li><strong>Alprazolam + ketokonazol = 2× więcej alprazolamu.</strong> Czerwony dopisek: „jeśli alprazolam + ketokonazol, to wtedy 2× więcej alprazolamu i to jest niebezpieczne!”. Drugi dopisek z wykrzyknikiem: „patrzeć, czy pacjent bierze jakieś inne leki, jak przepisujemy inhibitory enzymatyczne”.</li>
+    <li><strong>Statyn ABSOLUTNIE nie popijamy sokiem grejpfrutowym.</strong> Dopisek przy lowastatynie: „przykład modelowy — ABSOLUTNIE NIE popijamy sokiem, bo wysycenie enzymu substratem”.</li>
+    <li><strong>Trzeba znać substraty sprzęgania z kwasem glukuronowym.</strong> Przy slajdzie dopisek „ważne!!!!” oraz „pytanie o to, jakie substancje są sprzęgane z kwasem glukuronowym”: WWA, nitrozaminy, toksyny grzybów, aminy aromatyczne, estrogeny, T4, bilirubina.</li>
+    <li><strong>PAPS i substraty sprzęgania z kwasem siarkowym.</strong> Dopisek: „zapamiętać PAPS i znać związki, które są substratami do sprzęgania z kwasem siarkowym” — neurotransmitery, hormony steroidowe, acetaminofen.</li>
+    <li><strong>Acetylacja — to samo co poprzednio.</strong> Dopisek przy acetylacji: znać substraty tak samo jak przy glukuronidacji i siarczanowaniu — aminy alifatyczne, aromatyczne, sulfonamidy, hydrazydy.</li>
+    <li><strong>Frakcja S9 — „to ważne !!!!!”.</strong> Dopisek nad slajdem o badaniach in vitro, podkreślone enzymy II fazy zawarte w S9: UDP-glukuronylotransferaza, sulfotransferazy, transferaza glutationowa.</li>
+    <li><strong>W mikrosomach nie ma enzymów II fazy.</strong> Zaznaczone na czerwono na slajdzie: produkty I fazy się gromadzą, hamują enzym i wynik bywa przeszacowany.</li>
+    <li><strong>Cechy CYP450 zaznaczone na slajdzie:</strong> niska specyficzność substratowa, związany z błoną retikulum endoplazmatycznego i mitochondrium, brak CYP450 w mięśniach szkieletowych i erytrocytach, FMO ma duże zróżnicowanie gatunkowe.</li>
+    <li><strong>Najważniejsze izoformy CYP.</strong> Podkreślone: CYP1A2, CYP2C, CYP2E1, CYP3A4; w tabeli na czerwono 2C9, 2D6 i 3A4. CYP3A4 to 30% zawartości i 40–50% biotransformacji.</li>
+    <li><strong>Demetylacja jako pierwsza faza.</strong> Dopisek przy tabeli reakcji I fazy — demetylacja (metylotransferazy) jest tu zaliczona do I fazy.</li>
+    <li><strong>Metylacja nie zwiększa polarności.</strong> Zaznaczone: produkty metylacji są bardziej lipofilne i w większości nieaktywne; COMT inaktywuje dopaminę i noradrenalinę.</li>
+    <li><strong>Związki niszczące zapas glutationu.</strong> Na wklejce przy GSH: jodek metylu, chlorek benzylu, naftalen.</li>
+  </ol>
+</section>
+
+<section id="po-co-metabolizm">
+  <h2>Po co organizm metabolizuje ksenobiotyki</h2>
+  <p><dfn>Ksenobiotyk</dfn> to związek obcy dla organizmu — lek, trucizna, pestycyd, składnik dymu. Żeby się wchłonął, musi być lipofilny (tłuszczolubny) i bez ładunku. Ale dokładnie te same cechy sprawiają, że nerka nie potrafi go wydalić: związek lipofilny po przefiltrowaniu wraca z powrotem przez kanaliki. Dlatego organizm musi go najpierw przerobić.</p>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> wchłanianie i wydalanie wymagają przeciwnych cech. Żeby wejść do organizmu, trzeba być „tłusty”; żeby wyjść z moczem, trzeba być „wodnisty”. Metabolizm to przebieranie trucizny z jednego stroju w drugi.</p>
+  </div>
+
+  <h3>Losy ksenobiotyku w organizmie</h3>
+  <p>Po podaniu dawki związek się wchłania i trafia do osocza, gdzie występuje w dwóch pulach: związanej z białkami i wolnej. Dalej idzie do dystrybucji (wiązanie niespecyficzne z tkankami albo biofaza i wiązanie z receptorem → efekt) oraz do eliminacji, czyli metabolizmu i wydalania.</p>
+  <p><mark>Tylko cząsteczka wolna, niezwiązana z białkami, ma możliwość penetrowania</mark> — czyli tylko ona przechodzi do tkanek, wiąże się z receptorem i tylko ona podlega metabolizmowi.</p>
+
+  <h3>Cel, wynik i wyjątki</h3>
+  <table>
+    <thead><tr><th>Cel biotransformacji</th><th>Typowy wynik</th><th>Wyjątki</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>eliminacja trucizn; konwersja w związki polarne (zjonizowane), dobrze rozpuszczalne w wodzie i łatwe do usunięcia przez nerki</td>
+        <td>metabolity nieaktywne i nietoksyczne</td>
+        <td>czasem powstają związki lipofilowe albo metabolity toksyczne; konwersja prokancerogenów w związki cytotoksyczne i mutagenne; nieaktywne proleki → aktywne leki</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>Schemat procesu: związek macierzysty → metabolity; związki lipofilowe → hydrofilowe; trudne do usunięcia → łatwiej usuwalne. Główne miejsce: <mark>hepatocyty wątroby</mark>.</p>
+</section>
+
+<section id="co-moze-powstac">
+  <h2>Co może powstać z ksenobiotyku — cztery scenariusze</h2>
+  <p>To jest klucz do całego wykładu: metabolizm to nie zawsze „unieszkodliwienie”.</p>
+  <ol>
+    <li><strong>Metabolit aktywny farmakologicznie, podobny do związku macierzystego</strong> — np. digitoksyna → digoksyna.</li>
+    <li><strong>Metabolit toksyczny</strong> — np. lidokaina → metyloetyloglicynoksylidyna (MEGX) → glicynoksylidyna (GX).</li>
+    <li><strong>Metabolit toksyczny w specyficznych warunkach</strong> — np. paracetamol → <dfn>NAPQI</dfn> (N-acetylo-p-benzochinonoimina), która uszkadza komórki wątrobowe przy niedoborze glutationu.</li>
+    <li><strong>Aktywna forma leku z proleku</strong> — np. prednizolon → prednizon.</li>
+  </ol>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> przy punkcie o metabolitach toksycznych w specyficznych warunkach dopisek „pamiętać o paracetamolu”. To jest sztandarowy przykład na egzamin.</p>
+  </div>
+
+  <h3>Przykłady z tabeli „aktywność metabolitu”</h3>
+  <table>
+    <thead><tr><th>Typ metabolitu</th><th>Przykład</th></tr></thead>
+    <tbody>
+      <tr><td>Nieaktywny (detoksykacja)</td><td>fenol + PAPS → siarczan fenylu (enzym: sulfokinaza fenolowa)</td></tr>
+      <tr><td>O aktywności podobnej do leku macierzystego</td><td>diazepam → (hydroksylacja) temazepam → (N-demetylacja) oksazepam; macierzysty działa długo, metabolity krótko</td></tr>
+      <tr><td>O większej aktywności</td><td>iproniazyd → (N-dealkilacja) izoniazyd (lek przeciwgruźliczy)</td></tr>
+      <tr><td>Toksyczny</td><td>fenacetyna → N-hydroksyfenacetyna (hepatotoksyczna) albo → fenetydyna (methemoglobinemia)</td></tr>
+    </tbody>
+  </table>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> fenacetyna to dobry przykład rozwidlenia dróg. Ta sama cząsteczka, dwa enzymy, dwa różne zatrucia — jedno wątroby, drugie krwi.</p>
+  </div>
+</section>
+
+<section id="gdzie-zachodzi">
+  <h2>Gdzie zachodzi metabolizm i czym jest efekt pierwszego przejścia</h2>
+  <h3>Wątroba</h3>
+  <ul>
+    <li>narząd intensywnie perfundowany (dużo krwi przepływa przez nią w jednostce czasu),</li>
+    <li>bogaty w enzymy,</li>
+    <li>metabolizuje związki endogenne (własne) i egzogenne (obce),</li>
+    <li>odpowiedzialny za <dfn>efekt I przejścia</dfn>.</li>
+  </ul>
+
+  <h3>Miejsca pozawątrobowe</h3>
+  <ul>
+    <li><strong>Błona śluzowa jelit</strong> — esterazy i lipazy hydrolizują wiązania estrowe; β-glukuronidazy rozbijają połączenia glukuronidowe, co umożliwia <strong>powtórne wchłanianie</strong> (krążenie jelitowo-wątrobowe).</li>
+    <li><strong>Światło jelita</strong> — flora bakteryjna jelita i okrężnicy redukuje azo- i nitrozwiązki.</li>
+    <li><strong>Płuca, nerki, łożysko, mózg, nadnercza.</strong></li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> β-glukuronidazy bakterii jelitowych to taki „recykling trucizny”. Wątroba starannie dokleiła cukier i wyrzuciła koniugat z żółcią, a bakterie w jelicie odcinają cukier i wolny związek znów się wchłania. Dlatego niektóre trucizny krążą w organizmie dłużej, niż wynikałoby to z samego metabolizmu.</p>
+  </div>
+
+  <h3>Efekt pierwszego przejścia (metabolizm presystemowy)</h3>
+  <p>Lek połknięty wchłania się z jelita do żyły wrotnej i <strong>zanim trafi do krążenia ogólnego, musi przejść przez wątrobę</strong>. Część zostaje tam zmetabolizowana — i to jest efekt pierwszego przejścia. Dopiero reszta idzie żyłami wątrobowymi do tkanek i narządów.</p>
+  <p>Zależności ze slajdu:</p>
+  <ul>
+    <li>F = 1 − E<sub>H</sub> — dostępność biologiczna to to, co „przeżyło” wątrobę,</li>
+    <li>E<sub>H</sub> = (f<sub>ub</sub> · Cl<sub>int</sub>) / (Q<sub>H</sub> + f<sub>ub</sub> · Cl<sub>int</sub>) — współczynnik ekstrakcji wątrobowej,</li>
+    <li>Cl<sub>H</sub> = Q<sub>H</sub> · E<sub>H</sub> — klirens wątrobowy.</li>
+  </ul>
+  <p>Gdzie: f<sub>ub</sub> — frakcja wolna leku, Cl<sub>int</sub> — klirens wewnętrzny (wydolność enzymów), Q<sub>H</sub> — przepływ krwi przez wątrobę.</p>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> wątroba to bramka celna na drodze z jelita do reszty organizmu. Jeśli celnicy (enzymy) pracują szybko, do środka przechodzi niewiele leku — F jest małe i trzeba podać większą dawkę doustną albo podać lek inną drogą, z pominięciem wątroby.</p>
+  </div>
+
+  <h3>Stereoselektywność</h3>
+  <p>Efekt pierwszego przejścia bywa <strong>stereoselektywny</strong>: R-(−)-ibuprofen (nieaktywny) jest w trakcie metabolizmu przekształcany w S-(+)-ibuprofen (aktywny). To tzw. chiralna inwersja, wymieniona w tabeli reakcji I fazy.</p>
+</section>
+
+<section id="fazy-metabolizmu">
+  <h2>Dwie fazy metabolizmu i ich kolejność</h2>
+  <ul>
+    <li><strong>Faza I — funkcjonalizacja.</strong> Utlenianie, redukcja, hydroliza. Efekt: w cząsteczce pojawia się (lub odsłania) grupa funkcyjna — hydroksylowa, karboksylowa, aminowa, tiolowa. Po fazie I lek może być aktywowany, niezmieniony albo — najczęściej — unieczynniony.</li>
+    <li><strong>Faza II — sprzęganie (koniugacja).</strong> Do tej grupy funkcyjnej doklejany jest duży polarny fragment. Produkt sprzęgania jest zwykle nieaktywny i dobrze rozpuszczalny w wodzie.</li>
+  </ul>
+
+  <p><strong>Metabolizm ksenobiotyku nie musi zachodzić według tej kolejności.</strong> Możliwe warianty ze slajdu:</p>
+  <ul>
+    <li>najpierw I, potem II faza,</li>
+    <li>tylko II faza, bez I fazy (jeśli związek już ma odpowiednią grupę funkcyjną),</li>
+    <li>dwukrotnie I faza, a potem II faza.</li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> faza I to przyszycie uchwytu do gładkiej paczki, faza II to przywiązanie do tego uchwytu ciężkiej, mokrej etykiety „do wyrzucenia”. Jeśli paczka ma już uchwyt, fazę I można pominąć.</p>
+  </div>
+</section>
+
+<section id="faza-i">
+  <h2>Faza I — funkcjonalizacja</h2>
+  <p>Cel fazy I: uzyskać pochodne <strong>hydroksylowe, karboksylowe, aminowe i tiolowe</strong>.</p>
+
+  <table>
+    <thead><tr><th>Proces</th><th>Enzymy</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><strong>Utlenianie</strong> (hydroksylacja, epoksydacja)</td>
+        <td>cytochrom P450; monooksygenaza flawiny (FMO); oksydaza monoaminy (MAO); dehydrogenaza alkoholowo-aldehydowa; oksydaza aldehydowa; oksydaza ksantynowa</td>
+      </tr>
+      <tr>
+        <td><strong>Redukcja</strong></td>
+        <td>reduktaza NADPH cytochromu P450; DT-diaforaza; NADPH oksydoreduktaza chinonu; aldehydo-keto reduktaza; mikroflora jelit</td>
+      </tr>
+      <tr>
+        <td><strong>Hydroliza</strong></td>
+        <td>hydrolazy, esterazy, amidazy, fosfatazy, peptydazy, beta-oksydazy</td>
+      </tr>
+      <tr>
+        <td><strong>Demetylacja</strong></td>
+        <td>metylotransferazy</td>
+      </tr>
+      <tr>
+        <td><strong>Chiralna inwersja</strong></td>
+        <td>—</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> przy tytule tabeli dopisek „demetylacja jako pierwsza faza” — czyli demetylację z metylotransferazami zaliczamy tutaj, do fazy I, mimo że metylacja jako taka jest reakcją II fazy.</p>
+  </div>
+
+  <h3>Reakcje utleniania</h3>
+  <ul>
+    <li><strong>Hydroksylacja w łańcuchu alifatycznym</strong> — chloroform (HCCl<sub>3</sub>) → HO-CCl<sub>3</sub> → fosgen; pentobarbital; ibuprofen (powstaje pochodna hydroksylowa i karboksylowa).</li>
+    <li><strong>Hydroksylacja w pierścieniu aromatycznym</strong> — główna ścieżka biotransformacji związków fenylowych, <mark>najczęściej w pozycji para</mark>. Przez CYP450 powstaje epoksyd, który dalej: spontanicznie przechodzi w fenol, przez hydrolazę epoksydową w diol, albo reaguje z glutationem lub makrocząsteczką. Przykład: fenytoina → p-hydroksyfenytoina (CYP2C19). Pokrewne struktury: p-chinon, semichinon, hydrochinon.</li>
+    <li><strong>Hydroksylacja w ugrupowaniu benzylowym</strong> — utlenia się węgiel przy pierścieniu, grupa metylowa ulega hydroksylacji. Przykład: tolbutamid (CYP2C9).</li>
+    <li><strong>Epoksydacja</strong> — R-CH=CH-R′ → epoksyd; karbamazepina (CYP3A4) → 10,11-epoksyd karbamazepiny (aktywny i toksyczny) → przez hydrolazę epoksydową → trans-10,11-diol (nieaktywny). Tu też należą aflatoksyny (B<sub>1</sub>, B<sub>2</sub>, G<sub>2</sub>, M<sub>1</sub>, M<sub>2</sub>, P<sub>1</sub>, epoksyd aflatoksyny B<sub>1</sub>) i 7,8-dihydrodiol-9,10-trans-epoksyd benzo(a)pirenu.</li>
+    <li><strong>Utlenianie związków siarkoorganicznych</strong> — siarczek dimetylu (merkaptan) → dimetylosulfotlenek → dimetylosulfon (monooksydaza, FAD).</li>
+    <li><strong>Utlenianie alkoholi</strong> — R-CH<sub>2</sub>OH → (dehydrogenaza alkoholowa, wolno i niespecyficznie) R-CHO → (oksydaza aldehydowa, szybko i specyficznie) R-COOH → CO<sub>2</sub> + H<sub>2</sub>O. Dla metanolu: CH<sub>3</sub>OH → HCHO, a dalsze utlenienie <strong>nie zachodzi w tkance ocznej</strong> — stąd uszkodzenie wzroku po metanolu.</li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> epoksyd to „naprężony trójkąt” z atomem tlenu — bardzo reaktywny. Dlatego epoksydy chętnie wiążą się z białkami i DNA i są odpowiedzialne za toksyczność oraz działanie rakotwórcze, np. aflatoksyn czy benzo(a)pirenu.</p>
+  </div>
+
+  <h3>Reakcje redukcji</h3>
+  <ul>
+    <li>CCl<sub>3</sub>CHO · H<sub>2</sub>O → CCl<sub>3</sub>CH<sub>2</sub>OH (dehydrogenaza aldehydowa).</li>
+    <li>Biotransformacja związków nitrowych: nitrobenzen → (nitroreduktaza mikrosomalna) nitrozobenzen → N-hydroksyloaminobenzen → anilina → fenol.</li>
+  </ul>
+
+  <h3>Hydroliza</h3>
+  <ul>
+    <li>Demeton (środek owadobójczy) + H<sub>2</sub>O → rozpad przez tioesterazę.</li>
+    <li>ASA (kwas acetylosalicylowy) → kwas salicylowy + kwas octowy.</li>
+    <li><strong>Acetylocholinoesteraza (AChE)</strong> — rozkłada acetylocholinę w szczelinie synaptycznej na cholinę i kwas octowy; enzym ma miejsce anionowe i miejsce estrowe (seryna).</li>
+  </ul>
+
+  <h3>Pozostałe reakcje I fazy</h3>
+  <ul>
+    <li><strong>Dealkilacja</strong> — np. herbicyd traci grupę etylową (cytochrom P-450), potem nitroreduktazy i acetylo-CoA.</li>
+    <li><strong>N-demetylacja</strong> — imipramina (CYP2C19) traci grupę metylową z azotu.</li>
+    <li><strong>O-demetylacja</strong> — kodeina → morfina.</li>
+    <li><strong>Deaminacja</strong> — amfetamina → fenyloaceton.</li>
+    <li><strong>Dehalogenacja</strong> — halotan → kwas trifluorooctowy.</li>
+    <li><strong>Deacetylacja</strong> — fenacetyna → fenetydyna.</li>
+    <li><strong>Dehydrochlorinacja</strong> — DDT → DDE oraz DDT → DDD → DDA; enzym: dehydrochlorinaza DDT.</li>
+  </ul>
+
+  <h3>Enzymy niemikrosomalne I fazy</h3>
+  <ul>
+    <li><strong>Oksydaza aldehydowa</strong> (hydrolaza molibdenowa) — famcyklowir (prolek przeciwwirusowy) → pencyklowir.</li>
+    <li><strong>Oksydaza ksantynowa</strong> — utlenianie puryn: hipoksantyna → ksantyna → kwas moczowy. Allopurynol → alloksantyna (dlatego allopurynol obniża stężenie kwasu moczowego w dnie moczanowej).</li>
+    <li><strong>Aminooksydazy — MAO-A i MAO-B</strong> — rozkładają serotoninę (5-HT), noradrenalinę i dopaminę. MAO znajdziemy w mitochondriach.</li>
+  </ul>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> na slajdzie z reakcjami utleniania dopisek „to I faza i te slajdy pominęła” — szczegółowe schematy reakcji I fazy zostały na wykładzie przeleciane szybko, ale są w materiałach i warto znać przynajmniej nazwy reakcji z przykładami.</p>
+  </div>
+</section>
+
+<section id="cytochrom-p450">
+  <h2>Cytochrom P450 — główny enzym fazy I</h2>
+  <p><dfn>Cytochrom P450 (CYP450)</dfn> to rodzina hemoprotein (w centrum ma żelazo Fe<sup>3+</sup> w pierścieniu hemowym) z miejscem wiązania substratu. Do układu mikrosomalnego należą też monooksygenaza flawiny (FMO), monoaminooksydaza (MAO) i hydrolazy.</p>
+
+  <p>Reakcja podstawowa: <strong>RH + O<sub>2</sub> + NADPH + H<sup>+</sup> → ROH + H<sub>2</sub>O + NADP<sup>+</sup></strong>. Jeden atom tlenu idzie do substratu, drugi do wody — stąd nazwa monooksygenaza.</p>
+
+  <ul>
+    <li>Związany z błoną retikulum endoplazmatycznego oraz błoną mitochondrium.</li>
+    <li>Zidentyfikowano 58 genów kodujących izoformy — 18 rodzin i 43 podrodziny.</li>
+    <li>Katalizuje utlenianie, hydroksylację, deaminację i dealkilację.</li>
+    <li>Ma <mark>niską specyficzność substratową</mark> — jedna izoforma obsługuje wiele różnych związków.</li>
+    <li>Bierze udział w metabolizmie ksenobiotyków i endobiotyków oraz w syntezie endobiotyków (kwasy tłuszczowe, cholesterol, steroidy).</li>
+    <li>FMO — duże zróżnicowanie gatunkowe: wysoka aktywność u ludzi i świń, niewielka u gryzoni.</li>
+    <li><strong>Brak CYP450 w mięśniach szkieletowych i erytrocytach.</strong></li>
+  </ul>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> podkreślone zostały dokładnie te punkty — lokalizacja błonowa (ER + mitochondrium), niska specyficzność substratowa, zróżnicowanie gatunkowe FMO i brak CYP450 w mięśniach szkieletowych oraz erytrocytach.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> niska specyficzność substratowa to powód, dla którego w ogóle istnieją interakcje lekowe. Gdyby każdy enzym obsługiwał tylko jeden związek, leki nie wchodziłyby sobie w drogę. Tu jest odwrotnie — kilkanaście leków czeka w kolejce do tego samego CYP3A4.</p>
+  </div>
+
+  <h3>Udział izoform CYP450 w wątrobie ssaków</h3>
+  <table>
+    <thead><tr><th>Izoforma CYP450</th><th>Zawartość [%]</th><th>Udział w biotransformacji ksenobiotyków [%]</th></tr></thead>
+    <tbody>
+      <tr><td>1A2</td><td>13</td><td>6</td></tr>
+      <tr><td>2A6</td><td>4</td><td>2</td></tr>
+      <tr><td>2B6</td><td>&lt;1</td><td>–</td></tr>
+      <tr><td><strong>2C9</strong></td><td>18</td><td>10</td></tr>
+      <tr><td>2C19</td><td>–</td><td>4</td></tr>
+      <tr><td><strong>2D6</strong></td><td>2</td><td>30</td></tr>
+      <tr><td>2E1</td><td>7</td><td>5</td></tr>
+      <tr><td><strong>3A4</strong></td><td>30</td><td>40–50</td></tr>
+      <tr><td>Inne</td><td>26</td><td>3–13</td></tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> zaznaczone jako najważniejsze izoformy CYP1A2, CYP2C, CYP2E1 i CYP3A4, a w tabeli wyróżnione na czerwono 2C9, 2D6 i 3A4. Zwróć uwagę na <strong>CYP2D6</strong>: tylko 2% zawartości, a odpowiada za 30% biotransformacji — czyli mała ilość, ogromna rola. I na <strong>CYP3A4</strong>: 30% zawartości i 40–50% biotransformacji, najważniejszy enzym metabolizujący leki.</p>
+  </div>
+</section>
+
+<section id="faza-ii">
+  <h2>Faza II — reakcje sprzęgania</h2>
+  <p>Zasada ogólna: <mark>reakcje sprzęgania wymagają substratów zawierających heteroatom (O, N, S)</mark>. Sprzęganie <strong>nie zawsze</strong> prowadzi do utraty aktywności lub zmniejszenia toksyczności ksenobiotyku — wyjątki to aktywne metabolity: <strong>glukuronian-6-morfiny</strong> i <strong>N-acetyloprokainamid</strong>.</p>
+
+  <h3>Przegląd szlaków sprzęgania</h3>
+  <ul>
+    <li><strong>Sprzęganie z kwasem glukuronowym</strong> (przyłączenie kwasu anhydro-glukuronowego — m/z 176, lub hydroksy-O-glukuronowego — m/z 193), proces kompetycyjny; morfina → glukuronian-6-O-morfiny.</li>
+    <li><strong>Sprzęganie z resztami kwasu siarkowego</strong> (przyłączenie SO<sub>3</sub> — m/z 80, SO<sub>2</sub> — m/z 64, H<sub>2</sub>SO<sub>4</sub> — m/z 98).</li>
+    <li><strong>Sprzęganie z glutationem.</strong></li>
+    <li><strong>Sprzęganie z aminokwasami</strong> (glicyna, L-glutamina).</li>
+    <li><strong>Sprzęganie z glukozą</strong>, <strong>z kwasem glutaminowym</strong>, <strong>z tauryną</strong>.</li>
+    <li><strong>Acetylacja</strong> (przyłączenie CH<sub>2</sub>CO — m/z 43); fenacetyna → paracetamol.</li>
+    <li><strong>Metylacja</strong>; morfina → kodeina (metylomorfina).</li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> „proces kompetycyjny” przy glukuronidacji oznacza, że związki konkurują o ten sam enzym i ten sam zapas kwasu glukuronowego. Jeśli naraz podamy dwa substraty, jeden blokuje drugiemu drogę i stężenia rosną wyżej, niż się spodziewamy.</p>
+  </div>
+
+  <h3>Glukuronidacja</h3>
+  <p>Ksenobiotyk z grupą OH (albo SH) + UDP-glukuronian → przy udziale UDP-glukuronylotransferazy powstaje rozpuszczalna pochodna ksenobiotyku i uwalnia się UDP.</p>
+  <p><strong>Substraty sprzęgane z kwasem glukuronowym:</strong> WWA (wielopierścieniowe węglowodory aromatyczne), nitrozaminy, toksyny grzybów, aminy aromatyczne, estrogeny, T4 (tyroksyna), bilirubina.</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> nad schematem dopisek „ważne!!!!!”, a obok listy substratów: „pytanie o to, jakie substancje są sprzęgane z kwasem glukuronowym”. Tę listę trzeba umieć na pamięć.</p>
+  </div>
+
+  <h3>Przykład łączący obie fazy: metabolizm fenytoiny</h3>
+  <p>Fenytoina jest silnie lipofilna. Faza 1: hydroksylacja przez CYP P450 → metabolit słabo rozpuszczalny w wodzie i nieaktywny. Faza 2: sprzęganie przez UDP-glukuronozylotransferazę z kwasem glukuronowym (donor: UDP-glukuronid) → produkt bardzo dobrze rozpuszczalny w wodzie.</p>
+
+  <h3>Sprzęganie z kwasem siarkowym (siarczanowanie)</h3>
+  <p>Ksenobiotyk z grupą OH + <dfn>PAPS</dfn> (3′-fosfoadenozyno-5′-fosfosiarczan) → przy udziale sulfotransferazy (ST) powstają estry kwasu siarkowego. <strong>Donorem grupy siarczanowej w komórkach jest PAPS.</strong></p>
+  <p><strong>Substraty:</strong> neurotransmitery, hormony steroidowe, acetaminofen (paracetamol).</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> dopisek „zapamiętać PAPS i znać związki, które są substratami do sprzęgania z kwasem siarkowym”.</p>
+  </div>
+
+  <h3>Acetylacja (sprzęganie z kwasem octowym)</h3>
+  <p>Ksenobiotyk z grupą NH<sub>2</sub> + acetylo-CoA → przy udziale <strong>NAT (N-acetylotransferazy)</strong> powstaje pochodna acetylowana i CoA-SH.</p>
+  <p><strong>Proces istotny dla:</strong> amin alifatycznych, amin aromatycznych, sulfonamidów, hydrazydów.</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> dopisek „to samo co poprzednio” — czyli tę listę substratów też trzeba znać na egzamin, tak samo jak przy glukuronidacji i siarczanowaniu.</p>
+  </div>
+
+  <h3>Sprzęganie z aminokwasami</h3>
+  <ul>
+    <li>U ssaków przede wszystkim z <strong>glicyną, L-glutaminą, seryną, argininą, lizyną</strong>.</li>
+    <li>Aminokwasy sprzęgają <strong>kwasy karboksylowe</strong> (np. kwasy żółciowe).</li>
+    <li>Produkty sprzęgania są mało toksyczne.</li>
+    <li>Sprzęganie jest zależne od dostępnej w organizmie ilości aminokwasów.</li>
+    <li>Koniugaty są wydalane z moczem (niekiedy z żółcią).</li>
+    <li>Proces katalizowany przez N-acetylo-transferazę aminokwasów.</li>
+  </ul>
+  <p>Konkretne przykłady (z fotografii slajdu):</p>
+  <ul>
+    <li><strong>Glicyna</strong> — sprzęga kwas benzoesowy → kwas hipurowy; kwas salicylowy → kwas salicylurowy. Mechanizm: kwas benzoesowy → benzoilo-CoA → (+ glicyna) kwas hipurowy.</li>
+    <li><strong>Glutamina</strong> — sprzęga kwas fenylooctowy → kwas fenyloacetyloglutaminowy.</li>
+    <li><strong>Tauryna</strong> — sprzęga kwasy żółciowe.</li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> „zależne od dostępnej ilości aminokwasów” to ważna praktyczna uwaga. U osoby niedożywionej albo wyniszczonej ta droga się zapycha i trucizna musi iść inną, często gorszą drogą.</p>
+  </div>
+
+  <h3>Sprzęganie z glutationem (GSH)</h3>
+  <p>Glutation to tripeptyd: γ-glutamylo-cysteinylo-glicyna, z wolną grupą SH na cysteinie. Reakcja: GSH + ksenobiotyk (X) → przy udziale <strong>transferaz glutationowych (GST)</strong> → koniugat glutationowy (S-X).</p>
+  <p><strong>Związki chemiczne powodujące zanik glutationu w wątrobie: jodek metylu, chlorek benzylu, naftalen.</strong></p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> na slajdzie doklejona lista związków zużywających zapas glutationu — to tłumaczy, dlaczego po ekspozycji na nie organizm jest bezbronny wobec reaktywnych metabolitów (np. NAPQI z paracetamolu).</p>
+  </div>
+
+  <h3>Metylacja</h3>
+  <ul>
+    <li><mark>Metylacja nie zwiększa polarności metabolitu</mark> — produkty są bardziej lipofilne. To wyjątek od ogólnej zasady fazy II.</li>
+    <li>W większości produkty metylacji są nieaktywne.</li>
+    <li>Przy udziale metylotransferaz: katecholo-O-metylotransferaza (<dfn>COMT</dfn>), fenolo-O-metylotransferaza, S-metylotransferaza.</li>
+    <li>COMT obecna szczególnie w wątrobie i nerkach, odpowiedzialna za inaktywację <strong>dopaminy i noradrenaliny (norepinefryny)</strong> — przerabia grupę OH katecholu na OCH<sub>3</sub>, dając produkt nieaktywny.</li>
+    <li>Metylacja bierze też udział w metabolizmie witamin: przekształca kwas foliowy (witamina B9) i witaminę B12 do ich aktywnych biologicznie form.</li>
+  </ul>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> podkreślone, że metylacja <strong>nie zwiększa</strong> polarności i daje produkty bardziej lipofilne, oraz że produkty są w większości nieaktywne. To typowe pytanie „na haczyk”.</p>
+  </div>
+
+  <h3>Sprzęganie THC — przykład całej ścieżki</h3>
+  <p>Δ<sup>1</sup>-THC → 7-hydroksy-Δ<sup>1</sup>-THC → kwas Δ<sup>1</sup>-THC-7-owy → koniugat glukuronidowy (przy grupie COOH lub fenolowej OH). Reakcja katalizowana przez glukuronylotransferazy.</p>
+</section>
+
+<section id="enzymy-ii-fazy">
+  <h2>Enzymy II fazy — co trzeba o nich wiedzieć</h2>
+  <p>Wspólna cecha: <strong>wszystkie mają formy polimorficzne</strong>, czyli u różnych ludzi (i gatunków) działają z różną wydajnością. Stąd biorą się „szybcy” i „wolni” metabolizerzy.</p>
+  <table>
+    <thead><tr><th>Enzym</th><th>Co robi</th><th>Szczegóły ze slajdu</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><strong>UDP-glukuronylotransferaza (UGT)</strong></td>
+        <td>sprzęganie z kwasem glukuronowym</td>
+        <td>formy polimorficzne A, B, C, D o różnej specyfice substratowej; katalizuje sprzęganie z bilirubiną; glukuronidy wydalane z moczem lub transportem aktywnym z żółcią</td>
+      </tr>
+      <tr>
+        <td><strong>Transferaza glutationowa (GST)</strong></td>
+        <td>sprzęganie z glutationem</td>
+        <td>katalizuje wiązanie NAPQI z GSH; kilka form polimorficznych</td>
+      </tr>
+      <tr>
+        <td><strong>Sulfotransferaza (SULT)</strong></td>
+        <td>sprzęganie z resztami kwasu siarkowego</td>
+        <td>formy polimorficzne</td>
+      </tr>
+      <tr>
+        <td><strong>N-acetylotransferaza (NAT)</strong></td>
+        <td>acetylacja</td>
+        <td>formy polimorficzne; biotransformacja amin aromatycznych i związków z grupami hydrazynowymi</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> UGT sprzęga bilirubinę — dlatego noworodki, u których ten enzym jeszcze nie dojrzał, mają żółtaczkę. Ta sama luka tłumaczy, dlaczego u kotów (słaba UGT) paracetamol jest śmiertelnie groźny.</p>
+  </div>
+</section>
+
+<section id="paracetamol">
+  <h2>Metabolizm paracetamolu — modelowy przykład</h2>
+  <p>Paracetamol metabolizuje się trzema drogami równocześnie:</p>
+  <ol>
+    <li><strong>Glukuronidacja</strong> — główna droga, powstaje glukuronid paracetamolu (GlcA), nietoksyczny.</li>
+    <li><strong>Siarczanowanie (sulfation)</strong> — powstaje siarczan paracetamolu, też nietoksyczny.</li>
+    <li><strong>Utlenianie przez <mark>CYP2E1</mark></strong> (N-hydroksylacja i przegrupowanie) → <strong>NAPQI</strong> (N-acetylo-p-benzochinonoimina).</li>
+  </ol>
+  <p>NAPQI ma dwa dalsze losy:</p>
+  <ul>
+    <li><strong>Z glutationem (GSH)</strong> — przez transferazę glutationową powstaje nietoksyczny koniugat, dalej <strong>kwas merkapturowy — nietoksyczny metabolit wydalany z moczem</strong>.</li>
+    <li><strong>Bez glutationu</strong> — NAPQI wchodzi w toksyczne reakcje z białkami i kwasami nukleinowymi → <strong>martwica komórek wątroby</strong>.</li>
+  </ul>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> dopisek przy tym slajdzie: „to będzie!!!! daje schematy i wycina część i trzeba uzupełnić, podpisać”. Czyli na egzaminie dostajemy ten schemat z brakującymi elementami i mamy je uzupełnić i podpisać. Trzeba umieć nazwać wszystkie trzy drogi, enzym CYP2E1, NAPQI, rolę GSH i kwas merkapturowy.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> przy normalnej dawce drogi 1 i 2 przerabiają prawie wszystko, a odrobina NAPQI jest natychmiast neutralizowana glutationem. Przy przedawkowaniu (albo gdy glutationu brakuje — głód, alkoholizm, naftalen, jodek metylu) drogi 1 i 2 się wysycają, cała nadwyżka idzie przez CYP2E1, glutation się kończy i NAPQI zaczyna niszczyć wątrobę. Dlatego odtrutką jest N-acetylocysteina — dostarcza materiału na nowy glutation.</p>
+  </div>
+</section>
+
+<section id="indukcja-inhibicja">
+  <h2>Indukcja i inhibicja CYP450 — źródło interakcji</h2>
+  <h3>Indukcja</h3>
+  <ul>
+    <li>Ksenobiotyki mogą nasilać swój własny metabolizm (<strong>autoindukcja</strong>) oraz metabolizm innych substancji przyjmowanych w tym samym czasie.</li>
+    <li>Mechanizm: indukują transkrypcję mRNA CYP450, zwiększając syntezę enzymów.</li>
+    <li><strong>Leki indukujące:</strong> fenobarbital i inne barbiturany, glutetimid, fenylbutazon, meprobamat, etanol, fenytoina, ryfampicyna, gryzeofulwina, karbamazepina.</li>
+    <li><strong>Inne induktory:</strong> rozpuszczalniki organiczne; policykliczne węglowodory aromatyczne (dym fabryczny, papierosowy, grillowane mięso); herbicydy i pestycydy; warzywa kapustne; dziurawiec (hyperycyna, pseudohyperycyna).</li>
+    <li><strong>Alkoholizm — indukcja CYP2E1.</strong></li>
+    <li><strong>Niebezpieczeństwo terapeutyczne:</strong> leki przeciwzakrzepowe i przeciwpadaczkowe. Karbamazepina i fenytoina wykazują autoindukcję.</li>
+    <li><strong>Środowiskowe induktory P450:</strong> insektycyd DDT (wydłuża czas snu), polichlorowane bifenyle PCB, dioksyna TCDD (powstaje podczas spalania chlorowcopochodnych organicznych).</li>
+  </ul>
+
+  <h3>Inhibicja</h3>
+  <ul>
+    <li><strong>Odwracalna</strong> — substraty P-450 wolno ulegające metabolizmowi, np. pochodna walerianianu, α-naftoflawon.</li>
+    <li><strong>Nieodwracalna</strong> — np. CCl<sub>4</sub> tworzy grupy nadtlenkowe w lipidach, co niszczy ciągłość błony komórkowej i prowadzi do późniejszej utraty P-450.</li>
+  </ul>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> padło pytanie „co bardziej niebezpieczne — indukcja czy inhibicja enzymatyczna?” z odpowiedzią: <strong>inhibicja</strong>. Uzasadnienie z dopisku: „indukcja wymaga czasu, inhibicję można zrobić od razu (wysycamy miejsca itp.), dlatego jest bardzo niebezpieczna !!!!!!”.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> indukcja to budowa nowej fabryki enzymów — trwa dni albo tygodnie, bo trzeba zsyntetyzować białko. Inhibicja to zablokowanie bramy istniejącej fabryki — działa od pierwszej tabletki. Dlatego przy inhibitorze stężenie drugiego leku skacze natychmiast.</p>
+  </div>
+
+  <h3>Przykład 1: alprazolam + ketokonazol</h3>
+  <p>Wykres ze slajdu: stężenie alprazolamu w osoczu po podaniu samego leku (control) spada w 48 h do ok. 1 ng/ml. Z ketokonazolem krzywa jest dużo wyżej i opada znacznie wolniej.</p>
+  <p><strong>Ketokonazol jest inhibitorem</strong> (bo musi zabić grzyba — blokuje grzybiczy cytochrom, a „przy okazji” ludzki).</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> czerwony dopisek przy wykresie: „jeśli alprazolam + ketokonazol, to wtedy 2× więcej alprazolamu i to jest niebezpieczne!”. Obok wykrzyknik i druga uwaga: „patrzeć, czy pacjent bierze jakieś inne leki, jak przepisujemy inhibitory enzymatyczne”.</p>
+  </div>
+
+  <h3>Przykład 2: lowastatyna + sok grejpfrutowy</h3>
+  <p>Wykresy ze slajdu: lowastatyna i kwas lowastatynowy popite sokiem grejpfrutowym osiągają kilkukrotnie wyższe stężenia niż popite wodą (ok. 70 vs ok. 7 ng/ml dla lowastatyny).</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> czerwone dopiski: „leki: statyny na obniżenie cholesterolu”, „przykład modelowy”, „ABSOLUTNIE NIE popijamy sokiem, bo wysycenie enzymu substratem”. Sok grejpfrutowy zajmuje enzym (CYP3A4) sobą, więc dla statyny nie ma już wolnych miejsc i jej stężenie rośnie — a to grozi rabdomiolizą.</p>
+  </div>
+</section>
+
+<section id="roznice-miedzygatunkowe">
+  <h2>Różnice międzygatunkowe — ważne w weterynarii</h2>
+  <table>
+    <thead><tr><th>Gatunek</th><th>Na czym polega różnica</th><th>Konsekwencja</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Psy</strong></td><td>niedobór NAT</td><td>nie mogą acetylować amin aromatycznych</td></tr>
+      <tr><td><strong>Świnie</strong></td><td>brak sulfotransferaz, za to bardzo skuteczne sprzęganie z kwasem glukuronowym</td><td>droga siarczanowa praktycznie nie działa, wszystko idzie przez glukuronidację</td></tr>
+      <tr><td><strong>Koty</strong></td><td>niewielka aktywność UGT</td><td>brak możliwości sprzęgania fenoli z kwasem glukuronowym → <mark>większa wrażliwość kotów na aspirynę i acetaminofen (paracetamol)</mark></td></tr>
+      <tr><td><strong>Szczury</strong></td><td>bardzo szybcy metabolizerzy, dominująca rodzina CYP2C</td><td>wyniki badań na szczurach trudno przenosić wprost na człowieka</td></tr>
+      <tr><td><strong>Małpy Cynomolgus</strong></td><td>niewielka aktywność CYP1A2</td><td>inny profil metabolitów niż u człowieka</td></tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> podkreślone kolejno: „psy: niedobór NAT”, „świnie: brak sulfotransferaz”, „koty: niewielka aktywność UGT”, „szczury: CYP2C”, „małpy Cynomolgus: niewielka aktywność CYP1A2”. Cała ta tabelka jest materiałem egzaminacyjnym.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> to jest powód, dla którego kotu nie wolno podać paracetamolu „bo mnie pomaga”. Kot nie ma czym go unieszkodliwić, więc całość idzie drogą toksyczną.</p>
+  </div>
+</section>
+
+<section id="badania-in-vitro">
+  <h2>Badanie metabolizmu in vitro — na czym się to robi</h2>
+  <table>
+    <thead><tr><th>Model</th><th>Co zawiera</th><th>Zalety i wady</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><strong>Izolowane hepatocyty</strong></td>
+        <td>cały zestaw enzymów wątrobowych</td>
+        <td>„złoty standard”; stosunkowo łatwe do przygotowania w dużej ilości, można długo przechowywać z zachowaną aktywnością enzymatyczną</td>
+      </tr>
+      <tr>
+        <td><strong>Mikrosomy wątroby</strong></td>
+        <td>enzymy związane z błoną retikulum endoplazmatycznego: oksydoreduktazy, monooksygenazy CYP450, monooksygenaza flawiny, hydrolazy, esterazy, amidazy, cyklooksygenazy</td>
+        <td>stosowane do przewidywania klirensu metabolicznego, badań inhibicji i indukcji enzymatycznej, porównań międzyosobniczych, fenotypowania. <strong>Nie ma w nich enzymów II fazy</strong>, co może powodować inhibicję enzymatyczną przez gromadzenie produktów I fazy i prowadzić do przeszacowania wyników</td>
+      </tr>
+      <tr>
+        <td><strong>Frakcja S9 wątroby</strong></td>
+        <td>enzymy cytozolu, w tym enzymy II fazy: UDP-glukuronylotransferaza, sulfotransferazy, transferaza glutationowa, aminotransferazy, metylotransferazy, acetylazy</td>
+        <td>uzupełnia to, czego brakuje mikrosomom</td>
+      </tr>
+      <tr>
+        <td><strong>Rekombinowane / rozpuszczone systemy enzymatyczne</strong></td>
+        <td>pojedyncze funkcjonalne systemy enzymatyczne</td>
+        <td>pozwalają na mechanistyczne badania wybranych dróg metabolizmu; bardziej ograniczone niż inne systemy</td>
+      </tr>
+      <tr>
+        <td><strong>Skrawki wątroby</strong></td>
+        <td>cały zestaw enzymów, podobnie jak hepatocyty</td>
+        <td>trudniejsze w przygotowaniu, rzadko używane</td>
+      </tr>
+      <tr>
+        <td><strong>Mitochondria</strong></td>
+        <td>enzymy MAO oraz enzymy sprzęgające z aminokwasami</td>
+        <td>model wąski, do konkretnych pytań</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> nad slajdem z frakcją S9 dopisek „to ważne !!!!!”, a w tekście zakreślone i połączone strzałką: enzymy II fazy — <strong>UDP-glukuronylotransferaza, sulfotransferazy, transferaza glutationowa</strong>. Osobno na czerwono podkreślone, że <strong>w mikrosomach nie ma enzymów II fazy</strong>.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> zapamiętaj to jako parę: <strong>mikrosomy = faza I</strong> (bo to błony ER, gdzie siedzi CYP450), <strong>S9/cytozol = faza II</strong> (bo transferazy pływają w cytoplazmie). Hepatocyt ma jedno i drugie, więc jest najbliżej prawdy.</p>
+  </div>
+</section>
+
+<section class="quiz" id="sprawdz-sie">
+  <h2>🧠 Sprawdź się</h2>
+  <details>
+    <summary>Co bardziej niebezpieczne — indukcja czy inhibicja enzymatyczna i dlaczego?</summary>
+    <p>Inhibicja. Indukcja wymaga czasu (trzeba zsyntetyzować nowe białko enzymatyczne), a inhibicję uzyskuje się od razu — wysycamy miejsca aktywne enzymu i stężenie drugiego leku natychmiast rośnie. To było wyraźnie akcentowane na wykładzie.</p>
+  </details>
+  <details>
+    <summary>Narysuj / opisz trzy drogi metabolizmu paracetamolu i wskaż, która jest toksyczna.</summary>
+    <p>1) Glukuronidacja → glukuronid paracetamolu (nietoksyczny). 2) Siarczanowanie → siarczan paracetamolu (nietoksyczny). 3) Utlenianie przez CYP2E1 (N-hydroksylacja i przegrupowanie) → NAPQI. NAPQI sprzęgnięty z glutationem daje nietoksyczny kwas merkapturowy wydalany z moczem; przy niedoborze glutationu reaguje z białkami i kwasami nukleinowymi, powodując martwicę komórek wątroby. To ten schemat zapowiedziano na egzamin z lukami do uzupełnienia.</p>
+  </details>
+  <details>
+    <summary>Jakie substancje są sprzęgane z kwasem glukuronowym?</summary>
+    <p>WWA (wielopierścieniowe węglowodory aromatyczne), nitrozaminy, toksyny grzybów, aminy aromatyczne, estrogeny, T4 (tyroksyna), bilirubina. Pytanie zapowiedziane wprost na wykładzie.</p>
+  </details>
+  <details>
+    <summary>Co to jest PAPS i jakie związki są substratami sprzęgania z kwasem siarkowym?</summary>
+    <p>PAPS to 3′-fosfoadenozyno-5′-fosfosiarczan — donor grupy siarczanowej w komórkach. Substraty: neurotransmitery, hormony steroidowe, acetaminofen (paracetamol). Enzym: sulfotransferaza (ST / SULT).</p>
+  </details>
+  <details>
+    <summary>Dla jakich związków istotna jest acetylacja i jaki enzym ją katalizuje?</summary>
+    <p>Dla amin alifatycznych, amin aromatycznych, sulfonamidów i hydrazydów. Enzym: N-acetylotransferaza (NAT), donor grupy: acetylo-CoA. NAT ma formy polimorficzne, a psy mają jej niedobór.</p>
+  </details>
+  <details>
+    <summary>Czym różni się metylacja od pozostałych reakcji II fazy?</summary>
+    <p>Metylacja <strong>nie zwiększa</strong> polarności metabolitu — produkty są bardziej lipofilne, a nie bardziej wodorozpuszczalne. W większości są jednak nieaktywne. Katalizują ją metylotransferazy: COMT, fenolo-O-metylotransferaza, S-metylotransferaza. COMT (wątroba, nerki) inaktywuje dopaminę i noradrenalinę.</p>
+  </details>
+  <details>
+    <summary>Dlaczego koty są szczególnie wrażliwe na paracetamol i aspirynę?</summary>
+    <p>Bo mają niewielką aktywność UGT (UDP-glukuronylotransferazy) i nie potrafią sprzęgać fenoli z kwasem glukuronowym. Główna droga detoksykacji jest u nich zablokowana, więc więcej związku idzie drogą toksyczną.</p>
+  </details>
+  <details>
+    <summary>Która izoforma CYP450 ma największy udział w biotransformacji ksenobiotyków, a która jest „najwydajniejsza” w stosunku do swojej zawartości?</summary>
+    <p>Największy udział: CYP3A4 — 30% zawartości i 40–50% biotransformacji. „Najwydajniejsza”: CYP2D6 — tylko 2% zawartości, a 30% biotransformacji.</p>
+  </details>
+  <details>
+    <summary>Czym różnią się mikrosomy wątroby od frakcji S9 i dlaczego to ma znaczenie?</summary>
+    <p>Mikrosomy zawierają enzymy błon retikulum endoplazmatycznego (CYP450, FMO, hydrolazy, esterazy, amidazy, cyklooksygenazy), ale <strong>nie mają enzymów II fazy</strong>. Frakcja S9 zawiera enzymy cytozolu, w tym enzymy II fazy (UGT, sulfotransferazy, transferaza glutationowa, aminotransferazy, metylotransferazy, acetylazy). W mikrosomach produkty I fazy mogą się gromadzić, hamować enzym i prowadzić do przeszacowania wyników.</p>
+  </details>
+  <details>
+    <summary>Dlaczego tylko wolna frakcja ksenobiotyku podlega metabolizmowi i działaniu?</summary>
+    <p>Bo tylko cząsteczka niezwiązana z białkami osocza ma możliwość penetrowania — przechodzi przez błony do tkanek, do biofazy i do receptora oraz dociera do enzymów metabolizujących. Frakcja związana z białkami jest chwilowo „zaparkowana” w osoczu.</p>
+  </details>
+  <details>
+    <summary>Wymień cztery możliwe losy ksenobiotyku po metabolizmie, z przykładami.</summary>
+    <p>1) Metabolit aktywny podobny do macierzystego: digitoksyna → digoksyna. 2) Metabolit toksyczny: lidokaina → MEGX → GX. 3) Metabolit toksyczny w specyficznych warunkach: paracetamol → NAPQI przy niedoborze glutationu. 4) Aktywna forma z proleku: prednizolon → prednizon.</p>
+  </details>
+  <details>
+    <summary>Co to jest efekt pierwszego przejścia i jakim wzorem opisuje się dostępność biologiczną?</summary>
+    <p>To metabolizm presystemowy: lek wchłonięty z jelita trafia żyłą wrotną do wątroby i zostaje częściowo zmetabolizowany, zanim dotrze do krążenia ogólnego. F = 1 − E<sub>H</sub>, gdzie E<sub>H</sub> = (f<sub>ub</sub> · Cl<sub>int</sub>) / (Q<sub>H</sub> + f<sub>ub</sub> · Cl<sub>int</sub>), a Cl<sub>H</sub> = Q<sub>H</sub> · E<sub>H</sub>.</p>
+  </details>
+</section>
+
+<nav class="pager"><a class="prev" href="wyklad-2.html"><small>← Wykład 2</small>Losy ksenobiotyków w organizmie</a><a class="next" href="wyklad-4.html"><small>Wykład 4 →</small>Mechanizmy działania toksycznego</a></nav>
+</article>
+</div>
+<footer>Notatki do nauki opracowane na podstawie slajdów i notatek z wykładów. To nie zastępuje materiałów prowadzących.</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wykład 7: Toksykologia środowiska — Toksykologia po ludzku</title>
+<meta name="description" content="Wykład o tym, co zanieczyszcza powietrze, wodę i glebę — od pyłów zawieszonych i smogu, przez związki zaburzające gospodarkę hormonalną, po trwałe zanieczyszczenia organiczne (PCB, dioksyny, DDT). Pokazuje, jak te substancje wędrują przez środowisko i łańcuch pokarmowy aż do człowieka i zwierząt.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧪</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+<a class="brand" href="index.html">🧪 Toksykologia <span>po ludzku</span></a><div class="spacer"></div>
+<button class="btn" id="review" aria-pressed="false" title="Pokaż tylko rzeczy podkreślane na wykładzie">⭐ Tryb powtórki</button><button class="btn" id="theme" title="Jasny / ciemny motyw">◐<span class="hide-sm"> Motyw</span></button>
+</div><div class="progress"></div></header>
+<div class="layout">
+<nav class="toc" aria-label="Spis treści"><h4>Wykład 7</h4><ol>
+<li><a class="special" href="#w-30-sekund">W 30 sekund</a></li>
+<li><a class="special" href="#najwazniejsze">⭐ Najważniejsze</a></li>
+<li><a href="#zrodla-trucizn-srodowiskowych">Skąd biorą się trucizny w środowisku</a></li>
+<li><a href="#zanieczyszczenie-powietrza">Zanieczyszczenie powietrza — skład, rodzaje i pyły</a></li>
+<li><a href="#normy-i-wskazniki">Normy jakości powietrza i wskaźniki</a></li>
+<li><a href="#smog-i-mechanizmy">Smog i mechanizmy toksyczności</a></li>
+<li><a href="#zanieczyszczenia-wody">Zanieczyszczenia wody</a></li>
+<li><a href="#edc-zaburzacze-hormonalne">EDC — związki zaburzające gospodarkę hormonalną</a></li>
+<li><a href="#zwiazki-powierzchniowo-czynne">Surfaktanty i chlorowcowane węglowodory w wodzie</a></li>
+<li><a href="#tzo-trwale-zanieczyszczenia-organiczne">TZO — trwałe zanieczyszczenia organiczne</a></li>
+<li><a href="#pcb">PCB, DDT i zjawisko bioaktywacji</a></li>
+<li><a href="#dioksyny-i-furany">Dioksyny i furany</a></li>
+<li><a href="#zwiazki-azotu">Związki azotu</a></li>
+<li><a href="#pozary-skladowisk-i-oleje">Pożary składowisk, oleje odpadowe i wody z lotnisk</a></li>
+<li><a class="special" href="#sprawdz-sie">🧠 Sprawdź się</a></li>
+</ol></nav>
+<article>
+<div class="lecture-head"><div class="kicker">Wykład 7</div><h1>Toksykologia środowiska</h1><div class="who">Prof. dr hab. Maria Walczak</div></div>
+<section class="tldr" id="w-30-sekund">
+  <h2>W 30 sekund</h2>
+  <ul>
+    <li>Trucizny środowiskowe mają źródła <strong>naturalne</strong> (wulkany, pożary, wietrzenie skał) i <strong>antropogeniczne</strong> (przemysł, motoryzacja, składowiska, cementownie).</li>
+    <li>Zanieczyszczenia powietrza dzielimy na <strong>pierwotne</strong> (emitowane wprost, np. SO<sub>2</sub>, CO) i <strong>wtórne</strong> (powstają dopiero w atmosferze, np. O<sub>3</sub>, PAN).</li>
+    <li>Pyły zawieszone dzielimy według średnicy: TSP, PM<sub>10</sub>, PM<sub>2,5–10</sub>, PM<sub>2,5</sub>, PM<sub>1</sub> — im mniejsza cząstka, tym głębiej wnika do płuc.</li>
+    <li>Smog londyński to SO<sub>2</sub> i kwaśna mgła (pH &lt; 5); smog typu Los Angeles to smog fotochemiczny (NO, O<sub>3</sub>, HCHO, akroleina, PAN).</li>
+    <li>W wodzie najważniejsze są związki zaburzające gospodarkę hormonalną (EDC): ftalany, bisfenol A, PFOA, hormony steroidowe. Ich działanie u zwierząt jajorodnych wykrywa się przez witellogeninę (VTG).</li>
+    <li>Trwałe zanieczyszczenia organiczne (TZO: PCB, dioksyny, furany, DDT, „brudna dwunastka”) długo utrzymują się w środowisku, kumulują się w tłuszczu i wędrują łańcuchem pokarmowym do człowieka.</li>
+    <li>Wrażliwość na TCDD (najgroźniejszą dioksynę) skrajnie zależy od gatunku — różnica między kawią domową a chomikiem to kilka rzędów wielkości.</li>
+  </ul>
+</section>
+
+<section class="must" id="najwazniejsze">
+  <h2>⭐ Najważniejsze — podkreślane na wykładzie</h2>
+  <ol>
+    <li><strong>Frakcje pyłów zawieszonych.</strong> TSP (pył całkowity), PM<sub>10</sub> (nosi benzo(a)piren, metale ciężkie, dioksyny, furany), PM<sub>2,5–10</sub> (pyłki, aerozole morskie, erozja), PM<sub>2,5</sub> (spalanie paliw), PM<sub>1</sub> (submikronowy). Cała ta lista była podkreślana na czerwono.</li>
+    <li><strong>Pierwotne a wtórne zanieczyszczenia powietrza.</strong> Pierwotne idą prosto z komina czy kotłowni (SO<sub>2</sub>, CO, CH<sub>4</sub>, NH<sub>3</sub>, H<sub>2</sub>S, LZO). Wtórne powstają z nich dopiero w powietrzu, w reakcjach chemicznych (O<sub>3</sub>, PAN, H<sub>2</sub>O<sub>2</sub>).</li>
+    <li><strong>Dwa typy smogu i progi drażniące.</strong> Londyński: SO<sub>2</sub>, CO, CO<sub>2</sub>, fosgen, pH &lt; 5. Los Angeles: NO, O<sub>3</sub>, HCHO, akroleina, PAN. Do tego progi objawów: SO<sub>2</sub> 0,5 mg/m<sup>3</sup> — podrażnienie dróg oddechowych, O<sub>3</sub> 0,2–0,3 mg/m<sup>3</sup> — podrażnienie śluzówki oczu, CO 125 mg/m<sup>3</sup> — zmęczenie i senność.</li>
+    <li><strong>Fosgen działa błyskawicznie.</strong> Jego czas półtrwania to zaledwie t<sub>0,5</sub> = 0,026 s, a skutki narastają wraz ze stężeniem — od ucisku w klatce piersiowej aż po obrzęk płuc. Poświęcono mu osobne slajdy.</li>
+    <li><strong>Woda w liczbach i antropopresja.</strong> Woda rzeczna: CaHCO<sub>3</sub>, pH &lt; 7; woda morska: NaCl, pH &gt; 8; ok. 1,5 mld km<sup>3</sup> wody, 95% to oceany, woda pitna poniżej 3%. Antropopresja to negatywny wpływ człowieka na środowisko: mniej lasów i organizmów wodnych, mniejsza różnorodność gatunkowa, intensyfikacja i chemizacja rolnictwa, więcej nawozów i pestycydów.</li>
+    <li><strong>EDC — cztery mechanizmy i konkretne związki.</strong> Naśladują hormony (agoniści), zakłócają ich aktywność (antagoniści), zaburzają syntezę hormonów, przyspieszają ich metabolizm i eliminację. Do zapamiętania: bisfenol A, DEHP i jego metabolit MEHP, PFOA oraz ftalany DnOP, DiDP, DiNP (szybko metabolizowane, t<sub>0,5</sub> = 3–18 godzin).</li>
+    <li><strong>Witellogenina (VTG).</strong> Białko prekursorowe żółtka jaja — jej pojawienie się u samców to klasyczny biomarker narażenia na związki estrogenopodobne.</li>
+    <li><strong>Surfaktanty i trihalometany w wodzie.</strong> Surfaktanty mają budowę asymetryczną (część hydrofobowa i hydrofilowa), zbierają się na powierzchni wody, obniżają napięcie powierzchniowe, tworzą piany, <mark>ograniczają dyfuzję tlenu atmosferycznego</mark> i stabilizują emulsje olejowe. Trihalometany (chloroform, bromodichlorometan, dibromochlorometan, bromoform) oraz trichloroetylen powstają przy chlorowaniu wody, bo chlor reaguje z naturalnymi kwasami humusowymi i fulwowymi.</li>
+    <li><strong>Lista TZO.</strong> MAH, WWA, PCB, PCT, dioksyny i furany. Do „brudnej dwunastki” dodano tributylocynę.</li>
+    <li><strong>PCB: źródła i los w ogniu.</strong> Narażenie z żywności (ryby, tłuszcz, mięso, mleko), powietrza, wody i gleby. Przy niekontrolowanym spalaniu poniżej 1200 °C PCB przekształcają się w dioksyny — dlatego palenie elektrośmieci jest tak groźne.</li>
+    <li><strong>Skutki narażenia na PCB.</strong> Potencjalnie rakotwórcze, osłabiają odporność, zaburzają rozwój psychomotoryczny, uszkadzają wątrobę, nerki i śledzionę, zaburzają tarczycę, przenikają przez łożysko i do mleka, powodują bezpłodność i trądzik chlorowy. U ptaków opisano zespół GLEMEDS.</li>
+    <li><strong>DDT i bioaktywacja.</strong> DDT (Azotox, Ditox, Tritox) rozkłada się do DDE i DDD — metabolity też są toksyczne, a DDE jest znacznie lepiej rozpuszczalne od DDT. Analogicznie rtęć ulega metylacji.</li>
+    <li><strong>Dioksyny: dieta i różnice międzygatunkowe.</strong> Główne źródła to wołowina, nabiał i mleko (tłuszcz), woda pitna praktycznie nie ma znaczenia. LD<sub>50</sub> dla TCDD waha się od 0,6 µg/kg u kawii domowej do 3000 µg/kg u chomika.</li>
+    <li><strong>Związki azotu.</strong> Azotany(III) są toksyczne. Szlak: NO<sub>3</sub><sup>−</sup> → (redukcja) NO<sub>2</sub><sup>−</sup> → (hydroliza) NH<sub>3</sub>, a azotyny utleniają hemoglobinę do methemoglobiny (MetHb).</li>
+    <li><strong>Pożary składowisk, oleje i lotniska.</strong> Pożar wysypiska uwalnia naraz azotany, metale ciężkie, CO, NO<sub>x</sub>, SO<sub>x</sub>, LZO, BPA, DEHP, pyły, WWA, HCl i fosgen. W olejach odpadowych są WWA, rozpuszczalniki chlorowane i metale, a w wodach spływnych z lotnisk — glikole, benzotriazole i WWA.</li>
+  </ol>
+</section>
+
+<section id="zrodla-trucizn-srodowiskowych">
+  <h2>Skąd biorą się trucizny w środowisku</h2>
+  <p>Toksykologia środowiska zajmuje się tym, co trafia do powietrza, wody i gleby, a potem — przez oddychanie, picie i jedzenie — do organizmów. Punkt wyjścia jest prosty: nie wszystko, co trujące, pochodzi od człowieka.</p>
+
+  <h3>Źródła naturalne</h3>
+  <ul>
+    <li>erupcje wulkaniczne,</li>
+    <li>wietrzenie chemiczne skał,</li>
+    <li>pożary lasów i stepów,</li>
+    <li>wyładowania atmosferyczne,</li>
+    <li>pył kosmiczny,</li>
+    <li>procesy biologiczne (np. rozkład materii organicznej).</li>
+  </ul>
+
+  <h3>Źródła antropogeniczne (czyli nasze)</h3>
+  <ul>
+    <li>przemysł: energetyczny, transportowy, chemiczny, rafineryjny, metalurgiczny,</li>
+    <li>motoryzacja,</li>
+    <li>składowiska odpadów,</li>
+    <li>cementownie,</li>
+    <li>wydobycie i transport surowców,</li>
+    <li>chemiczna konwersja paliw.</li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> wulkan też „truje”, ale robi to rzadko i punktowo. Człowiek truje stale, wszędzie i w wielu miejscach naraz — i to jest różnica, która decyduje o skali problemu.</p>
+  </div>
+
+  <h3>Główne grupy trucizn środowiskowych</h3>
+  <p>To jest lista, którą warto umieć wymienić: polichlorowane bifenyle (PCB), polichlorowane trifenyle (PCT), dioksyny, furany, WWA (wielopierścieniowe węglowodory aromatyczne), pestycydy, metale ciężkie, tworzywa sztuczne, związki hormonopodobne oraz związki powierzchniowo czynne.</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> wszystkie pozycje tej listy zostały zaznaczone na slajdzie — to szkielet całego wykładu, bo kolejne slajdy omawiają po kolei właśnie te grupy.</p>
+  </div>
+</section>
+
+<section id="zanieczyszczenie-powietrza">
+  <h2>Zanieczyszczenie powietrza — skład, rodzaje i pyły</h2>
+  <p>Żeby mówić o zanieczyszczeniu, trzeba wiedzieć, co jest „normą”. Suche powietrze to w przybliżeniu: 78,08% azotu, 20,90% tlenu, ok. 1% argonu i 0,03% dwutlenku węgla. Wszystko poza tym to domieszki — i część z nich jest toksyczna.</p>
+
+  <h3>Główne zanieczyszczenia powietrza</h3>
+  <ul>
+    <li>pyły zawieszone,</li>
+    <li>tlenki węgla (CO, CO<sub>2</sub>),</li>
+    <li>tlenki siarki (SO<sub>2</sub>, SO<sub>3</sub>),</li>
+    <li>tlenki azotu (NO<sub>x</sub>),</li>
+    <li>fluor,</li>
+    <li>ozon,</li>
+    <li>radon,</li>
+    <li>amoniak,</li>
+    <li>węglowodory i ich pochodne chlorowe,</li>
+    <li>fenol.</li>
+  </ul>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> zarówno skład suchego powietrza (z wartościami procentowymi), jak i cała lista głównych zanieczyszczeń były zaznaczone kolorami — to materiał „do wymienienia z pamięci”.</p>
+  </div>
+
+  <h3>Pierwotne i wtórne — kluczowy podział</h3>
+  <table>
+    <thead>
+      <tr><th>Cecha</th><th>Zanieczyszczenia pierwotne</th><th>Zanieczyszczenia wtórne</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Skąd się biorą</td><td>emitowane bezpośrednio do atmosfery, np. procesy spalania w przydomowych kotłowniach</td><td>powstają w powietrzu w wyniku przemian chemicznych (często pod wpływem światła)</td></tr>
+      <tr><td>Przykłady</td><td>SO<sub>2</sub>, CO, CH<sub>4</sub>, NH<sub>3</sub>, H<sub>2</sub>S, VOC (LZO)</td><td>O<sub>3</sub>, PAN, H<sub>2</sub>O<sub>2</sub>, pył zawieszony, SO<sub>x</sub> i NO<sub>x</sub>, F, Rn, NH<sub>3</sub>, węglowodory i ich pochodne chlorowe, fenol</td></tr>
+    </tbody>
+  </table>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> pierwotne to „to, co wyleciało z komina”. Wtórne to „to, co z tego powstało po drodze, już w powietrzu”. Dlatego np. ozonu przy ziemi nikt nie emituje — on się robi sam ze spalin w słoneczny dzień.</p>
+  </div>
+
+  <p>Skrót <dfn>LZO</dfn> (lotne związki organiczne, ang. VOC) oznacza organiczne substancje, które łatwo parują — rozpuszczalniki, benzyna, farby. <dfn>PAN</dfn> to azotan nadtlenku acetylu, typowy produkt smogu fotochemicznego.</p>
+
+  <h3>Pyły zawieszone (PM)</h3>
+  <p>Pyły dzieli się według średnicy cząstek. To nie jest podział „dla porządku” — od średnicy zależy, jak głęboko pył wejdzie w układ oddechowy i czy przedostanie się do krwi.</p>
+
+  <table>
+    <thead>
+      <tr><th>Frakcja</th><th>Co to jest / co zawiera</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>TSP</td><td>całkowity pył zawieszony (total suspended particulates)</td></tr>
+      <tr><td>PM<sub>10</sub></td><td>nośnik benzo(a)pirenu, metali ciężkich, dioksyn i furanów</td></tr>
+      <tr><td>PM<sub>2,5–10</sub></td><td>pyłki roślinne, aerozole morskie, erozja terenów rolniczych, dróg i operacji górniczych</td></tr>
+      <tr><td>PM<sub>2,5</sub> (pył drobny)</td><td>spalanie paliw w elektrowniach, przemyśle i pojazdach</td></tr>
+      <tr><td>PM<sub>1</sub></td><td>pył submikronowy — najdrobniejszy</td></tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> cały ten slajd był podkreślony grubym czerwonym długopisem, z falką pod TSP i PM<sub>1</sub>. Podział na frakcje razem z przykładami źródeł to materiał egzaminacyjny.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> pył to taksówka. Sama cząstka pyłu jest problemem mechanicznym, ale najgorsze jest to, co na sobie wiezie — benzo(a)piren, metale, dioksyny. Im mniejsza taksówka, tym dalej wjedzie: PM<sub>10</sub> zatrzyma się w górnych drogach oddechowych, PM<sub>2,5</sub> dojedzie do pęcherzyków płucnych, PM<sub>1</sub> przeniknie do krwi.</p>
+  </div>
+</section>
+
+<section id="normy-i-wskazniki">
+  <h2>Normy jakości powietrza i wskaźniki</h2>
+  <p>Żeby zanieczyszczenia dało się kontrolować, trzeba mieć wartości odniesienia. Amerykańska agencja USEPA ustala normy <dfn>NAAQS</dfn> (National Ambient Air Quality Standards) — dla każdego związku podaje się stężenie i czas narażenia, bo coś, co jest dopuszczalne przez godzinę, nie jest dopuszczalne przez rok.</p>
+
+  <table>
+    <thead>
+      <tr><th>Związek</th><th>Stężenie [µg/m<sup>3</sup>]</th><th>Czas narażenia</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>SO<sub>2</sub></td><td>80 / 365</td><td>rok / 24 h</td></tr>
+      <tr><td>CO</td><td>10 / 40</td><td>8 h / 1 h</td></tr>
+      <tr><td>O<sub>3</sub></td><td>235 / 157</td><td>1 h / 8 h</td></tr>
+      <tr><td>NO<sub>2</sub></td><td>100</td><td>rok</td></tr>
+      <tr><td>PM10</td><td>50 / 150</td><td>rok / 24 h</td></tr>
+      <tr><td>PM2.5</td><td>15 / 65</td><td>rok / 24 h</td></tr>
+      <tr><td>Pb</td><td>1,5</td><td>3 miesiące</td></tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> tytuł slajdu z normami NAAQS i nazwa agencji USEPA były wyraźnie zaznaczone.</p>
+  </div>
+
+  <h3>Skala emisji — przykładowe wielkości</h3>
+  <p>Na slajdzie z mapą USA (hrabstwa niespełniające norm NAAQS) podano roczne emisje: CO — 112 tys. ton, NO<sub>x</sub> — 21,1 tys. ton, VOC — 16,5 tys. ton, SO<sub>2</sub> — 15,3 tys. ton, PM — 6,8 tys. ton. Osobny wykres pokazywał, ilu mieszkańców USA mieszka na terenach przekraczających normy: 137,2 mln dla co najmniej jednego zanieczyszczenia, w tym 123 mln z powodu ozonu i 38,2 mln z powodu PM<sub>2,5</sub>.</p>
+
+  <h3>AQI — wskaźnik jakości powietrza</h3>
+  <p><dfn>AQI</dfn> (air quality index) to skala 0–500, która przekłada stężenia pojedynczych zanieczyszczeń (PM<sub>10</sub>, PM<sub>2,5</sub>, NO<sub>2</sub>, O<sub>3</sub>, CO, SO<sub>2</sub>, NH<sub>3</sub>, Pb) na jedną liczbę i kolor: od „good” (0–50) przez „moderate” i „poor” aż do „severe” (401–500).</p>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> AQI to taki „termometr powietrza”. Dokładnie to samo widzisz w aplikacjach pogodowych, gdy wyświetlają kolorową kropkę zamiast listy stężeń.</p>
+  </div>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> tytuł slajdu o AQI był obwiedziony — warto znać samo pojęcie i to, że jest to indeks zbiorczy, nie pomiar jednej substancji.</p>
+  </div>
+
+  <h3>HAPs i NATA</h3>
+  <p><dfn>HAPs</dfn> (hazardous air pollutants) to niebezpieczne zanieczyszczenia powietrza — grupa związków o udowodnionym działaniu rakotwórczym lub innym poważnym działaniu toksycznym (benzen, formaldehyd, chloroform, fosgen, PCB, dioksyny/furany, chlorek metylenu, tetrachloroetylen, związki rtęci i inne). Dla każdego z nich podaje się stężenie tła i to, czy ma źródła naturalne. <dfn>NATA</dfn> (krajowa ocena toksyczności powietrza) i baza IRIS to narzędzia USEPA do szacowania ryzyka z tych związków.</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> zarówno hasło HAPs, jak i NATA (krajowa ocena toksyczności powietrza) były podkreślone. Osobny slajd pokazywał korelacje składników zanieczyszczenia powietrza z nowotworami płuc w Polsce — z dodatnią korelacją dla NO<sub>x</sub> i benzo(a)pirenu w PM<sub>10</sub>.</p>
+  </div>
+</section>
+
+<section id="smog-i-mechanizmy">
+  <h2>Smog i mechanizmy toksyczności</h2>
+
+  <h3>Dwa typy smogu</h3>
+  <table>
+    <thead>
+      <tr><th></th><th>Smog typu londyńskiego</th><th>Smog typu Los Angeles (fotochemiczny)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Skład</td><td>SO<sub>2</sub>, CO, CO<sub>2</sub>, fosgen</td><td>NO, O<sub>3</sub>, HCHO (formaldehyd), akroleina, PAN</td></tr>
+      <tr><td>Odczyn</td><td>kwaśny, pH &lt; 5</td><td>utleniający</td></tr>
+      <tr><td>Charakter</td><td>zimowy, związany ze spalaniem węgla</td><td>letni, słoneczny, związany ze spalinami samochodowymi</td></tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> oba składy były podkreślone falką — to klasyczne pytanie „który smog zawiera co”.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> londyński to „kwaśna, zimowa mgła z kominów”. Los Angeles to „spaliny przerobione przez słońce” — stąd nazwa fotochemiczny. Jeden dusi kwasem, drugi utlenia.</p>
+  </div>
+
+  <h3>Stężenia a objawy</h3>
+  <ul>
+    <li>SO<sub>2</sub> ok. 0,5 mg/m<sup>3</sup> — podrażnienie układu oddechowego,</li>
+    <li>O<sub>3</sub> 0,2–0,3 mg/m<sup>3</sup> — podrażnienie śluzówki oczu,</li>
+    <li>CO 125 mg/m<sup>3</sup> — zmęczenie i senność.</li>
+  </ul>
+  <p>Do tego dochodzą NO<sub>x</sub> (NO, NO<sub>2</sub>, NO<sub>3</sub>), akroleina, PAN i fosgen — wszystkie o działaniu drażniącym na drogi oddechowe.</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> wszystkie trzy pary „stężenie – objaw” były zaznaczone trzema różnymi kolorami, podobnie jak nazwy akroleiny, PAN i fosgenu.</p>
+  </div>
+
+  <h3>Peroksydacja lipidów — jak ozon niszczy błony</h3>
+  <p>Ozon reaguje z wielonienasyconymi kwasami tłuszczowymi (PUFA) w błonach komórkowych. Powstaje trioksolan, który rozpada się do tlenku karbonylowego i aldehydu, a dalej — przez ozonek Criegeego — do aldehydów i nadtlenku wodoru (H<sub>2</sub>O<sub>2</sub>).</p>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> ozon „tnie” tłuszcze w błonach komórek wyściełających drogi oddechowe. Produkty tego cięcia (aldehydy, nadtlenek wodoru) same są reaktywne i uszkadzają komórkę dalej. To jak rdza: raz zacznie, to się rozchodzi.</p>
+  </div>
+
+  <h3>Fosgen</h3>
+  <p>Fosgen (COCl<sub>2</sub>) jest ważnym półproduktem chemicznym — z niego robi się karbaminiany, węglany, chloromrówczany, izocyjaniany i inne grupy związków. Jednocześnie jest składnikiem smogu londyńskiego i produktem rozkładu termicznego wielu związków chlorowanych (np. w pożarach składowisk). Jest bardzo nietrwały — t<sub>0,5</sub> = 0,026 s — a skutki narażenia narastają ze stężeniem: od ucisku w klatce piersiowej i duszności, przez skutki nieodwracalne, po obrzęk płuc i niewydolność oddechową.</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> fosgenowi poświęcono trzy slajdy z osobnym wykresem „stężenie – skutek zdrowotny”, a wartość t<sub>0,5</sub> = 0,026 s została wyróżniona.</p>
+  </div>
+</section>
+
+<section id="zanieczyszczenia-wody">
+  <h2>Zanieczyszczenia wody</h2>
+  <p>Zacznijmy od podstawowych faktów, które były wyraźnie akcentowane:</p>
+  <ul>
+    <li>woda rzeczna — CaHCO<sub>3</sub>, pH &lt; 7,</li>
+    <li>woda morska — NaCl, pH &gt; 8,</li>
+    <li>łącznie ok. 1,5 miliarda km<sup>3</sup> wody, z czego 95% to oceany,</li>
+    <li>woda pitna stanowi mniej niż 3% zasobów.</li>
+  </ul>
+
+  <h3>Antropopresja</h3>
+  <p><dfn>Antropopresja</dfn> to negatywny wpływ działalności człowieka na środowisko. Na slajdzie wymieniono jej przejawy:</p>
+  <ul>
+    <li>zmniejszenie zalesienia,</li>
+    <li>zmniejszenie liczby organizmów wodnych,</li>
+    <li>zmniejszenie różnorodności gatunkowej,</li>
+    <li>intensyfikacja rolnictwa,</li>
+    <li>chemizacja rolnictwa,</li>
+    <li>zwiększenie ilości nawozów i pestycydów.</li>
+  </ul>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> każdy punkt tego slajdu został podkreślony czerwonym długopisem, a przy najważniejszych postawiono czerwone kropki. Definicję antropopresji trzeba umieć podać własnymi słowami.</p>
+  </div>
+
+  <h3>Co konkretnie zanieczyszcza wody</h3>
+  <ul>
+    <li>hormony steroidowe (m.in. z leków i antykoncepcji),</li>
+    <li>produkty degradacji związków powierzchniowo aktywnych,</li>
+    <li>dioksyny,</li>
+    <li>pestycydy chloroorganiczne,</li>
+    <li>polichlorowane bifenyle (PCB),</li>
+    <li>polibromowane bifenyle (PBB),</li>
+    <li>metale.</li>
+  </ul>
+</section>
+
+<section id="edc-zaburzacze-hormonalne">
+  <h2>EDC — związki zaburzające gospodarkę hormonalną</h2>
+  <p><dfn>EDC</dfn> (endocrine disrupting compounds) to substancje, które mieszają w układzie hormonalnym. Co ważne: nie muszą być „trujące” w klasycznym sensie — wystarczy, że w małym stężeniu wyślą fałszywy sygnał.</p>
+
+  <h3>Cztery mechanizmy działania</h3>
+  <ol>
+    <li><strong>Naśladują działanie hormonów</strong> — działają jak agoniści receptora.</li>
+    <li><strong>Zakłócają aktywność hormonalną</strong> — działają jak antagoniści, blokując receptor.</li>
+    <li><strong>Zakłócają syntezę</strong> naturalnych hormonów.</li>
+    <li><strong>Przyspieszają metabolizm i eliminację</strong> naturalnych hormonów.</li>
+  </ol>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> wszystkie cztery punkty zostały podkreślone — to bardzo typowe pytanie egzaminacyjne („wymień mechanizmy działania EDC”).</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> wyobraź sobie zamek (receptor) i klucz (hormon). EDC może być: podrobionym kluczem, który otwiera (agonista); kluczem, który wchodzi i blokuje zamek (antagonista); sabotażystą w fabryce kluczy (blokada syntezy); albo złodziejem, który zbyt szybko klucze wynosi (przyspieszona eliminacja).</p>
+  </div>
+
+  <h3>Witellogenina (VTG) — biomarker</h3>
+  <p><dfn>Witellogenina (VTG)</dfn> to białko prekursorowe żółtka jaja. Produkują je samice zwierząt jajorodnych (ryby, płazy, gady, ptaki, owady) w wątrobie, pod wpływem estradiolu działającego przez receptor estrogenowy; potem VTG trafia z krwią do oocytu i staje się materiałem zapasowym dla zarodka (węglowodany, lipidy, aminokwasy, pierwiastki śladowe: Zn, Mg, Cu, Fe).</p>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> skoro VTG powstaje tylko w odpowiedzi na estrogen, to jeśli wykryjemy ją u samca ryby, znaczy że coś w wodzie udaje estrogen. Stąd VTG jest wygodnym „czujnikiem” zanieczyszczenia wód związkami estrogenopodobnymi.</p>
+  </div>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> tytuł slajdu o witellogeninie był mocno zaznaczony (obwódka i podświetlenie), razem z podpisem „ścieżka molekularna syntezy VTG”.</p>
+  </div>
+
+  <h3>Konkretne związki</h3>
+  <ul>
+    <li><strong>Bisfenol A (BPA)</strong> — z tworzyw sztucznych, poliwęglanów, powłok puszek.</li>
+    <li><strong>Ftalan di(2-etyloheksylu), DEHP</strong> — zmiękczacz PCV; jego metabolitem jest <strong>ftalan monoetyloheksylu (MEHP)</strong>.</li>
+    <li><strong>Kwas perfluorooktanowy (PFOA)</strong> — z powłok nieprzywierających i impregnatów.</li>
+    <li><strong>Ftalany: DnOP (di-n-oktylu), DiDP (di-izo-decylu), DiNP (di-izo-nonylu)</strong> — szybko metabolizowane, t<sub>0,5</sub> = 3–18 godzin.</li>
+  </ul>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> nazwy wszystkich tych związków były podświetlone, a przy ftalanach osobno zaznaczono, że są szybko metabolizowane i mają krótki czas półtrwania (3–18 h).</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> krótki t<sub>0,5</sub> ftalanów brzmi uspokajająco, ale nie jest. Narażenie jest ciągłe (opakowania, kosmetyki, kurz), więc organizm nigdy nie zostaje „czysty” — jedna porcja wychodzi, druga już weszła.</p>
+  </div>
+</section>
+
+<section id="zwiazki-powierzchniowo-czynne">
+  <h2>Surfaktanty i chlorowcowane węglowodory w wodzie</h2>
+  <h3>Związki powierzchniowo czynne (surfaktanty)</h3>
+  <p>To środki myjące, emulgujące, pieniące, zwilżające i flotujące — czyli detergenty w najszerszym sensie. Dzielimy je na niejonowe, kationowe, anionowe i amfoteryczne (zwitterjonowe).</p>
+
+  <p>Mają <mark>budowę asymetryczną</mark>: jedna część cząsteczki jest hydrofobowa (ogon), druga hydrofilowa (głowa). Dzięki temu rozpuszczają się częściowo w fazie organicznej, a częściowo w wodzie.</p>
+
+  <h3>Dlaczego szkodzą środowisku wodnemu</h3>
+  <ul>
+    <li>gromadzą się na powierzchni cieczy i zmniejszają jej napięcie powierzchniowe,</li>
+    <li>tworzą piany,</li>
+    <li><mark>ograniczają dyfuzję tlenu atmosferycznego</mark> do wody,</li>
+    <li>zwiększają trwałość emulsji olejowych w wodzie.</li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> piana na rzece to nie tylko kwestia estetyki — to pokrywa, która odcina wodę od powietrza. Ryby duszą się nie dlatego, że detergent je zatruł, tylko dlatego, że tlen przestał wchodzić do wody.</p>
+  </div>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> cały opis właściwości surfaktantów był podświetlony, ze szczególnym naciskiem na asymetryczną budowę i ograniczanie dyfuzji tlenu.</p>
+  </div>
+
+  <h3>Chlorowcowane węglowodory alifatyczne</h3>
+  <p>Paradoks: dezynfekujemy wodę chlorem, żeby była bezpieczna mikrobiologicznie, ale chlor reaguje z naturalną materią organiczną (kwasami humusowymi i fulwowymi) i powstają uboczne produkty chlorowania.</p>
+
+  <p>Najważniejszą grupą są <dfn>trihalometany (THM)</dfn>:</p>
+  <ul>
+    <li>chloroform,</li>
+    <li>bromodichlorometan,</li>
+    <li>dibromochlorometan,</li>
+    <li>bromoform.</li>
+  </ul>
+  <p>Osobno wymieniany jest <strong>trichloroetylen (TCE)</strong> — rozpuszczalnik przemysłowy, częsty zanieczyszczacz wód gruntowych.</p>
+
+  <p>Źródła THM to zatem: <strong>produkty chlorowania wody</strong> oraz reakcja chloru z <strong>naturalnymi kwasami humusowymi</strong> (i fulwowymi).</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> cała lista trihalometanów, TCE oraz oba źródła (chlorowanie wody, kwasy humusowe) były zaznaczone na slajdzie.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> im więcej „próchnicy” w wodzie surowej, tym więcej chloroformu po dezynfekcji. Dlatego uzdatnianie zaczyna się od usunięcia materii organicznej, a dopiero potem chloruje.</p>
+  </div>
+</section>
+
+<section id="tzo-trwale-zanieczyszczenia-organiczne">
+  <h2>TZO — trwałe zanieczyszczenia organiczne</h2>
+  <p><dfn>TZO</dfn> (POPs, persistent organic pollutants) to związki, które spełniają kilka warunków naraz: są trwałe (nie rozkładają się szybko), lipofilne (kumulują się w tłuszczu), ulegają biomagnifikacji w łańcuchu pokarmowym i przemieszczają się na duże odległości — dlatego znajduje się je nawet w Arktyce, w tkankach niedźwiedzi polarnych.</p>
+
+  <h3>Grupy TZO</h3>
+  <ul>
+    <li>monocykliczne węglowodory aromatyczne (MAH),</li>
+    <li>wielopierścieniowe węglowodory aromatyczne (WWA),</li>
+    <li>polichlorowane bifenyle (PCB),</li>
+    <li>polichlorowane trifenyle (PCT),</li>
+    <li>dioksyny,</li>
+    <li>furany.</li>
+  </ul>
+
+  <h3>„Brudna dwunastka”</h3>
+  <p>Lista związków objętych konwencją sztokholmską: aldryna, chlordan, DDT, dieldryna, endryna, heptachlor, heksachlorobenzen, mireks, polichlorowane bifenyle, polichlorowane dibenzo-p-dioksyny, polichlorowane dibenzofurany, toksafen. <strong>Dodano: tributylocyna.</strong></p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> zarówno grupy TZO, jak i cała „brudna 12-stka” były podświetlone, a dopisek o dodaniu <mark>tributylocyny</mark> wyróżniono osobnym kolorem — czyli to był świadomie akcentowany detal.</p>
+  </div>
+
+  <h3>Jak TZO krążą w środowisku</h3>
+  <p>Schemat obiegu jest prosty i warto go umieć opowiedzieć: paleniska domowe i przemysł → powietrze, ścieki i odpady → osady ściekowe i odcieki → gleba i wody powierzchniowe → woda podziemna → rośliny → zwierzęta → <strong>człowiek</strong>. Człowiek stoi na końcu, więc dostaje najbardziej zagęszczoną porcję.</p>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> biomagnifikacja działa jak składka — każdy poziom łańcucha pokarmowego dokłada to, co zjadł. Plankton ma śladowe ilości, mała ryba zjada tysiąc planktonów, duża ryba zjada sto małych, a człowiek zjada dużą rybę.</p>
+  </div>
+</section>
+
+<section id="pcb">
+  <h2>PCB, DDT i zjawisko bioaktywacji</h2>
+  <h3>Polichlorowane bifenyle (PCB)</h3>
+  <p>PCB to grupa 209 kongenerów (np. PCB 77, 81, 105, 114, 118, 123, 126, 156, 157, 167, 169, 189) — dwa pierścienie benzenowe połączone wiązaniem, z różną liczbą i pozycją atomów chloru. Były używane jako ciecze izolacyjne w transformatorach i kondensatorach.</p>
+
+  <h3>Źródła narażenia</h3>
+  <ul>
+    <li><strong>Żywność</strong> — ryby, tłuszcz, mięso, mleko.</li>
+    <li><strong>Powietrze</strong> — spalanie produktów zawierających PCB (zużyty sprzęt elektroniczny).</li>
+    <li><strong>Woda i gleba</strong> — ścieki przemysłowe.</li>
+    <li><strong>Niekontrolowane warunki spalania</strong> — poniżej 1200 °C PCB przekształcają się w dioksyny.</li>
+  </ul>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> cały slajd ze źródłami narażenia był podświetlony, a szczególnie ostatni punkt: <mark>spalanie poniżej 1200 °C zamienia PCB w dioksyny</mark>. To wyjaśnia, dlaczego palenie śmieci i elektroodpadów w domowym piecu jest tak niebezpieczne — temperatura jest za niska.</p>
+  </div>
+
+  <h3>Skutki narażenia na PCB</h3>
+  <ul>
+    <li>potencjalne związki rakotwórcze (rak piersi, rak jąder),</li>
+    <li>zmniejszona aktywność układu odpornościowego,</li>
+    <li>zaburzenia rozwoju psychomotorycznego,</li>
+    <li>uszkodzenie wątroby, nerek i śledziony,</li>
+    <li>zaburzenia czynności wydzielniczej hormonów tarczycy,</li>
+    <li>uszkodzenie płodu, poronienie (penetracja do łożyska),</li>
+    <li>obecne w mleku samic,</li>
+    <li>bezpłodność (wpływ na ilość i jakość nasienia),</li>
+    <li>trądzik chlorowy (chloracne).</li>
+  </ul>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> praktycznie każdy punkt listy skutków został podświetlony. Warto zapamiętać zwłaszcza przenikanie przez łożysko i do mleka — to kluczowe dla toksykologii weterynaryjnej i dla oceny ryzyka u potomstwa.</p>
+  </div>
+
+  <h3>GLEMEDS</h3>
+  <p><dfn>GLEMEDS</dfn> (Great Lakes Embryo Mortality, Edema and Deformities Syndrome) to zespół objawów opisany u ptaków wodnych z rejonu Wielkich Jezior:</p>
+  <ul>
+    <li>zwiększona śmiertelność zarodków i młodych piskląt,</li>
+    <li>opóźnienie wzrostu,</li>
+    <li>deformacje związane z obrzękiem i powiększeniem wątroby,</li>
+    <li>wytrzewienie (wrodzone rozszczepienie powłok brzusznych).</li>
+  </ul>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> GLEMEDS to dowód „z terenu”, że PCB działają na zarodki w realnym środowisku, a nie tylko w probówce. Dla weterynarza to typowy przykład toksyczności rozwojowej u ptaków.</p>
+  </div>
+
+  <h3>DDT i bioaktywacja</h3>
+  <p><dfn>DDT</dfn> (dichlorodifenylotrichloroetan, handlowo Azotox, Ditox, Tritox) to sztandarowy pestycyd chloroorganiczny. W środowisku i w organizmach przekształca się w <strong>DDE</strong> (przez odłączenie HCl) oraz <strong>DDD</strong>, a dalej w <strong>DDA</strong>.</p>
+
+  <table>
+    <thead>
+      <tr><th>Związek</th><th>Rozpuszczalność [µg/l, 25 °C]</th><th>LC<sub>50</sub> bezkręgowce [µg/l]</th><th>LC<sub>50</sub> ryby [µg/l]</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>DDT</td><td>5,5</td><td>0,45–2,4</td><td>1,5–5,5</td></tr>
+      <tr><td>DDE</td><td>100</td><td>28</td><td>brak danych</td></tr>
+      <tr><td>DDD</td><td>20</td><td>brak danych</td><td>brak danych</td></tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> nad tytułem slajdu dopisano hasło <mark>„bioaktywacja”</mark>. Chodzi o to, że metabolit nie musi być mniej groźny od związku macierzystego — przemiana może toksyczność zwiększyć albo zmienić jej charakter (DDE jest znacznie lepiej rozpuszczalne, więc inaczej się rozprzestrzenia).</p>
+  </div>
+
+  <p>Na tym samym slajdzie pokazano też obieg rtęci: Hg<sup>0</sup> → Hg(II) → metylortęć (CH<sub>3</sub>Hg<sup>+</sup>) i dimetylortęć w osadach i wodzie, z kumulacją w rybach. To ten sam mechanizm: przemiana w środowisku tworzy formę bardziej dostępną biologicznie i bardziej toksyczną.</p>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> <dfn>bioaktywacja</dfn> to sytuacja, gdy organizm (albo środowisko) „ulepsza” truciznę zamiast ją unieszkodliwić. Metabolizm zwykle detoksykuje, ale czasem robi dokładnie odwrotnie.</p>
+  </div>
+</section>
+
+<section id="dioksyny-i-furany">
+  <h2>Dioksyny i furany</h2>
+  <p>Najbardziej toksyczny przedstawiciel to <strong>2,3,7,8-tetrachlorodibenzo-para-dioksyna (2,3,7,8-TCDD)</strong>. Dioksyny nie są produkowane celowo — powstają ubocznie: przy niekontrolowanym spalaniu (np. opon, śmieci), w produkcji herbicydów i jako zanieczyszczenie preparatów chemicznych.</p>
+
+  <h3>Źródła dioksyn w diecie</h3>
+  <p>Całkowite narażenie oszacowano na 119 pg/dobę (w przeliczeniu na TEQ), z czego: wołowina 38,0; nabiał 24,1; mleko 17,6; drób 12,9; wieprzowina 12,2; ryby 7,8; jaja 4,1; inhalacja 2,2; gleba 0,8; woda pitna — pomijalnie.</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> wszystkie pozycje tego wykresu były zaznaczone. Wniosek do zapamiętania: <mark>dioksyny trafiają do nas głównie z tłustą żywnością zwierzęcą</mark>, a nie z wodą czy powietrzem — bo są lipofilne.</p>
+  </div>
+
+  <h3>Toksyczność ostra TCDD — różnice międzygatunkowe</h3>
+  <table>
+    <thead>
+      <tr><th>Model zwierzęcy</th><th>LD<sub>50</sub> dla TCDD [µg/kg]</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Kawia domowa (świnka morska)</td><td>0,6</td></tr>
+      <tr><td>Szczur</td><td>25</td></tr>
+      <tr><td>Małpa</td><td>70</td></tr>
+      <tr><td>Pies</td><td>300</td></tr>
+      <tr><td>Chomik</td><td>3000</td></tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> tytuł slajdu i pozycja „chomik” były wyraźnie zaznaczone. Rozpiętość jest ogromna — od 0,6 do 3000 µg/kg, czyli pięć tysięcy razy.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> to najważniejsza lekcja z tej tabeli: <mark>nie da się prosto przenieść LD<sub>50</sub> z jednego gatunku na drugi</mark>. Dla weterynarza ma to praktyczne znaczenie — ta sama dawka może być śmiertelna dla jednego zwierzęcia i prawie obojętna dla innego. Przyczyną są różnice w receptorze AhR i w metabolizmie.</p>
+  </div>
+
+  <p><strong>Polichlorowane dibenzofurany (PCDF)</strong> to bliźniacza grupa — podobna budowa (dwa pierścienie połączone jednym mostkiem tlenowym zamiast dwóch), podobne źródła, podobny mechanizm i podobny obieg w wodzie, osadach i glebie.</p>
+</section>
+
+<section id="zwiazki-azotu">
+  <h2>Związki azotu</h2>
+  <p>Do tej grupy zaliczamy: amoniak, azotan amonu, azotan(III) — czyli azotyn, <strong>toksyczny</strong> — i azotan(V).</p>
+
+  <h3>Szlak przemian</h3>
+  <p>NO<sub>3</sub><sup>−</sup> —(redukcja)→ NO<sub>2</sub><sup>−</sup> —(hydroliza)→ NH<sub>3</sub>, przy czym azotyn (NO<sub>2</sub><sup>−</sup>) prowadzi do powstania <strong>MetHb</strong>.</p>
+
+  <p><dfn>Methemoglobina (MetHb)</dfn> powstaje, gdy żelazo w hemie zostaje utlenione z Fe<sup>2+</sup> do Fe<sup>3+</sup>. Taka hemoglobina nie wiąże tlenu, więc krew przestaje go transportować.</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> cała lista związków azotu była podkreślona, z osobnym dopiskiem przy azotanie(III): <mark>„toksyczne”</mark>. Podświetlono też nazwy obu etapów przemiany: redukcja i hydroliza.</p>
+  </div>
+
+  <div class="plain">
+    <p><strong>💡 Po ludzku:</strong> azotany same w sobie nie są bardzo groźne — problem robi się wtedy, gdy zredukują się do azotynów. Stąd klasyczna sinica niemowląt po wodzie studziennej z pól nawożonych azotem i zatrucia azotanami u przeżuwaczy pasących się na przenawożonych pastwiskach.</p>
+  </div>
+</section>
+
+<section id="pozary-skladowisk-i-oleje">
+  <h2>Pożary składowisk, oleje odpadowe i wody z lotnisk</h2>
+
+  <h3>Pożar składowiska — koktajl wszystkiego naraz</h3>
+  <p>Przy pożarze wysypiska do powietrza trafiają jednocześnie: azotany; metale ciężkie (As, Cr, Hg, Zn, Pb, Cd, Cu) razem z WWA, PCDD i PCDF; CO, NO<sub>x</sub>, SO<sub>x</sub>; VOC (LZO); bisfenol A (BPA); ftalan etyloheksylu (DEHP); pyły PM; WWA; HCl oraz fosgen.</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> cała lista produktów pożaru składowiska była zaznaczona. Pointa: w jednym zdarzeniu pojawiają się naraz wszystkie grupy omawiane wcześniej na wykładzie.</p>
+  </div>
+
+  <h3>Oleje odpadowe i silnikowe</h3>
+  <table>
+    <thead>
+      <tr><th>Zanieczyszczenia w olejach odpadowych</th><th>WWA w olejach silnikowych</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>benzo(a)piren, benzo(a)antracen, piren, trichloroetan, trichloroetylen, perchloroetylen, Ba, Zn, Al, Cr, Pb</td><td>naftalen, fluoranten, chryzen, benzo(a)antracen, benzo(a)piren, benzo(a)fluoranten</td></tr>
+    </tbody>
+  </table>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> obie listy zostały podświetlone dwoma różnymi kolorami — prowadząca odróżniała zanieczyszczenia olejów odpadowych (z rozpuszczalnikami i metalami) od samych WWA w olejach silnikowych.</p>
+  </div>
+
+  <h3>Wody spływne z lotnisk</h3>
+  <p>Szczególne zagrożenie dla wszystkich elementów środowiska stanowią związki z grup: <strong>glikoli</strong> (płyny do odladzania samolotów i pasów), <strong>benzotriazoli</strong> (inhibitory korozji, dodatki do płynów) oraz <strong>WWA</strong>.</p>
+
+  <div class="star">
+    <p><strong>⭐ Na wykładzie:</strong> wszystkie trzy grupy zostały zaznaczone — to końcowy, „praktyczny” przykład analityki środowiskowej w wykładzie.</p>
+  </div>
+</section>
+
+<section class="quiz" id="sprawdz-sie">
+  <h2>🧠 Sprawdź się</h2>
+
+  <details>
+    <summary>Czym różnią się zanieczyszczenia pierwotne od wtórnych? Podaj po trzy przykłady.</summary>
+    <p>Pierwotne są emitowane bezpośrednio do atmosfery (np. z procesów spalania w przydomowych kotłowniach): SO<sub>2</sub>, CO, CH<sub>4</sub>, NH<sub>3</sub>, H<sub>2</sub>S, LZO. Wtórne powstają dopiero w powietrzu w wyniku przemian chemicznych: O<sub>3</sub>, PAN, H<sub>2</sub>O<sub>2</sub>, a także pył zawieszony, SO<sub>x</sub> i NO<sub>x</sub>, fenol.</p>
+  </details>
+
+  <details>
+    <summary>Wymień frakcje pyłów zawieszonych i powiedz, co niesie PM<sub>10</sub>. Dlaczego podział według średnicy ma znaczenie?</summary>
+    <p>Im mniejsza cząstka, tym głębiej wnika do układu oddechowego — PM<sub>10</sub> zatrzymuje się wyżej, PM<sub>2,5</sub> dociera do pęcherzyków płucnych, PM<sub>1</sub> przenika do krwi. TSP (całkowity pył zawieszony), PM<sub>10</sub>, PM<sub>2,5–10</sub>, PM<sub>2,5</sub> (pył drobny), PM<sub>1</sub> (submikronowy). PM<sub>10</sub> jest nośnikiem benzo(a)pirenu, metali ciężkich, dioksyn i furanów. PM<sub>2,5–10</sub> to pyłki, aerozole morskie i erozja, a PM<sub>2,5</sub> pochodzi ze spalania paliw.</p>
+  </details>
+
+  <details>
+    <summary>Porównaj smog typu londyńskiego i typu Los Angeles. Przy jakich stężeniach SO<sub>2</sub>, O<sub>3</sub> i CO pojawiają się pierwsze objawy?</summary>
+    <p>Londyński: SO<sub>2</sub>, CO, CO<sub>2</sub>, fosgen, odczyn kwaśny (pH &lt; 5), zimowy, związany ze spalaniem węgla. Los Angeles (fotochemiczny): NO, O<sub>3</sub>, HCHO, akroleina, PAN — powstaje ze spalin pod wpływem słońca. Progi objawów: SO<sub>2</sub> ok. 0,5 mg/m<sup>3</sup> — podrażnienie układu oddechowego; O<sub>3</sub> 0,2–0,3 mg/m<sup>3</sup> — podrażnienie śluzówki oczu; CO 125 mg/m<sup>3</sup> — zmęczenie i senność.</p>
+  </details>
+
+  <details>
+    <summary>Czym jest antropopresja i jakie są jej przejawy? Jaki procent wody na Ziemi to woda pitna?</summary>
+    <p>Antropopresja to negatywny wpływ działalności człowieka na środowisko: zmniejszenie zalesienia, zmniejszenie liczby organizmów wodnych, zmniejszenie różnorodności gatunkowej, intensyfikacja i chemizacja rolnictwa, zwiększenie ilości nawozów i pestycydów. Wody na Ziemi jest ok. 1,5 mld km<sup>3</sup>, 95% to oceany, a woda pitna to poniżej 3%.</p>
+  </details>
+
+  <details>
+    <summary>Wymień cztery mechanizmy działania EDC i powiedz, czym jest witellogenina.</summary>
+    <p>EDC: 1) naśladują działanie hormonów (agoniści), 2) zakłócają aktywność hormonalną (antagoniści), 3) zakłócają syntezę naturalnych hormonów, 4) przyspieszają ich metabolizm i eliminację. Witellogenina (VTG) to białko prekursorowe żółtka jaja, wytwarzane w wątrobie zwierząt jajorodnych pod wpływem estradiolu. Jej obecność u samców świadczy o narażeniu na związki estrogenopodobne, więc służy jako biomarker.</p>
+  </details>
+
+  <details>
+    <summary>Dlaczego surfaktanty są groźne dla organizmów wodnych i skąd w wodzie pitnej biorą się trihalometany?</summary>
+    <p>Surfaktanty gromadzą się na powierzchni wody, obniżają napięcie powierzchniowe, tworzą piany, ograniczają dyfuzję tlenu atmosferycznego i zwiększają trwałość emulsji olejowych — efektem jest niedotlenienie zbiornika. Trihalometany (chloroform, bromodichlorometan, dibromochlorometan, bromoform) powstają przy chlorowaniu wody, gdy chlor reaguje z naturalnymi kwasami humusowymi i fulwowymi.</p>
+  </details>
+
+  <details>
+    <summary>Co to są TZO, co dodano do „brudnej dwunastki” i co oznacza bioaktywacja na przykładzie DDT?</summary>
+    <p>Trwałe zanieczyszczenia organiczne: MAH, WWA, PCB, PCT, dioksyny i furany. Są trwałe, lipofilne, kumulują się w łańcuchu pokarmowym i przemieszczają na duże odległości (znajdowane w Arktyce). Do „brudnej 12-stki” (aldryna, chlordan, DDT, dieldryna, endryna, heptachlor, heksachlorobenzen, mireks, PCB, PCDD, PCDF, toksafen) dodano tributylocynę. Bioaktywacja to przemiana związku do metabolitu o nie mniejszej toksyczności: DDT przechodzi w DDE i DDD (dalej DDA), a DDE jest znacznie lepiej rozpuszczalne (100 µg/l wobec 5,5 µg/l dla DDT); analogicznie rtęć nieorganiczna ulega metylacji do metylortęci kumulującej się w rybach.</p>
+  </details>
+
+  <details>
+    <summary>Co dzieje się z PCB podczas niekontrolowanego spalania? Wymień pięć skutków narażenia na PCB i powiedz, czym jest GLEMEDS.</summary>
+    <p>Poniżej 1200 °C PCB przekształcają się w dioksyny — dlatego spalanie elektroodpadów w niskiej temperaturze jest tak groźne. Skutki narażenia (dowolne pięć): działanie potencjalnie rakotwórcze (rak piersi, rak jąder), osłabienie odporności, zaburzenia rozwoju psychomotorycznego, uszkodzenie wątroby, nerek i śledziony, zaburzenia hormonów tarczycy, uszkodzenie płodu i poronienia, obecność w mleku samic, bezpłodność, trądzik chlorowy. GLEMEDS to zespół u ptaków znad Wielkich Jezior: zwiększona śmiertelność zarodków i piskląt, opóźnienie wzrostu, obrzęk i powiększenie wątroby, wytrzewienie.</p>
+  </details>
+
+  <details>
+    <summary>Z czego trafia do człowieka najwięcej dioksyn i jak różni się ostra toksyczność TCDD między gatunkami?</summary>
+    <p>Z tłustą żywnością pochodzenia zwierzęcego: wołowina (38,0 pg/dobę TEQ), nabiał (24,1), mleko (17,6), drób (12,9), wieprzowina (12,2), ryby (7,8), jaja (4,1); woda pitna — pomijalnie, bo dioksyny są lipofilne. LD<sub>50</sub> dla TCDD: kawia domowa 0,6 µg/kg, szczur 25, małpa 70, pies 300, chomik 3000 µg/kg — różnica rzędu tysięcy, więc nie wolno wprost przenosić wyników między gatunkami.</p>
+  </details>
+
+  <details>
+    <summary>Opisz szlak przemian azotanów i jego skutek toksyczny.</summary>
+    <p>NO<sub>3</sub><sup>−</sup> ulega redukcji do NO<sub>2</sub><sup>−</sup>, a ten hydrolizie do NH<sub>3</sub>. Azotany(III) są toksyczne: utleniają żelazo hemoglobiny z Fe<sup>2+</sup> do Fe<sup>3+</sup>, tworząc methemoglobinę (MetHb), która nie przenosi tlenu.</p>
+  </details>
+</section>
+
+<nav class="pager"><a class="prev" href="wyklad-6.html"><small>← Wykład 6</small>Podstawy toksykometrii</a><a class="next" href="index.html"><small>→</small>Wszystkie wykłady</a></nav>
+</article>
+</div>
+<footer>Notatki do nauki opracowane na podstawie slajdów i notatek z wykładów. To nie zastępuje materiałów prowadzących.</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
