@@ -61,9 +61,10 @@ thead th { background: var(--surface-2); font-weight: 700; }
   background: color-mix(in srgb, var(--bg) 85%, transparent); border-bottom: 1px solid var(--border);
 }
 .topbar-inner { max-width: 1180px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 12px; }
-.brand { font-weight: 700; text-decoration: none; color: var(--text); white-space: nowrap; }
+.brand { font-weight: 700; text-decoration: none; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .brand span { color: var(--accent); }
-.topbar .spacer { flex: 1; }
+.topbar .spacer { flex: 1 1 auto; min-width: 8px; }
+.topbar .btn { flex: 0 0 auto; }
 .btn {
   border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 999px;
   padding: 6px 14px; font: inherit; font-size: .9rem; cursor: pointer; white-space: nowrap;
