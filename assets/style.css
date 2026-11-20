@@ -93,6 +93,10 @@ thead th { background: var(--surface-2); font-weight: 700; }
 .card .meta { margin-top: auto; display: flex; gap: 14px; font-size: .85rem; color: var(--muted); }
 .card .meta b { color: var(--star); }
 .howto { max-width: 1180px; margin: 0 auto; padding: 0 16px 64px; color: var(--muted); font-size: .95rem; }
+.howto h2 { font-size: 1.2rem; color: var(--text); margin: 24px 0 .4em; }
+.howto .dl { display: flex; flex-wrap: wrap; gap: 8px; }
+.howto .dl .btn { text-decoration: none; }
+.howto .dl .btn.all { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
 
 /* ---------- lecture page ---------- */
 .layout { max-width: 1180px; margin: 0 auto; padding: 0 16px; display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 48px; }
@@ -150,8 +154,30 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 32
   .topbar .hide-sm { display: none; }
 }
 @media print {
-  .topbar, .toc, .pager, footer { display: none; }
-  .layout { display: block; }
-  article section { box-shadow: none; break-inside: avoid-page; }
+  @page { margin: 14mm 13mm; }
+  :root {
+    --bg: #fff; --surface: #fff; --surface-2: #f4f2ed; --text: #000; --muted: #444; --border: #bbb;
+    --accent: #0b5f58; --accent-soft: #eef7f5; --star: #8a5a06; --star-bg: #fdf6e8; --star-border: #d9b36a;
+    --plain: #1a3fa8; --plain-bg: #f0f4ff; --plain-border: #b9c9f5; --mark: #fdf0a8; --shadow: none;
+  }
+  .topbar, .toc, .pager, footer, .progress { display: none !important; }
+  body { background: #fff; font-size: 10.5pt; overflow-x: visible; }
+  .layout { display: block; max-width: none; padding: 0; }
+  article { max-width: none; padding: 0; }
+  .lecture-head { margin-bottom: 10pt; }
+  h1 { font-size: 20pt; }
+  article section { box-shadow: none; break-inside: auto; padding: 10pt 12pt; margin-bottom: 10pt; border-color: #ccc; }
+  article section.must { border-width: 1.5pt; }
+  h2, h3 { break-after: avoid-page; }
+  li, tr, .star, .plain, section.quiz details { break-inside: avoid-page; }
+  table { display: table; font-size: 9.5pt; }
+  a { color: inherit; text-decoration: none; }
+  /* rozwinięte odpowiedzi w quizie, także gdy JS nie zdążył */
   section.quiz details { display: block; }
+  section.quiz details > * { display: revert !important; }
+  section.quiz summary { list-style: none; }
+  section.quiz summary::marker, section.quiz summary::-webkit-details-marker { display: none; content: ""; }
+  /* w wydruku nigdy nie chowamy treści trybu powtórki */
+  body.review article section > *, body.review article section { display: revert !important; }
+  body.review .toc a { opacity: 1; }
 }
