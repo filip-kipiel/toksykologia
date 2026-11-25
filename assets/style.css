@@ -133,6 +133,19 @@ section.quiz details { border: 1px solid var(--border); border-radius: 10px; pad
 section.quiz summary { cursor: pointer; font-weight: 600; }
 section.quiz details[open] summary { margin-bottom: 8px; color: var(--accent); }
 section.quiz details p:last-child { margin-bottom: 0; }
+
+/* zakładka „Pytania z lat poprzednich” */
+section.exam .intro { color: var(--muted); font-size: .9rem; }
+section.exam h3 { font-size: 1.02rem; margin: 24px 0 10px; }
+section.exam h3 .count { font-weight: 600; font-size: .75rem; color: var(--muted); background: var(--surface-2); border: 1px solid var(--border); border-radius: 999px; padding: 1px 8px; margin-left: 6px; vertical-align: middle; }
+section.exam summary .tag { display: inline-block; font-weight: 600; font-size: .72rem; color: var(--plain); background: var(--plain-bg); border: 1px solid var(--plain-border); border-radius: 999px; padding: 1px 8px; margin-left: 2px; }
+section.exam ul.opt { list-style: none; margin: 0 0 10px; padding: 0; }
+section.exam ul.opt li { border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; margin: 4px 0; background: var(--surface); }
+section.exam ul.opt li.good { border-color: var(--accent); background: var(--accent-soft); }
+section.exam ul.opt li b { color: var(--muted); margin-right: 4px; }
+section.exam ul.opt li.good b { color: var(--accent); }
+section.exam p.ans { background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; padding: 8px 12px; margin: 0 0 8px; }
+section.exam p.note { background: var(--star-bg); border-left: 3px solid var(--star); border-radius: 0 8px 8px 0; padding: 8px 12px; margin: 0; font-size: .92rem; }
 .pager { display: flex; justify-content: space-between; gap: 12px; margin: 28px 0 0; }
 .pager a { flex: 1; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 18px; text-decoration: none; color: var(--text); }
 .pager a:hover { border-color: var(--accent); }

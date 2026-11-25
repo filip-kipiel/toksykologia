@@ -1,6 +1,8 @@
 # Toksykologia po ludzku
 
-Siedem wykładów z toksykologii opisanych prostym językiem — ze streszczeniem w 30 sekund, listą rzeczy podkreślanych na wykładzie (⭐) i pytaniami kontrolnymi (🧠).
+Siedem wykładów z toksykologii opisanych prostym językiem — ze streszczeniem w 30 sekund, listą rzeczy podkreślanych na wykładzie (⭐), pytaniami kontrolnymi (🧠) i pytaniami z zaliczeń z lat poprzednich (📝).
+
+Każdy wykład ma osobną zakładkę **📝 Pytania z lat poprzednich** z pytaniami z zaliczeń 2024/2025, 2022, 2019 i 2016 oraz z działu „Egzamin”, przypisanymi do tematu danego wykładu — razem 212 pytań, z wariantami odpowiedzi, kluczem i komentarzem przy pozycjach spornych. Treść zakładek generuje `tools/build_pytania.py` z danych w `tools/pytania/w1.json` … `w7.json`; po zmianie danych wystarczy uruchomić `python tools/build_pytania.py`.
 
 Strona startowa: [`index.html`](index.html) (po włączeniu GitHub Pages — adres repozytorium na `github.io`).
 
