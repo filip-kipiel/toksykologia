@@ -160,7 +160,8 @@ body.review .toc a:not(.special) { opacity: .4; }
 footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 32px 16px 48px; }
 
 /* ---- strona zbiorcza z pytaniami (pytania.html) ---- */
-.filters { position: sticky; top: 52px; z-index: 40; background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 12px 16px; box-shadow: var(--shadow); }
+/* top = wysokość paska górnego (58px), z-index niżej niż on, żeby się nie nakładały */
+.filters { position: sticky; top: 57px; z-index: 10; background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 12px 16px; box-shadow: var(--shadow); }
 .filters > * { max-width: 1180px; margin-left: auto; margin-right: auto; }
 .fsearch { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
 .fsearch input { flex: 1; font: inherit; font-size: .98rem; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 9px 12px; }
