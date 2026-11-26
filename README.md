@@ -2,7 +2,11 @@
 
 Siedem wykładów z toksykologii opisanych prostym językiem — ze streszczeniem w 30 sekund, listą rzeczy podkreślanych na wykładzie (⭐), pytaniami kontrolnymi (🧠) i pytaniami z zaliczeń z lat poprzednich (📝).
 
-Każdy wykład ma osobną zakładkę **📝 Pytania z lat poprzednich** z pytaniami z zaliczeń 2024/2025, 2022, 2019 i 2016 oraz z działu „Egzamin”, przypisanymi do tematu danego wykładu — razem 212 pytań, z wariantami odpowiedzi, kluczem i komentarzem przy pozycjach spornych. Treść zakładek generuje `tools/build_pytania.py` z danych w `tools/pytania/w1.json` … `w7.json`; po zmianie danych wystarczy uruchomić `python tools/build_pytania.py`.
+Każdy wykład ma osobną zakładkę **📝 Pytania z lat poprzednich** z pytaniami z zaliczeń 2024/2025, 2022, 2019 i 2016 oraz z działu „Egzamin”, przypisanymi do tematu danego wykładu — razem 212 pytań, z wariantami odpowiedzi, kluczem i komentarzem przy pozycjach spornych.
+
+Wszystkie pytania są też na jednej stronie: [`pytania.html`](pytania.html), z filtrem po zestawie (roku zaliczenia), wykładzie i rodzaju pytania oraz z wyszukiwarką w treści (działa też bez polskich znaków — „zrenice” znajdzie „źrenice”). Można wejść od razu z filtrem: `pytania.html?w=3` zawęża do wykładu 3, `pytania.html?z=2016` — do zaliczenia z 2016.
+
+Treść zakładek i całą stronę zbiorczą generuje `tools/build_pytania.py` z danych w `tools/pytania/w1.json` … `w7.json`; po zmianie danych wystarczy uruchomić `python tools/build_pytania.py`. Plik `pytania.html` jest generowany w całości — nie edytuj go ręcznie.
 
 Strona startowa: [`index.html`](index.html) (po włączeniu GitHub Pages — adres repozytorium na `github.io`).
 
